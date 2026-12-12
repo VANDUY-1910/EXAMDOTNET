@@ -1,0 +1,1296 @@
+{
+  "id": "de-thi-cuoi-ky-dut-2025",
+  "title": "Đề thi cuối kỳ DUT 2025",
+  "totalQuestions": 55,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int i = 30;\n    int j = 25 % 25;\n    if (Convert.ToBoolean(Convert.ToInt32(i = j)))\n    {\n        System.Console.WriteLine(\"In if\");\n    }\n    else\n    {\n        System.Console.WriteLine(\"In else\");\n    }\n    System.Console.WriteLine(\"In main\");\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "In if"
+        },
+        {
+          "key": "B",
+          "text": "In else In main"
+        },
+        {
+          "key": "C",
+          "text": "In else"
+        },
+        {
+          "key": "D",
+          "text": "In if In main"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "Choose the correct statement among the following?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A property can be a static member whereas an indexer is always an instance member"
+        },
+        {
+          "key": "B",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "A get accessor of a property corresponds to a method with no parameters whereas get accessor of an indexer corresponds to a method with the same formal parameters lists as the indexer"
+        },
+        {
+          "key": "D",
+          "text": "It is an error for indexer to declare a local variable with the same name as indexer parameters"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 3,
+      "question": "What application supports all standard Windows application User Interface elements?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DLL Forms"
+        },
+        {
+          "key": "B",
+          "text": "Windows controllers"
+        },
+        {
+          "key": "C",
+          "text": "WinForms"
+        },
+        {
+          "key": "D",
+          "text": "Window boxes"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 4,
+      "question": "Which of the following are possible values for the Checked property of a CheckBox control?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Checked / Unchecked"
+        },
+        {
+          "key": "B",
+          "text": "Checked / NotChecked"
+        },
+        {
+          "key": "C",
+          "text": "True / False"
+        },
+        {
+          "key": "D",
+          "text": "Indeterminate"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "Choose the incorrect statement about the delegate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Delegates are used to invoke methods that have the same signatures"
+        },
+        {
+          "key": "B",
+          "text": "Delegates are type safe"
+        },
+        {
+          "key": "C",
+          "text": "Delegates are of reference types"
+        },
+        {
+          "key": "D",
+          "text": "Delegate cannot use with event"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Operator used to free the memory when memory is allocated?",
+      "options": [
+        {
+          "key": "A",
+          "text": "new"
+        },
+        {
+          "key": "B",
+          "text": "delete"
+        },
+        {
+          "key": "C",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "free"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 7,
+      "question": "Which of the following class provides information about an existing entity in a context?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DbSet"
+        },
+        {
+          "key": "B",
+          "text": "DbContext"
+        },
+        {
+          "key": "C",
+          "text": "DbEntityEntry"
+        },
+        {
+          "key": "D",
+          "text": "DbInfo"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 8,
+      "question": "Which of the following is NOT TRUE about the Entity Framework?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It automatically generates the classes from the model and updates these classes dynamically when the model is changed"
+        },
+        {
+          "key": "B",
+          "text": "It takes care of database connectivity"
+        },
+        {
+          "key": "C",
+          "text": "It does not provide any mechanism to track changes to the model’s objects"
+        },
+        {
+          "key": "D",
+          "text": "It provides query syntax for querying the model"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 9,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static int Func(int var_a, int var_b, ref int var_c)\n        {\n            var_b = var_a + var_a * var_a;\n            var_c = var_a * var_a + var_b;\n            return 0;\n        }\n        static void Main(string[] args)\n        {\n            int var_a = 5;\n            int var_b = 0, var_c = 0;\n            Func(var_a, ref var_b, ref var_c);\n            Console.Write(\"{0}, {1}\", var_b, var_c);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "30, 55"
+        },
+        {
+          "key": "B",
+          "text": "55, 30"
+        },
+        {
+          "key": "C",
+          "text": "Compile Error"
+        },
+        {
+          "key": "D",
+          "text": "0, 0"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 10,
+      "question": "What is the conversion a value type into a corresponding reference type by storing the variable in a System.Object called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wrapper"
+        },
+        {
+          "key": "B",
+          "text": "UnWrapper"
+        },
+        {
+          "key": "C",
+          "text": "Boxing"
+        },
+        {
+          "key": "D",
+          "text": "Unboxing"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 11,
+      "question": "What will be the output of the following C# code snippet?",
+      "codeSnippet": "class Program\n{\n    static void main(string[] args)\n    {\n        string s1 = \"olleH\";\n        string s2 = \"olleh\";\n        if (s1 == s2)\n            Console.WriteLine(\"Equal\");\n        else\n            Console.WriteLine(\"Unequal\");\n        if (s1.Equals(s2))\n            Console.WriteLine(\"Equal\");\n        else\n            Console.WriteLine(\"Unequal\");\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Equal Unequal"
+        },
+        {
+          "key": "B",
+          "text": "Equal Equal"
+        },
+        {
+          "key": "C",
+          "text": "Unequal Equal"
+        },
+        {
+          "key": "D",
+          "text": "Unequal Unequal"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 12,
+      "question": "Choose the correct one",
+      "codeSnippet": "int[] numbers = { 5, 4, 11, 3, 9, 8, 6, 7, 2, 0 };\nvar nums = numbers.Skip(4);\nforeach (var n in nums)\n{\n    Console.Write(n + \" \");\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 4 11 3 9 8"
+        },
+        {
+          "key": "B",
+          "text": "5 4 11 3"
+        },
+        {
+          "key": "C",
+          "text": "Another Answer"
+        },
+        {
+          "key": "D",
+          "text": "9 8 6 7 2 0"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 13,
+      "question": "You are reviewing the code of a C# application that handles exceptions. Which of the following statements are correct about the way exception handling works in the .NET Framework?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A try block must have at least a catch block or a finally block associated with it"
+        },
+        {
+          "key": "B",
+          "text": "A try block must have at least a catch block associated with it"
+        },
+        {
+          "key": "C",
+          "text": "A try block must have at least a finally block associated with it"
+        },
+        {
+          "key": "D",
+          "text": "A try block must have at least a catch block and a finally block associated with it"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 14,
+      "question": "Which of the following statements is correct about the C# code? (All necessary namespaces have already been used; a connection to the database has been established successfully through SqlConnection; the database already has a table Student with some data.)",
+      "codeSnippet": "private static void GetListStudent(SqlConnection cnn)\n{\n    string query = \"select * from Student\";\n    SqlCommand cmd = new SqlCommand(query, cnn);\n\n    SqlDataReader reader;\n\n    cnn.Open();\n    reader = cmd.ExecuteNonQuery();\n    while (reader.Read())\n    {\n        for (int i = 0; i < reader.FieldCount; ++i)\n        {\n            Console.Write(\"{0} = {1}\", reader.GetName(i).Trim(), reader.GetValue(i).ToString().Trim());\n        }\n        Console.WriteLine();\n    }\n    cnn.Close();\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "The code has a compile error"
+        },
+        {
+          "key": "B",
+          "text": "The code will throw an exception if it is excuted"
+        },
+        {
+          "key": "C",
+          "text": "The code will be executed successfully but nothing will be printed out"
+        },
+        {
+          "key": "D",
+          "text": "The code will be executed successfully and will print the content of the Student table"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 15,
+      "question": "Which of the following statement is TRUE?",
+      "options": [
+        {
+          "key": "A",
+          "text": "EF cannot execute raw sql queries to the database"
+        },
+        {
+          "key": "B",
+          "text": "EF can track multiple entities with the same key value"
+        },
+        {
+          "key": "C",
+          "text": "EF builds and executes INSERT, UPDATE or DELETE commands based on the entity state of an entity"
+        },
+        {
+          "key": "D",
+          "text": "Database views, table-valued functions cannot be used with EF 6"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 16,
+      "question": "Which ado.net class provide disconnected environment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Command"
+        },
+        {
+          "key": "B",
+          "text": "DataSet"
+        },
+        {
+          "key": "C",
+          "text": "DataReader"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 17,
+      "question": "The correct way to implement the property which reports the error “invalid index” if user attempts to cross bounds of the array for a student class with 5 integers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "class student { int[] scores = new int[5] { 23, 42, 54, 11, 65 }; public int this[int index] { get { if (index < 5) return scores[index]; } } }"
+        },
+        {
+          "key": "B",
+          "text": "class student { int[] scores = new int[5] { 23, 42, 54, 11, 65 }; public int this[int index] { set { if (index < 5) return scores[index]; else { Console.WriteLine(\"invalid index\"); return 0; } } } }"
+        },
+        {
+          "key": "C",
+          "text": "class student { int[] scores = new int[5] { 23, 42, 54, 11, 65 }; public int this[int index] { get { if (index < 5) return scores[index]; else { System.Console.WriteLine(\"invalid index\"); return 0; } } set { if (index < 5) scores[index] = value; else System.Console.WriteLine(\"invalid index\"); } } }"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 18,
+      "question": "Which the following are important pieces of information of a delegate type?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The name of the method on which it makes calls."
+        },
+        {
+          "key": "B",
+          "text": "The arguments (if any) of this method."
+        },
+        {
+          "key": "C",
+          "text": "The return value of this method must be object type."
+        },
+        {
+          "key": "A",
+          "text": "1, 2"
+        },
+        {
+          "key": "B",
+          "text": "2, 3"
+        },
+        {
+          "key": "C",
+          "text": "1, 3"
+        },
+        {
+          "key": "D",
+          "text": "1, 2, 3"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Which window is used to modify values for various solutions, project forms, and controls?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solution Explorer window"
+        },
+        {
+          "key": "B",
+          "text": "Program.cs"
+        },
+        {
+          "key": "C",
+          "text": "Properties window"
+        },
+        {
+          "key": "D",
+          "text": "Windows Form Designer"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 20,
+      "question": "Which of the following interactive event procedures are true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Delegate – User – Event handling – Update GUI"
+        },
+        {
+          "key": "B",
+          "text": "User – Event object – Event handling – Update GUI"
+        },
+        {
+          "key": "C",
+          "text": "User – Event handling – Event object – Update GUI"
+        },
+        {
+          "key": "D",
+          "text": "Event object – Delegate – Event handling – User – Update GUI"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 21,
+      "question": "What will be the correct statement in the following C# code?",
+      "codeSnippet": "class Program\n{\n    struct book\n    {\n        private string name;\n        private int pages;\n        private double price;\n    }\n\n    static void Main(string[] args)\n    {\n        book b = new book();\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "The structure variable ‘b’ will be created on the stack"
+        },
+        {
+          "key": "B",
+          "text": "When the program terminates, variable b will get garbage collected"
+        },
+        {
+          "key": "C",
+          "text": "New structure can be inherited from struct book"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 22,
+      "question": "When would you typically use an Input parameter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "When the command is set to execute a statement with a Where clause"
+        },
+        {
+          "key": "B",
+          "text": "When the parameter is used to send data from the application to the database"
+        },
+        {
+          "key": "C",
+          "text": "When the parameter value is created based on user input"
+        },
+        {
+          "key": "D",
+          "text": "When the parameter value is passed to an Insert statement"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 23,
+      "question": "Which keyword is used to declare a base class method while performing overriding of base class methods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "virtual"
+        },
+        {
+          "key": "B",
+          "text": "this"
+        },
+        {
+          "key": "C",
+          "text": "extend"
+        },
+        {
+          "key": "D",
+          "text": "override"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 24,
+      "question": "Given class sample is inherited by class sample1. Which are the correct statements about construction of object of class sample?",
+      "options": [
+        {
+          "key": "A",
+          "text": "While creating the object firstly constructor of class sample1 will be called followed by constructor of class sample"
+        },
+        {
+          "key": "B",
+          "text": "The order of calling constructors depend on whether constructors in class sample and sample1 are private or public"
+        },
+        {
+          "key": "C",
+          "text": "While creating the object firstly the constructor of class sample will be called followed by constructor of class sample1"
+        },
+        {
+          "key": "D",
+          "text": "The constructor of only sample class will be called"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 25,
+      "question": "modelBuilder\n.Entity<Student>()\n.HasRequired<Standard>(s => s.Standard)\n.WithMany(s => s.Students)\nThe above code configures _____ relationship between Student and Standard.",
+      "codeSnippet": "    .HasForeignKey(s => s.StdId);",
+      "options": [
+        {
+          "key": "A",
+          "text": "One-to-One"
+        },
+        {
+          "key": "B",
+          "text": "One-to-many"
+        },
+        {
+          "key": "C",
+          "text": "One-to-Zero or One"
+        },
+        {
+          "key": "D",
+          "text": "Many-to-Many"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 26,
+      "question": "Is it possible to create an entity model without a pre-existing database?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No"
+        },
+        {
+          "key": "B",
+          "text": "Yes"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 27,
+      "question": "What will be the output of the given code snippet?\nlet x = nums.Average()\nwhere n < x",
+      "codeSnippet": "class Program\n{\n    static void Main(string[] args)\n    {\n        int[] nums = {3, 1, 2, 5, 4};\n        var ltAvg = from n in nums\n                    select n;\n        Console.WriteLine(\"The average is \" + nums.Average());\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "Compile error"
+        },
+        {
+          "key": "C",
+          "text": "Runtime error"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 28,
+      "question": "What advanced control would you use to enter a Social Security number or telephone number?",
+      "options": [
+        {
+          "key": "A",
+          "text": "MaskedTextBox"
+        },
+        {
+          "key": "B",
+          "text": "ListView"
+        },
+        {
+          "key": "C",
+          "text": "OpenTextBox"
+        },
+        {
+          "key": "D",
+          "text": "CheckListBox"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 29,
+      "question": "Which method is used to invoke each method maintained by the delegate type in a synchronous manner (the caller waits for the call to complete)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Invoke()"
+        },
+        {
+          "key": "B",
+          "text": "EndInvoke()"
+        },
+        {
+          "key": "C",
+          "text": "SynInvoke()"
+        },
+        {
+          "key": "D",
+          "text": "BeginInvoke()"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 30,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class sum\n{\n    public int x;\n    public int y;\n    public int add(int a, int b)\n    {\n        x = a + b;\n        y = x + b;\n        return 0;\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        sum obj1 = new sum();\n        sum obj2 = new sum();\n        int a = 2;\n        obj1.add(a, a + 1);\n        obj2.add(5, a);\n        System.Console.WriteLine(\"{0}, {1}\", obj1.x, obj2.y);\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "6, 9"
+        },
+        {
+          "key": "B",
+          "text": "9, 10"
+        },
+        {
+          "key": "C",
+          "text": "3, 2"
+        },
+        {
+          "key": "D",
+          "text": "5, 9"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 31,
+      "question": "Query alternative to the following LINQ code in SQL is _____\nFROM p IN db.Purchases\nWHERE p.Customer.Address.State == \"WA\" || p.Customer == NULL\nWHERE p.PurchaseItems.Sum (pi => pi.SaleAmount) > 1000\nSELECT p",
+      "options": [
+        {
+          "key": "A",
+          "text": "SELECT p.* FROM Purchase p LEFT OUTER JOIN Customer c INNER JOIN Address a ON c.AddressID = a.ID ON p.CustomerID = c.ID WHERE (a.State = 'WA' || p.CustomerID IS NULL) AND p.ID IN ( SELECT PurchaseID FROM PurchaseItem GROUP BY PurchaseID WHERE SUM (SaleAmount) > 1000 )"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "SELECT p.* FROM Purchase p LEFT OUTER JOIN Customer c INNER JOIN Address a ON c.AddressID = a.ID ON p.CustomerID = c.ID WHERE (a.State = 'WA' || p.CustomerID IS NULL) AND p.ID IN ( SELECT PurchaseID FROM PurchaseItem GROUP BY PurchaseID HAVING SUM (SaleAmount) < 1000 )"
+        },
+        {
+          "key": "D",
+          "text": "SELECT p.* FROM Purchase p LEFT OUTER JOIN Customer c INNER JOIN Address a ON c.AddressID = a.ID ON p.CustomerID = c.ID WHERE (a.State = 'WA' || p.CustomerID IS NULL) AND p.ID IN ( SELECT PurchaseID FROM PurchaseItem GROUP BY PurchaseID HAVING SUM (SaleAmount) > 1000 )"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 32,
+      "question": "What will be the output of the given code snippet?",
+      "codeSnippet": "class Program\n{\n    static void Main(string[] args)\n    {\n        int[] nums = {1, -2, 3, 0, -4, 5};\n        var posNums = nums.Where(n => n > 0).Select(r => r*2).OrderByDescending(r=>r);\n        Console.Write(\"The positive values in nums: \");\n        foreach(int i in posNums)\n            Console.Write(i + \" \");\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "code run successfully prints multiple of 2"
+        },
+        {
+          "key": "B",
+          "text": "code run successfully prints nothing"
+        },
+        {
+          "key": "C",
+          "text": "Compile error"
+        },
+        {
+          "key": "D",
+          "text": "Runtime error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 33,
+      "question": "Which property of form to get or set the button control that will be clicked when the user presses the Esc key?",
+      "options": [
+        {
+          "key": "A",
+          "text": "CancelButton"
+        },
+        {
+          "key": "B",
+          "text": "EscButton"
+        },
+        {
+          "key": "C",
+          "text": "AcceptButton"
+        },
+        {
+          "key": "D",
+          "text": "AbortButton"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 34,
+      "question": "When a function fun() is to receive an int, a single & a double and it is to return a decimal, the correct definition is?",
+      "options": [
+        {
+          "key": "A",
+          "text": "decimal fun(int i, single j, double k) { }"
+        },
+        {
+          "key": "B",
+          "text": "static decimal fun(int i, single, double k) { }"
+        },
+        {
+          "key": "C",
+          "text": "static fun(int i, single j, double k) { return decimal; }"
+        },
+        {
+          "key": "D",
+          "text": "decimal static fun(int i, single j, double k) { }"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 35,
+      "question": "How many types of db migrations are supported by EF 6 Code-First approach?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Code based"
+        },
+        {
+          "key": "B",
+          "text": "Automated"
+        },
+        {
+          "key": "C",
+          "text": "Another Answer"
+        },
+        {
+          "key": "D",
+          "text": "Configuration based"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 36,
+      "question": "You are developing a Windows–based application that will be deployed by several customers. The customers would like to have flexibility in specifying settings such as where the database is located. You need a solution with minimum coding. Where should you store this setting?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Resource file"
+        },
+        {
+          "key": "B",
+          "text": "XML file deployed with the executable"
+        },
+        {
+          "key": "C",
+          "text": "web.config"
+        },
+        {
+          "key": "D",
+          "text": "app.config"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 37,
+      "question": "Which event is used to initialize variables and perform tasks before a Windows Form is displayed to the user?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Shown"
+        },
+        {
+          "key": "B",
+          "text": "Enter"
+        },
+        {
+          "key": "C",
+          "text": "FormOpen"
+        },
+        {
+          "key": "D",
+          "text": "Load"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 38,
+      "question": "What event does an input device initiate to determine when the user has placed an input device over the Windows Form?",
+      "options": [
+        {
+          "key": "A",
+          "text": "KeyPress"
+        },
+        {
+          "key": "B",
+          "text": "Click"
+        },
+        {
+          "key": "C",
+          "text": "Leave"
+        },
+        {
+          "key": "D",
+          "text": "Enter"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 39,
+      "question": "When using DataReader, what do you need to provide for the data, in the form of a display, variable array, or another table?",
+      "options": [
+        {
+          "key": "A",
+          "text": "service"
+        },
+        {
+          "key": "B",
+          "text": "constraint"
+        },
+        {
+          "key": "C",
+          "text": "destination"
+        },
+        {
+          "key": "D",
+          "text": "query"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 40,
+      "question": "What are the Command Object Methods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ExecuteReader"
+        },
+        {
+          "key": "B",
+          "text": "ExecuteNonQuery"
+        },
+        {
+          "key": "C",
+          "text": "All of the above"
+        },
+        {
+          "key": "D",
+          "text": "ExecuteScalar"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 41,
+      "question": "Which method do you invoke on the SqlDataAdapter control to load your generated dataset with data?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataList"
+        },
+        {
+          "key": "B",
+          "text": "DataBind"
+        },
+        {
+          "key": "C",
+          "text": "Load()"
+        },
+        {
+          "key": "D",
+          "text": "Fill()"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 42,
+      "question": "What are the three main objects of DataSet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataReader, DataAdapter, and Command"
+        },
+        {
+          "key": "B",
+          "text": "DataTable, DataColumn, and type"
+        },
+        {
+          "key": "C",
+          "text": "DataTable, DataRelation, and DataAdapter"
+        },
+        {
+          "key": "D",
+          "text": "DataTable, DataColumn, and DataRelation"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 43,
+      "question": "What common Windows Forms container control is used to contain other controls but has no inherent functionality?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panel"
+        },
+        {
+          "key": "B",
+          "text": "Groupbox"
+        },
+        {
+          "key": "C",
+          "text": "TabControl"
+        },
+        {
+          "key": "D",
+          "text": "SplitContainer"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 44,
+      "question": "You need to perform file operations (copy/move/delete) efficiently and possibly multiple operations per file. Which class should you choose?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FileSystemInfo"
+        },
+        {
+          "key": "B",
+          "text": "FileStream"
+        },
+        {
+          "key": "C",
+          "text": "File"
+        },
+        {
+          "key": "D",
+          "text": "FileInfo"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 45,
+      "question": "Which method of SqlCommand is used to execute non-query statements into SQL Server?",
+      "options": [
+        {
+          "key": "A",
+          "text": "UpdateWithoutQuery()"
+        },
+        {
+          "key": "B",
+          "text": "ExecuteUpdateQuery()"
+        },
+        {
+          "key": "C",
+          "text": "ExecuteNoneQuery()"
+        },
+        {
+          "key": "D",
+          "text": "ExecuteWithoutQuery()"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 46,
+      "question": "Which of the following is the wrong statement about exception handling in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "finally clause is used to perform cleanup operations of closing network and database connections"
+        },
+        {
+          "key": "B",
+          "text": "The statements in finally will execute whether an exception occurs or not"
+        },
+        {
+          "key": "C",
+          "text": "A program can contain multiple finally clauses"
+        },
+        {
+          "key": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 47,
+      "question": "What will be the correct statement in the following C# code?",
+      "codeSnippet": "interface abc\n{\n    string FirstName { get; set; }\n    string LastName  { get; set; }\n    void print();\n    void stock();\n    int  fun();\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Functions should be declared inside an interface"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "It is workable code"
+        },
+        {
+          "key": "D",
+          "text": "Properties cannot be declared inside an interface"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 48,
+      "question": "Which of the following events may happen many times in Main Window of a Windows Forms Application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deactivate event"
+        },
+        {
+          "key": "B",
+          "text": "Activate event"
+        },
+        {
+          "key": "C",
+          "text": "Load event"
+        },
+        {
+          "key": "D",
+          "text": "Closing event"
+        },
+        {
+          "key": "E",
+          "text": "Close event"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 49,
+      "question": "Which type of architecture does DataSet in ADO.NET support?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Disconnected architecture"
+        },
+        {
+          "key": "B",
+          "text": "Two-way connection architecture"
+        },
+        {
+          "key": "C",
+          "text": "Multiple connection architecture"
+        },
+        {
+          "key": "D",
+          "text": "Connected architecture"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 50,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int i = 100;\n    for (a = 0; a < 5; a++)\n    {\n        int i = 200;\n        System.Console.WriteLine(a * i);\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Runtime Error"
+        },
+        {
+          "key": "B",
+          "text": "0, 5, 10, 20"
+        },
+        {
+          "key": "C",
+          "text": "Another Answer"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        },
+        {
+          "key": "E",
+          "text": "5, 10, 15, 20"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 51,
+      "question": "Which of the following code snippets would traverse through all result objects?",
+      "options": [
+        {
+          "key": "A",
+          "text": "foreach (USER USER in userResults) { if (USER.Role == 'admin') { // do whatever you need } }"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "while (USER USER in userResults) { if (USER.Role == 'admin') { // do whatever you need } }"
+        },
+        {
+          "key": "D",
+          "text": "for (USER USER in userResults) { if (USER.Role == 'admin') { // do whatever you need } }"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 52,
+      "question": "What are the steps to create a DataTable programmatically?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Instantiate a new DataTable and add DataColumn objects to the DataTable.Columns collection"
+        },
+        {
+          "key": "B",
+          "text": "Run the Data Source Configuration Wizard"
+        },
+        {
+          "key": "C",
+          "text": "Instantiate a new DataSet object"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 53,
+      "question": "Which of the following common UI elements may be contained within a MenuStrip in a Windows Forms application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ToolStripMenuItem"
+        },
+        {
+          "key": "B",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "ToolStripSeparator"
+        },
+        {
+          "key": "D",
+          "text": "ToolStrip MarkTextBox"
+        },
+        {
+          "key": "E",
+          "text": "ToolStripComboBox"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 54,
+      "question": "Choose the wrong statement about structures in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A structure cannot be empty"
+        },
+        {
+          "key": "B",
+          "text": "Structures can implement an interface but they cannot inherit from another structure"
+        },
+        {
+          "key": "C",
+          "text": "Structure members cannot be declared as protected"
+        },
+        {
+          "key": "D",
+          "text": "Structures can be declared within a procedure"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 55,
+      "question": "Which among the following is NOT an exception?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "B",
+          "text": "Stack Overflow"
+        },
+        {
+          "key": "C",
+          "text": "Arithmetic Overflow or underflow"
+        },
+        {
+          "key": "D",
+          "text": "Incorrect Arithmetic Expression Lưu ý: Đây là đề thi cuối kỳ tôi đã thi năm 2025; sinh viên cùng năm thi đề tương tự, chỉ khác một vài câu tuỳ mã đề. Những đáp án trong tài liệu này do tôi tự soạn, tham khảo từ Sanfoundry, Quizlet, Google, ChatGPT Plus, … và không phải đáp án chính thức trong hệ thống của giảng viên."
+        }
+      ],
+      "correctAnswer": "D"
+    }
+  ]
+}

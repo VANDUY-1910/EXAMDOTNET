@@ -1,0 +1,2422 @@
+{
+  "id": "dotnet-gk",
+  "title": "DotNET_GK",
+  "totalQuestions": 102,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    string s1 = \"I love You\";\n    string s2 = s1;\n    System.Console.WriteLine((s1 == s2) + \" \" + s1.Equals(s2));\n    System.Console.ReadKey();\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "true true"
+        },
+        {
+          "key": "B",
+          "text": "true false"
+        },
+        {
+          "key": "C",
+          "text": "false true"
+        },
+        {
+          "key": "D",
+          "text": "false false"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 2,
+      "question": "You are developing a data-entry application that receives user input in multiple data fields. The application allows users to enter the data either by using a keyboard or by using a bar-code scanner. When a code is entered, a picture of the product appears onscreen. The application also needs to log its operation to a console window. Occasionally, the operator will look at the console window to monitor communication with the scanner. What project should you choose to create such an application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a console application project with the Output type set to Windows Application"
+        },
+        {
+          "key": "B",
+          "text": "a Windows Forms application project"
+        },
+        {
+          "key": "C",
+          "text": "a Windows Forms application project with the Output type set to Console Application"
+        },
+        {
+          "key": "D",
+          "text": "a console application project"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 3,
+      "question": "Which keyword is used to refer baseclass constructor to subclass constructor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "static"
+        },
+        {
+          "key": "B",
+          "text": "this"
+        },
+        {
+          "key": "C",
+          "text": "extend"
+        },
+        {
+          "key": "D",
+          "text": "base"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 4,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int i = 123;\n    object o = i;\n    i = 456;\n    System.Console.WriteLine(\"The value-type value = {0}\", i);\n    System.Console.WriteLine(\"The object-type value = {0}\", o);\n    System.Console.ReadKey();\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "123, 123"
+        },
+        {
+          "key": "B",
+          "text": "456, 123"
+        },
+        {
+          "key": "C",
+          "text": "456, 456"
+        },
+        {
+          "key": "D",
+          "text": "123, 456"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 5,
+      "question": "By default, code written with the Debug class is stripped out of release builds.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes"
+        },
+        {
+          "key": "B",
+          "text": "No"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 6,
+      "question": "Which property of form to get or set the button control that will be clicked when the user presses the Esc key?",
+      "options": [
+        {
+          "key": "A",
+          "text": "AbortButton"
+        },
+        {
+          "key": "B",
+          "text": "AcceptButton"
+        },
+        {
+          "key": "C",
+          "text": "CancelButton"
+        },
+        {
+          "key": "D",
+          "text": "EscButton"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 7,
+      "question": "You need to provide complex multi-way branching in your C# program. You need to make sure that your code is easy to read and understand. Which of the following C# statements should you use?",
+      "options": [
+        {
+          "key": "A",
+          "text": "case"
+        },
+        {
+          "key": "B",
+          "text": "if-else"
+        },
+        {
+          "key": "C",
+          "text": "switch"
+        },
+        {
+          "key": "D",
+          "text": "break"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 8,
+      "question": "Which control provides a prebuilt file dialog for opening files in the file system?",
+      "options": [
+        {
+          "key": "A",
+          "text": "TreeView // dùng cho thư mục"
+        },
+        {
+          "key": "B",
+          "text": "FileViewer // không tồn tại trong winform chuẩn"
+        },
+        {
+          "key": "C",
+          "text": "FileDialog // là lớp cha trừu tượng, không dùng trực tiếp"
+        },
+        {
+          "key": "D",
+          "text": "OpenFileDialog"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Which of the following statements is correct about constructors in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A constructor cannot be overloaded"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "A constructor can be a static constructor"
+        },
+        {
+          "key": "D",
+          "text": "A constructor cannot be declared as private"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 10,
+      "question": "Which of the following tool is used to manage the GAC?",
+      "options": [
+        {
+          "key": "A",
+          "text": "RegSvr.exe"
+        },
+        {
+          "key": "B",
+          "text": "GacSvr32.exe"
+        },
+        {
+          "key": "C",
+          "text": "GacUtil.exe"
+        },
+        {
+          "key": "D",
+          "text": "GacMgr.exe"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Which keyword is used to declare a base class method while performing overriding of base class methods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "override"
+        },
+        {
+          "key": "B",
+          "text": "virtual"
+        },
+        {
+          "key": "C",
+          "text": "extend"
+        },
+        {
+          "key": "D",
+          "text": "this"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 12,
+      "question": "Which Windows Forms application window shows the hierarchical view of all files and folders?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Program.cs"
+        },
+        {
+          "key": "B",
+          "text": "Solution Explorer window"
+        },
+        {
+          "key": "C",
+          "text": "Windows Form Designer"
+        },
+        {
+          "key": "D",
+          "text": "Properties window"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 13,
+      "question": "Correct statement about constructors in C#.NET is?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constructors are never called explicitly"
+        },
+        {
+          "key": "B",
+          "text": "Constructors have same name as name of the class"
+        },
+        {
+          "key": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "Constructors can be overloaded"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 14,
+      "question": "_____ is a special subfolder within the windows folder that stores the shared .NET component.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Root"
+        },
+        {
+          "key": "B",
+          "text": "GAC"
+        },
+        {
+          "key": "C",
+          "text": "/bin"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 15,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class number\n{\n    int length = 60;\n    public int number1\n    {\n        get\n        {\n            return length;\n        }\n    }\n}\n\nclass Program\n{\n    public static void Main(string[] args)\n    {\n        number p = new number();\n        int l;\n        l = p.number1 + 40;\n        int k = l * 3 / 4;\n        System.Console.WriteLine(k);\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "30"
+        },
+        {
+          "key": "B",
+          "text": "75"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "80"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 16,
+      "question": "Which of the following integral type can hold a value of any size?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Int32"
+        },
+        {
+          "key": "B",
+          "text": "Double"
+        },
+        {
+          "key": "C",
+          "text": "BigInteger"
+        },
+        {
+          "key": "D",
+          "text": "Long"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 17,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Base\n    {\n        public Base(int var_x = 1)\n        {\n            Console.Write(var_x);\n        }\n        public void FuncBase()\n        {\n            Console.Write(\"2\");\n        }\n    }\n    class Derived : Base\n    {\n        public Derived(int var_x)\n            : base(var_x)\n        {\n            var_x = 3;\n        }\n        public void FuncDerived()\n        {\n            base.FuncBase();\n        }\n    }\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            Derived obj = new Derived(1);\n            obj.FuncDerived();\n            Console.ReadKey();\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "12"
+        },
+        {
+          "key": "B",
+          "text": "Another Answer"
+        },
+        {
+          "key": "C",
+          "text": "31"
+        },
+        {
+          "key": "D",
+          "text": "21"
+        },
+        {
+          "key": "E",
+          "text": "32"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 18,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class method1\n{\n    public int fun(int m)\n    {\n        return (m++ % 10);\n    }\n}\nclass Program\n{\n    static void Main(string[] args)\n    {\n        int a = 23, b = 0, c;\n        method1 z = new method1();\n        c = z.fun(++b * --a % 2);\n        int d = (z.fun(c-- + --a));\n        System.Console.Write(c);\n        System.Console.Write(a++);\n        System.Console.Write(d);\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "-1211"
+        },
+        {
+          "key": "B",
+          "text": "0220"
+        },
+        {
+          "key": "C",
+          "text": "Another Answer"
+        },
+        {
+          "key": "D",
+          "text": "-1220"
+        },
+        {
+          "key": "E",
+          "text": "0221"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Which information is correct about the reference types?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can be quickly removed from memory once they fall out of the defining scope"
+        },
+        {
+          "key": "B",
+          "text": "Allocated on the managed heap"
+        },
+        {
+          "key": "C",
+          "text": "Allocated on the managed data"
+        },
+        {
+          "key": "D",
+          "text": "Allocated on the stack"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 20,
+      "question": "In C#, what keyword is used to create the object? // Câu này khoa sai",
+      "options": [
+        {
+          "key": "A",
+          "text": "create"
+        },
+        {
+          "key": "B",
+          "text": "news"
+        },
+        {
+          "key": "C",
+          "text": "new"
+        },
+        {
+          "key": "D",
+          "text": "object // Khoa"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 21,
+      "question": "You are developing code for a method that calculates the discount for the items sold. You name the method CalculateDiscount. The method defines a variable, percentValue of the type double. You need to make sure that percentValue is accessible only within the CalculateDiscount method. What access modifier should you use when defining the percentValue variable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public"
+        },
+        {
+          "key": "B",
+          "text": "private"
+        },
+        {
+          "key": "C",
+          "text": "protected"
+        },
+        {
+          "key": "D",
+          "text": "internal"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Which of the following features are introduced in .Net 3.5?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All of the above"
+        },
+        {
+          "key": "B",
+          "text": "WWF"
+        },
+        {
+          "key": "C",
+          "text": "WCF"
+        },
+        {
+          "key": "D",
+          "text": "WPF"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 23,
+      "question": "You are C# developer who is developing a Windows application. You write the following code:\nobject o;\nLater in the code, you need to assign the value in the variable o to an object of Rectangle type. You expect that at runtime the value in the variable o is compatible with the Rectangle class. However, you need to make sure that no exceptions are raised when the value is assigned. Which of the following code should you use?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rectangle r = o is Rectangle;"
+        },
+        {
+          "key": "B",
+          "text": "Rectangle r = (Rectangle) o;"
+        },
+        {
+          "key": "C",
+          "text": "Rectangle r = o as Rectangle;"
+        },
+        {
+          "key": "D",
+          "text": "Rectangle r = o;"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 24,
+      "question": "You are writing a method named PrintReport that doesn't return a value to the calling code. Which keyword should you use in your method declaration to indicate this fact?",
+      "options": [
+        {
+          "key": "A",
+          "text": "string"
+        },
+        {
+          "key": "B",
+          "text": "int"
+        },
+        {
+          "key": "C",
+          "text": "private"
+        },
+        {
+          "key": "D",
+          "text": "void"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 25,
+      "question": "Does C#.NET support partial implementation of interfaces?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can't Say"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "False"
+        },
+        {
+          "key": "D",
+          "text": "True"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 26,
+      "question": "Choose effective differences between Boxing and Unboxing.",
+      "options": [
+        {
+          "key": "A",
+          "text": "In Boxing we need explicit conversion and in Unboxing we need implicit conversion"
+        },
+        {
+          "key": "B",
+          "text": "Boxing is the process of converting a value type to the reference type and Unboxing is the process of converting reference to value type"
+        },
+        {
+          "key": "C",
+          "text": "Both Boxing and Unboxing we need implicit conversion"
+        },
+        {
+          "key": "D",
+          "text": "Boxing is the process of converting a reference type to value type and Unboxing is the process of converting value type to reference type"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 27,
+      "question": "Which Windows Forms application window organizes your solution and project elements?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Windows Form Designer"
+        },
+        {
+          "key": "B",
+          "text": "Solution Explorer window"
+        },
+        {
+          "key": "C",
+          "text": "Program.cs"
+        },
+        {
+          "key": "D",
+          "text": "Properties window"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 28,
+      "question": "The expression used in the switch statement can not be one of the following types?",
+      "options": [
+        {
+          "key": "A",
+          "text": "byte"
+        },
+        {
+          "key": "B",
+          "text": "class"
+        },
+        {
+          "key": "C",
+          "text": "long // khoa"
+        },
+        {
+          "key": "D",
+          "text": "short"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 29,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nusing System.Threading;\n\nnamespace Exam\n{\n    class Program\n    {\n        static void Func(int var_a, ref int var_b, out int var_c)\n        {\n            var_c = 2;\n            for (int i = var_a; i <= var_b * var_b; i++)\n            {\n                var_c *= i;\n            }\n            var_b = var_a + var_c;\n        }\n\n        static void Main(string[] args)\n        {\n            int var_a = 4, var_b = 2, var_c = 1;\n            Func(var_a, ref var_b, out var_c);\n            Console.WriteLine(\"{0} {1} {2}\", var_a, var_b, var_c);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Another Answer"
+        },
+        {
+          "key": "B",
+          "text": "5 13 8"
+        },
+        {
+          "key": "C",
+          "text": "4 12 8"
+        },
+        {
+          "key": "D",
+          "text": "4 11 7"
+        },
+        {
+          "key": "E",
+          "text": "5 11 7"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 30,
+      "question": "What is the conversion a value type into a corresponding reference type by storing the variable in a System.Object called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unboxing"
+        },
+        {
+          "key": "B",
+          "text": "Wrapper"
+        },
+        {
+          "key": "C",
+          "text": "Boxing"
+        },
+        {
+          "key": "D",
+          "text": "UnWrapper"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 31,
+      "question": "What will be the output of the following C# code snippet?",
+      "codeSnippet": "class maths\n{\n    public int fact(int n)\n    {\n        int result;\n        if (n == 2)\n            return 1;\n        result = fact(n - 1) * n;\n        return result;\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        maths obj = new maths();\n        System.Console.WriteLine(obj.fact(4));\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "24"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 32,
+      "question": "You are C# developer who is developing a Windows application. You need to provide derived classes the ability to share common functionality with base classes but still define their own unique behavior. Which object-oriented programming concept should you use to accomplish this functionality?",
+      "options": [
+        {
+          "key": "A",
+          "text": "polymorphism"
+        },
+        {
+          "key": "B",
+          "text": "encapsulation"
+        },
+        {
+          "key": "C",
+          "text": "abstraction"
+        },
+        {
+          "key": "D",
+          "text": "inheritance // GPT"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 33,
+      "question": "You are writing a C# program that defines a class named Product. The class Product contains a data field, discount, which needs to be available to other classes. When a value is assigned to the discount data field, you need to include code for consistency and validity check. What should you do to accomplish this requirement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Define a property corresponding to the data field, discount. Include the code for consistency and validity check as part of the set accessor of the property"
+        },
+        {
+          "key": "B",
+          "text": "Control data field initialization in the constructor of the Product class"
+        },
+        {
+          "key": "C",
+          "text": "Define a static method with code for consistency and validity check"
+        },
+        {
+          "key": "D",
+          "text": "Create an event that fires when a value is assigned to the discount data field. Use an event handler to check for consistency and validity"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 34,
+      "question": "What will be the output of the following C# code snippet?",
+      "codeSnippet": "class Base\n{\n    public Base(int var_x = 1)\n    {\n        Console.Write(var_x);\n    }\n    public void FuncBase()\n    {\n        Console.Write(\"2\");\n    }\n}\n\nclass Derived : Base\n{\n    public Derived(int var_x)\n        : base(var_x)\n    {\n        var_x = 3;\n    }\n    public void FuncDerived()\n    {\n        base.FuncBase();\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        Derived obj = new Derived(1);\n        obj.FuncDerived();\n        Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Another Answer"
+        },
+        {
+          "key": "B",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "text": "31"
+        },
+        {
+          "key": "D",
+          "text": "12"
+        },
+        {
+          "key": "E",
+          "text": "32"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 35,
+      "question": "Which of the following components of the .NET framework provide an extensible set of classes that can be used by any .NET compliant programming language?",
+      "options": [
+        {
+          "key": "A",
+          "text": ".NET class libraries"
+        },
+        {
+          "key": "B",
+          "text": "Common Language Infrastructure"
+        },
+        {
+          "key": "C",
+          "text": "Common Language Runtime"
+        },
+        {
+          "key": "D",
+          "text": "Component Object Model"
+        },
+        {
+          "key": "E",
+          "text": "Common Type System"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 36,
+      "question": "You are writing a C# program that iterates through a collection such as arrays and lists. You need to make sure that you process each item in the collection once. You also need to ensure that your code is easy to read and debug. Which of the following C# statements provide the best solution for this requirement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "While"
+        },
+        {
+          "key": "B",
+          "text": "For"
+        },
+        {
+          "key": "C",
+          "text": "do-while"
+        },
+        {
+          "key": "D",
+          "text": "foreach"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 37,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class number {\n    private int num1 = 60;\n    private int num2 = 20;\n    public int anumber\n    {\n        get\n        {\n            return num1;\n        }\n        set\n        {\n            num1 = value;\n        }\n    }\n    public int anumber1\n    {\n        get\n        {\n            return num2;\n        }\n        set\n        {\n            num2 = value;\n        }\n    }\n}\nclass Program {\n    public static void Main(string[] args)\n    {\n        number p = new number();\n        number k = new number();\n        int m = p.anumber;\n        int t = k.anumber1;\n        int r = p.anumber * k.anumber1;\n        System.Console.WriteLine(r);\n        System.Console.ReadLine();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compile Error"
+        },
+        {
+          "key": "B",
+          "text": "120"
+        },
+        {
+          "key": "C",
+          "text": "1200"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 38,
+      "question": "Difference between keywords VAR and DYNAMIC?",
+      "options": [
+        {
+          "key": "A",
+          "text": "For Var Error is caught at compile time and for Dynamic Error is caught at runtime"
+        },
+        {
+          "key": "B",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "Var is introduced in C# (3.0) and Dynamic is introduced in C# (4.0)"
+        },
+        {
+          "key": "D",
+          "text": "Var is a type of variable where declaration is done at compile time by compiler while Dynamic declaration is achieved at runtimAe by compiler // Hào, Hoàng"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 39,
+      "question": "CLR is the .NET equivalent of _____?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Common Language Runtime"
+        },
+        {
+          "key": "B",
+          "text": "Common Type System"
+        },
+        {
+          "key": "C",
+          "text": "Common Language Specification"
+        },
+        {
+          "key": "D",
+          "text": "Java Virtual Machine"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 40,
+      "question": "You are developing a C# program. You need to write text, followed by a line terminator character, to the standard output stream. Any solution that you select must require least amount of coding. Which of the following methods should you use?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.WriteLine();"
+        },
+        {
+          "key": "B",
+          "text": "StreamWriter.WriteLine();"
+        },
+        {
+          "key": "C",
+          "text": "Console.Write();"
+        },
+        {
+          "key": "D",
+          "text": "StringWriter.WriteLine();"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 41,
+      "question": "Which of the following assemblies can be stored in Global Assembly Cache?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Friend Assemblies"
+        },
+        {
+          "key": "B",
+          "text": "Public Assemblies"
+        },
+        {
+          "key": "C",
+          "text": "Shared Assemblies"
+        },
+        {
+          "key": "D",
+          "text": "Protected Assemblies"
+        },
+        {
+          "key": "E",
+          "text": "Private Assemblies"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 42,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            int var_x = 0;\n            while (var_x++ < 5)\n                Console.Write(var_x);\n\n            var_x = 0;\n            while (++var_x < 5)\n                Console.Write(var_x);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "1234512345"
+        },
+        {
+          "key": "B",
+          "text": "1231234"
+        },
+        {
+          "key": "C",
+          "text": "123451234"
+        },
+        {
+          "key": "D",
+          "text": "123412345"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 43,
+      "question": "Which basic input control is a read-only text area that provides information to the user?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ListBox"
+        },
+        {
+          "key": "B",
+          "text": "Anchor"
+        },
+        {
+          "key": "C",
+          "text": "Label"
+        },
+        {
+          "key": "D",
+          "text": "Textbox"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 44,
+      "question": "The namespace within the Microsoft .NET framework which provides the functionality to implement transaction processing is _____?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Security"
+        },
+        {
+          "key": "B",
+          "text": "System.Diagnostics"
+        },
+        {
+          "key": "C",
+          "text": "System.EnterpriseServices"
+        },
+        {
+          "key": "D",
+          "text": "System.Data"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 45,
+      "question": "Which of the following functionality is facilitated by inheritance mechanism?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "B",
+          "text": "Use the existing functionality of base class"
+        },
+        {
+          "key": "C",
+          "text": "Override the existing functionality of base class"
+        },
+        {
+          "key": "D",
+          "text": "Implements new functionality in derived class"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 46,
+      "question": "Which event is used to initialize variables and perform tasks before a Windows Form is displayed to the user? // không chắc",
+      "options": [
+        {
+          "key": "A",
+          "text": "Shown"
+        },
+        {
+          "key": "B",
+          "text": "Enter"
+        },
+        {
+          "key": "C",
+          "text": "FormOpen"
+        },
+        {
+          "key": "D",
+          "text": "Load"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 47,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Func(ref int[] arr)\n        {\n            for (int i = 0; i < arr.Length; i++)\n            {\n                arr[i] = arr[i] + 5;\n                Console.Write(arr[i]);\n            }\n        }\n        static void Main(string[] args)\n        {\n            int[] arr = new int[] { 1, 2, 3, 4, 5 };\n            Func(ref arr);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "151782920"
+        },
+        {
+          "key": "B",
+          "text": "15178820"
+        },
+        {
+          "key": "C",
+          "text": "Syntax error while passing reference of array variable"
+        },
+        {
+          "key": "D",
+          "text": "678910"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 48,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "public class BaseClass\n{\n    public BaseClass()\n    {\n        System.Console.WriteLine(\"I am a base class\");\n    }\n}\n\npublic class ChildClass : BaseClass\n{\n    public ChildClass()\n    {\n        System.Console.WriteLine(\"I am a child class\");\n    }\n\n    static void Main()\n    {\n        ChildClass CC = new ChildClass();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "I am a child class I am a base class"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "I am a base class I am a child class"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 49,
+      "question": "What is a system of menus and sub-menus for the user to navigate the functionality of your application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "MenuStrip"
+        },
+        {
+          "key": "B",
+          "text": "ToolStripContainer"
+        },
+        {
+          "key": "C",
+          "text": "ContextMenuStrip"
+        },
+        {
+          "key": "D",
+          "text": "ToolStrip"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 50,
+      "question": "The Default value of Boolean Data Type is?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "1"
+        },
+        {
+          "key": "C",
+          "text": "False"
+        },
+        {
+          "key": "D",
+          "text": "True"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 51,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class box\n{\n    public int volume;\n    int width;\n    int height;\n    int length;\n\n    public box(int w, int h, int l)\n    {\n        this.width = w;\n        this.height = h;\n        this.length = l;\n    }\n\n    ~box()\n    {\n        volume = this.width * this.length * this.height;\n        System.Console.WriteLine(volume);\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        box b = new box(4, 5, 9);\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compile Error"
+        },
+        {
+          "key": "B",
+          "text": "180"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "Code executes successfully but prints nothing"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 52,
+      "question": "Which is keyword meaning access is limited to the current assembly or types derived from the defining class in the current assembly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Private"
+        },
+        {
+          "key": "B",
+          "text": "Internal"
+        },
+        {
+          "key": "C",
+          "text": "Protected internal"
+        },
+        {
+          "key": "D",
+          "text": "public"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 53,
+      "question": "You are reviewing a C# program for possible inaccuracy in results. You evaluate the following assignments:\nWhich on the following expressions returns a value of false?",
+      "codeSnippet": "double p = 4.5;\nobject o1 = p;\nobject o2 = p;",
+      "options": [
+        {
+          "key": "A",
+          "text": "o1.Equals(o2)"
+        },
+        {
+          "key": "B",
+          "text": "o1 == o2"
+        },
+        {
+          "key": "C",
+          "text": "(double)o1 == (double)o2"
+        },
+        {
+          "key": "D",
+          "text": "(int)(double)o1 == (int)(double)o2"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 54,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Func1(int var_n)\n        {\n            var_n += 20;\n            Console.Write(var_n);\n        }\n\n        static void Func2(ref int var_n)\n        {\n            var_n += 20;\n            Console.Write(var_n);\n        }\n\n        static void Main(string[] args)\n        {\n            int var_n = 1;\n            Func1(var_n);\n            Console.Write(var_n);\n            Func2(ref var_n);\n            Console.Write(var_n);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "2112121 // giống câu C???"
+        },
+        {
+          "key": "B",
+          "text": "1121211"
+        },
+        {
+          "key": "C",
+          "text": "2112121"
+        },
+        {
+          "key": "D",
+          "text": "1111"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 55,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int i;\n    for (i = 0; i < 5; i++)\n    {\n    }\n    System.Console.WriteLine(i);\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "0, 1, 2, 3, 4, 5"
+        },
+        {
+          "key": "C",
+          "text": "0, 1, 2, 3, 4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        },
+        {
+          "key": "E",
+          "text": "Another Answer"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 56,
+      "question": "Which of the following statements correctly describes ComboBoxes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only allow data input by textbox"
+        },
+        {
+          "key": "B",
+          "text": "Allow to select one or more objects from ListBox"
+        },
+        {
+          "key": "C",
+          "text": "It displays a text box combined with a ListBox"
+        },
+        {
+          "key": "D",
+          "text": "No drop down list"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 57,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class Program\n{\n    static void Main(string[] args)\n    {\n        p();\n        void p()\n        {\n            System.Console.Write(\"hi\");\n        }\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "hi infinite times"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "hi // không chắc lắm"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 58,
+      "question": "Which class encapsulates the runtime operation of a Windows Forms application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Button"
+        },
+        {
+          "key": "B",
+          "text": "OpenFileDialog"
+        },
+        {
+          "key": "C",
+          "text": "Form"
+        },
+        {
+          "key": "D",
+          "text": "Application"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 59,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class box\n{\n    public int volume;\n    int width;\n    int height;\n    int length;\n\n    public box(int w, int h, int l)\n    {\n        width = w;\n        height = h;\n        length = l;\n    }\n\n    public ~box() \t\tpublic\n    {\n        volume = width * length * height;\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        box b = new box(4, 5, 9);\n        System.Console.WriteLine(b.volume);\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "Compile Error"
+        },
+        {
+          "key": "C",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "180"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 60,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "abstract class A\n{\n    public int i;\n    public abstract void display();\n}\nclass B : A\n{\n    public int j;\n    public int sum;\n    public override void display()\n    {\n        sum = i + j;\n        System.Console.WriteLine(\"{0}, {1}\", +i, +j);\n        System.Console.WriteLine(sum);\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        A obj = new B();\n        obj.i = 2;\n        B obj1 = new B();\n        obj1.j = 10;\n        obj.display();\n        System.Console.ReadLine();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "2, 10 12"
+        },
+        {
+          "key": "B",
+          "text": "0, 0 0"
+        },
+        {
+          "key": "C",
+          "text": "0, 10 10"
+        },
+        {
+          "key": "D",
+          "text": "2, 0 2"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 61,
+      "question": "You are developing a console-based application by using the C# programming language. You need to write code that reads the next character or function key pressed by the user. The code should be able to act on the characters as they are pressed. Which of the following methods should you use to accomplish this task?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.OpenStandardInput();"
+        },
+        {
+          "key": "B",
+          "text": "Console.Read();"
+        },
+        {
+          "key": "C",
+          "text": "Console.ReadKey();"
+        },
+        {
+          "key": "D",
+          "text": "Console.ReadLine();"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 62,
+      "question": "You are developing a desktop-based application that manages inventory. When a new item record is created, the application fires an event. You need to pass the newly added item as part of the event so that the method handling the event can use this information. What should you do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Create a custom class derived from the EventArgs class. Use an object of this class to hold the event related data."
+        },
+        {
+          "key": "B",
+          "text": "Use the EventHandler delegate to hold the event related data."
+        },
+        {
+          "key": "C",
+          "text": "Use an object of EventArgs class to hold the event related data."
+        },
+        {
+          "key": "D",
+          "text": "Use the delegate keyword to define custom event related data."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 63,
+      "question": "You are developing a C# program. You write the following code:\nHow many times will the control enter the while loop?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            int var_x = 0;\n            while (var_x < 5)\n            {\n                if (var_x == 3)\n                    break;\n                var_x++;\n            }\n            Console.ReadKey();\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 64,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "class number\n{\n    int length = 50;\n    public int number1\n    {\n        get\n        {\n            return length;\n        }\n        set\n        {\n            length = value;\n        }\n    }\n}\nclass Program\n{\n    public static void Main(string[] args)\n    {\n        number p = new number();\n        p.number1 = p.number1 + 40;\n        int k = p.number1 * 3 / 9;\n        System.Console.WriteLine(k);\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "180"
+        },
+        {
+          "key": "B",
+          "text": "30"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 65,
+      "question": "What is Code Access Security?",
+      "options": [
+        {
+          "key": "A",
+          "text": "None of the above."
+        },
+        {
+          "key": "B",
+          "text": "It prevents unauthorized access of source code."
+        },
+        {
+          "key": "C",
+          "text": "It prevents unauthorized access of resources and operations, and restricts the code to perform particular tasks."
+        },
+        {
+          "key": "D",
+          "text": "It prevents unauthorized access of dll and exe."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 66,
+      "question": "Choose the correct statements among the following:",
+      "options": [
+        {
+          "key": "A",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "B",
+          "text": "An abstract method does not have implementation"
+        },
+        {
+          "key": "C",
+          "text": "An abstract method can take either static or virtual modifiers"
+        },
+        {
+          "key": "D",
+          "text": "An abstract method can be declared only in abstract class"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 67,
+      "question": "Which among the following is the correct statement: Constructors are used to?",
+      "options": [
+        {
+          "key": "A",
+          "text": "none of the mentioned"
+        },
+        {
+          "key": "B",
+          "text": "initialize the objects"
+        },
+        {
+          "key": "C",
+          "text": "construct the data members"
+        },
+        {
+          "key": "D",
+          "text": "initialize the objects & construct the data members"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 68,
+      "question": "You want to add a control to your form that allows user to set a particular option in a group on or off. Which control would you choose?",
+      "options": [
+        {
+          "key": "A",
+          "text": "CheckedListBox"
+        },
+        {
+          "key": "B",
+          "text": "CheckBox"
+        },
+        {
+          "key": "C",
+          "text": "RadioButton"
+        },
+        {
+          "key": "D",
+          "text": "ListBox"
+        },
+        {
+          "key": "E",
+          "text": "Button"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 69,
+      "question": "Garbage collection includes _____ generations.",
+      "options": [
+        {
+          "key": "A",
+          "text": "two"
+        },
+        {
+          "key": "B",
+          "text": "one"
+        },
+        {
+          "key": "C",
+          "text": "five"
+        },
+        {
+          "key": "D",
+          "text": "three"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 70,
+      "question": "What mouse user input event is raised when the user releases any pressed mouse buttons?",
+      "options": [
+        {
+          "key": "A",
+          "text": "MouseEnter"
+        },
+        {
+          "key": "B",
+          "text": "MouseLeave"
+        },
+        {
+          "key": "C",
+          "text": "MouseUp"
+        },
+        {
+          "key": "D",
+          "text": "MouseDown"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 71,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int m = 10, n = 5, p = 20;\n    bool b1 = m * p / n <= p * n / m;\n    int l = p - 2 * m;\n    bool b2 = l == 0;\n    int z = Convert.ToInt32(b2);\n    int k = Convert.ToInt32(b1);\n    System.Console.Write(k);\n    System.Console.Write(z);\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "01"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "11"
+        },
+        {
+          "key": "D",
+          "text": "00"
+        },
+        {
+          "key": "E",
+          "text": "Another Answer"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 72,
+      "question": "Which of the following statements is correct about Managed Code?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Managed code is the code where resources are Garbage Collected."
+        },
+        {
+          "key": "B",
+          "text": "Managed code is the code that is written to target the services of the CLR."
+        },
+        {
+          "key": "C",
+          "text": "Managed code is the code that can run on top of Linux."
+        },
+        {
+          "key": "D",
+          "text": "Managed code is the code that is compiled by the JIT compilers."
+        },
+        {
+          "key": "E",
+          "text": "Managed code is the code that runs on top of Windows."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 73,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nusing System.Threading;\n\nnamespace Exam\n{\n    class Program\n    {\n        static void Func(int var_a, ref int var_b, out int var_c)\n        {\n            var_c = 2;\n            for (int i = var_a; i <= var_b * var_b; i++)\n            {\n                var_c *= i;\n            }\n            var_b = var_a + var_c;\n        }\n\n        static void Main(string[] args)\n        {\n            int var_a = 4, var_b = 2, var_c = 1;\n            Func(var_a, ref var_b, out var_c);\n            Console.WriteLine(\"{0} {1} {2}\", var_a, var_b, var_c);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 11 7"
+        },
+        {
+          "key": "B",
+          "text": "5 13 8"
+        },
+        {
+          "key": "C",
+          "text": "5 11 7"
+        },
+        {
+          "key": "D",
+          "text": "4 12 8"
+        },
+        {
+          "key": "E",
+          "text": "Another Answer"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 74,
+      "question": "Which of the following properties and methods can be used to find the index of a selected item in a ListBox control?",
+      "options": [
+        {
+          "key": "A",
+          "text": "SelectingIndex"
+        },
+        {
+          "key": "B",
+          "text": "IndexOfSelected"
+        },
+        {
+          "key": "C",
+          "text": "SelectedIndex"
+        },
+        {
+          "key": "D",
+          "text": "IndexSelected"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 75,
+      "question": "Which of the following is the correct result for the given statement in the C#.NET statement given below?",
+      "codeSnippet": "p = q\n\n\nstruct employee\n{\n    private int employee_id;\n    private string city;\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        employee q = new employee();\n        employee p;\n        p = q;\n        System.Console.ReadKey();\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "Once assignment is over, q will go out of scope and hence get exited forever"
+        },
+        {
+          "key": "B",
+          "text": "Address of first element of q will get copied into p"
+        },
+        {
+          "key": "C",
+          "text": "Elements of q will be copied into corresponding elements of p"
+        },
+        {
+          "key": "D",
+          "text": "Address stored in q will get copied into p"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 76,
+      "question": "Which of the following integral type can hold a value of any size?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BigInteger"
+        },
+        {
+          "key": "B",
+          "text": "Int32"
+        },
+        {
+          "key": "C",
+          "text": "Double"
+        },
+        {
+          "key": "D",
+          "text": "Long"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 77,
+      "question": "Difference between keywords VAR and DYNAMIC?   (LẶP)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Var is a type of variable where declaration is done at compile time by compiler while Dynamic declaration is achieved at runtime by compiler // Hào, Hoàng"
+        },
+        {
+          "key": "B",
+          "text": "Var is introduced in C# (3.0) and Dynamic is introduced in C# (4.0)"
+        },
+        {
+          "key": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "For Var Error is caught at compile time and for Dynamic Error is caught at runtime"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 78,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            int var_i, var_j;\n            for (var_i = 1, var_j = var_i; var_i <= 3 && var_j >= 0; var_i++, var_j--)\n            {\n                if (var_i == var_j)\n                    continue;\n                else\n                    Console.Write(var_j);\n            }\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "01"
+        },
+        {
+          "key": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 79,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            for (int i = 0; i < 4; i++)\n            {\n                for (int j = 0; j < 3; j++)\n                {\n                    if (i > 1)\n                        continue;\n                    Console.Write(\"1\");\n                }\n            }\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "1111"
+        },
+        {
+          "key": "B",
+          "text": "Another Answer"
+        },
+        {
+          "key": "C",
+          "text": "111"
+        },
+        {
+          "key": "D",
+          "text": "111111"
+        },
+        {
+          "key": "E",
+          "text": "Prints 1 infinite times"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 80,
+      "question": "What method starts the Windows Forms application with the Form1 window?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Change.Run"
+        },
+        {
+          "key": "B",
+          "text": "Application.Run"
+        },
+        {
+          "key": "C",
+          "text": "Special.Run"
+        },
+        {
+          "key": "D",
+          "text": "Open.Run"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 81,
+      "question": "The technique that allow code to make function calls to .NET applications on other processes and on other machines is",
+      "options": [
+        {
+          "key": "A",
+          "text": ".NET RMT"
+        },
+        {
+          "key": "B",
+          "text": ".NET Threading"
+        },
+        {
+          "key": "C",
+          "text": ".NET Remoting // GPT, Hoàng"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 82,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class ClassExam\n    {\n        public double Func(int var_n, params int[] arr)\n        {\n            int var_s = 1;\n            for (int i = 0; i < var_n; i++)\n                var_s *= arr[i];\n            return var_s / var_n;\n        }\n    }\n    class Program\n    {\n        static void Main(string[] args)\n        {\n            ClassExam obj = new ClassExam();\n            Console.WriteLine(obj.Func(4, 1, 3, 2, 3));\n            Console.ReadKey();\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "3.5"
+        },
+        {
+          "key": "B",
+          "text": "4.5"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "Another Answer"
+        },
+        {
+          "key": "E",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 83,
+      "question": "The correct way to implement a write only property add in a math class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "class math\n{\n    int ad;\n    public int add\n    {\n        get\n        {\n            return ad;\n        }\n        set\n        {\n            ad = value;\n        }\n    }\n}"
+        },
+        {
+          "key": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "C",
+          "text": "class math\n{\n    int ad;\n    public int add\n    {\n        set\n        {\n            ad = value;\n        }\n    }\n}"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 84,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "using System;\nnamespace Exam\n{\n    class Program\n    {\n        static int Func(out int var_x)\n        {\n            int var_s = 1;\n            var_x = 7;\n            for (int i = 1; i <= var_x; i++)\n                var_s = var_s * i;\n            return var_s;\n        }\n        static void Main(string[] args)\n        {\n            int var_x;\n            int var_s = Func(out var_x);\n            Console.Write(var_s);\n        }\n    }\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "5400"
+        },
+        {
+          "key": "B",
+          "text": "3500"
+        },
+        {
+          "key": "C",
+          "text": "4490"
+        },
+        {
+          "key": "D",
+          "text": "5040"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 85,
+      "question": "Which statement correctly defines Interfaces in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Interfaces consists of data static in nature and static methods"
+        },
+        {
+          "key": "B",
+          "text": "Interfaces consists of only method declaration"
+        },
+        {
+          "key": "C",
+          "text": "Interfaces cannot be inherited"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 86,
+      "question": "Consider a class maths and we had a property called a sum.b is a reference to a maths object and we want the statement b.sum = 10 to fail. Which of the following is the correct solution to ensure this functionality?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Declare sum property with get, set and normal accessors"
+        },
+        {
+          "key": "B",
+          "text": "Declare sum property with only get accessor"
+        },
+        {
+          "key": "C",
+          "text": "None of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "Declare sum property with both get and set accessors"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 87,
+      "question": "Wrong statement about inheritance in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A derived class object contains all base class data"
+        },
+        {
+          "key": "B",
+          "text": "In inheritance chain, object construction begins from base class towards derived class"
+        },
+        {
+          "key": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "key": "D",
+          "text": "Inheritance cannot extend base class functionality"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 88,
+      "question": "If no access modifier for a class is specified, then class accessibility is defined as?",
+      "options": [
+        {
+          "key": "A",
+          "text": "internal"
+        },
+        {
+          "key": "B",
+          "text": "protected"
+        },
+        {
+          "key": "C",
+          "text": "private"
+        },
+        {
+          "key": "D",
+          "text": "public"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 89,
+      "question": "Garbage collection includes _____ generations.",
+      "options": [
+        {
+          "key": "A",
+          "text": "three"
+        },
+        {
+          "key": "B",
+          "text": "one"
+        },
+        {
+          "key": "C",
+          "text": "five"
+        },
+        {
+          "key": "D",
+          "text": "two"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 90,
+      "question": "Which is keyword used to define variables with a fixed, unalterable value and the value assigned to a constant variable must be known at compile time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ref"
+        },
+        {
+          "key": "B",
+          "text": "out"
+        },
+        {
+          "key": "C",
+          "text": "params"
+        },
+        {
+          "key": "D",
+          "text": "const"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 91,
+      "question": "5: Correct way to find if contents of two strings are equal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "if (s1 = s2)"
+        },
+        {
+          "key": "B",
+          "text": "if (s1 is s2)"
+        },
+        {
+          "key": "C",
+          "text": "if (strcmp (s1, s2))"
+        },
+        {
+          "key": "D",
+          "text": "if (s1 != s2)"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 92,
+      "question": "Which advanced input control generates a hierarchical view of information similar to a file structure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "CheckListBox"
+        },
+        {
+          "key": "B",
+          "text": "ListView"
+        },
+        {
+          "key": "C",
+          "text": "MaskedTextBox"
+        },
+        {
+          "key": "D",
+          "text": "TreeView"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 93,
+      "question": "Which of the following is the incorrect way to add a control to a form at design time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Select a control in the Toolbox and draw the form with the mouse"
+        },
+        {
+          "key": "B",
+          "text": "Select a control in the Toolbox then press Enter key"
+        },
+        {
+          "key": "C",
+          "text": "Select the control in the PropertiesBox and drag it to the form"
+        },
+        {
+          "key": "D",
+          "text": "Double-click the control in the Toolbox"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 94,
+      "question": "What will be the output of the following C# code?",
+      "codeSnippet": "static void Main(string[] args)\n{\n    int i = 546;\n    object o = i;\n    int n = (int)o;\n    o = 70;\n    System.Console.WriteLine(\"The value-type value = {0}\", n);\n    System.Console.WriteLine(\"The object-type value = {0}\", o);\n    System.Console.ReadKey();\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "546, 546"
+        },
+        {
+          "key": "B",
+          "text": "70, 546"
+        },
+        {
+          "key": "C",
+          "text": "546, 0"
+        },
+        {
+          "key": "D",
+          "text": "546, 70"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 95,
+      "question": "You are C# developer who is developing a Windows application. You need to provide derived classes the ability to share common functionality with base classes but still define their own unique behavior. Which object-oriented programming concept should you use to accomplish this functionality?",
+      "options": [
+        {
+          "key": "A",
+          "text": "abstraction"
+        },
+        {
+          "key": "B",
+          "text": "inheritance ⭐️"
+        },
+        {
+          "key": "C",
+          "text": "encapsulation"
+        },
+        {
+          "key": "D",
+          "text": "polymorphism //đáp án KL"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 96,
+      "question": "You are developing a console-based application by using the C# programming language. You need to write code that read the next character or function key pressed by the user. The code should be able act on the characters as they are pressed. Which of the following methods should you use to accomplish this task?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.Read();"
+        },
+        {
+          "key": "B",
+          "text": "Console.OpenStandardInput();"
+        },
+        {
+          "key": "C",
+          "text": "Console.ReadKey();"
+        },
+        {
+          "key": "D",
+          "text": "Console.ReadLine();"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 97,
+      "question": "Suppose that you defined a class Scenario that defines functionality for running customized pivot transform on large data sets. You do not want the functionality of this class to be inherited into derived classes. What keyword should you use to define the Scenario class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sealed"
+        },
+        {
+          "key": "B",
+          "text": "internal"
+        },
+        {
+          "key": "C",
+          "text": "private"
+        },
+        {
+          "key": "D",
+          "text": "abstract"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 98,
+      "question": "Which of the following statements is correct about the .NET Framework?",
+      "options": [
+        {
+          "key": "A",
+          "text": ".NET Framework uses DCOM for creating unmanaged applications."
+        },
+        {
+          "key": "B",
+          "text": ".NET Framework uses DCOM for making transition between managed and unmanaged code."
+        },
+        {
+          "key": "C",
+          "text": ".NET Framework uses COM+ services while creating Distributed Applications."
+        },
+        {
+          "key": "D",
+          "text": ".NET Framework uses DCOM for achieving language interoperability."
+        },
+        {
+          "key": "E",
+          "text": ".NET Framework is built on the DCOM technology."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 99,
+      "question": "Which of the following properties and methods can be used to find the index of a selected item in a ListBox control?",
+      "options": [
+        {
+          "key": "A",
+          "text": "IndexOfSelected"
+        },
+        {
+          "key": "B",
+          "text": "IndexSelected"
+        },
+        {
+          "key": "C",
+          "text": "SelectingIndex"
+        },
+        {
+          "key": "D",
+          "text": "SelectedIndex"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 100,
+      "question": "Which of the following is not a valid data type in .Net?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Int16"
+        },
+        {
+          "key": "B",
+          "text": "Double"
+        },
+        {
+          "key": "C",
+          "text": "MIME"
+        },
+        {
+          "key": "D",
+          "text": "Int32"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 101,
+      "question": "IL in .Net stands for _____?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Intermediate Local"
+        },
+        {
+          "key": "B",
+          "text": "International Language"
+        },
+        {
+          "key": "C",
+          "text": "Intermediate Language"
+        },
+        {
+          "key": "D",
+          "text": "Interoperate Language"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 102,
+      "question": "Which of the following properties and methods can be used to find the index of a selected item in a ListBox control?",
+      "options": [
+        {
+          "key": "A",
+          "text": "IndexOfSelected"
+        },
+        {
+          "key": "B",
+          "text": "IndexSelected"
+        },
+        {
+          "key": "C",
+          "text": "SelectingIndex"
+        },
+        {
+          "key": "D",
+          "text": "SelectedIndex ---------------------------------------CỦA KHOA LÊ GỞI TỚI ĐÂY----------------------------------------"
+        }
+      ],
+      "correctAnswer": "D"
+    }
+  ]
+}

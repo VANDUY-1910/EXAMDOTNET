@@ -1,0 +1,129 @@
+{
+  "id": "dotnet-fundamentals",
+  "title": "dotnet-fundamentals",
+  "totalQuestions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Kết quả in ra màn hình của đoạn code C# sau là gì?",
+      "codeSnippet": "int a = 5;\nobject b = a; // Boxing\na = 10;\nConsole.WriteLine($\"{a} - {b}\");",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 - 10"
+        },
+        {
+          "key": "B",
+          "text": "5 - 5"
+        },
+        {
+          "key": "C",
+          "text": "10 - 5"
+        },
+        {
+          "key": "D",
+          "text": "Lỗi runtime InvalidCastException"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Biến `b` lưu bản sao giá trị `5` được boxing trên heap. Khi `a` thay đổi thành `10`, giá trị trong `b` vẫn là `5`."
+    },
+    {
+      "id": 2,
+      "question": "Trong ASP.NET Core Dependency Injection, vòng đời (lifetime) nào tạo một instance mới cho mỗi HTTP request và dùng chung trong suốt request đó?",
+      "options": [
+        {
+          "key": "A",
+          "text": "AddTransient"
+        },
+        {
+          "key": "B",
+          "text": "AddScoped"
+        },
+        {
+          "key": "C",
+          "text": "AddSingleton"
+        },
+        {
+          "key": "D",
+          "text": "AddStatic"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "`AddScoped` tạo một instance duy nhất cho mỗi scope (mặc định là mỗi HTTP request trong ASP.NET Core)."
+    },
+    {
+      "id": 3,
+      "question": "Đầu ra của truy vấn LINQ sử dụng Deferred Execution dưới đây là gì?",
+      "codeSnippet": "var numbers = new List<int> { 1, 2, 3 };\nvar query = numbers.Where(n => n > 1);\nnumbers.Add(4);\n\nConsole.WriteLine(string.Join(\", \", query));",
+      "options": [
+        {
+          "key": "A",
+          "text": "2, 3"
+        },
+        {
+          "key": "B",
+          "text": "2, 3, 4"
+        },
+        {
+          "key": "C",
+          "text": "1, 2, 3, 4"
+        },
+        {
+          "key": "D",
+          "text": "Lỗi Collection was modified"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "`Where` thực thi theo cơ chế Deferred Execution — truy vấn chỉ thực sự chạy khi được duyệt trong `string.Join`, lúc này `numbers` đã có thêm phần tử `4`."
+    },
+    {
+      "id": 4,
+      "question": "Phát biểu nào đúng về `record` trong C# 9 trở lên?",
+      "options": [
+        {
+          "key": "A",
+          "text": "`record` luôn là kiểu giá trị (value type) giống `struct`"
+        },
+        {
+          "key": "B",
+          "text": "Hai instance `record` có cùng giá trị các thuộc tính sẽ bằng nhau khi so sánh bằng `==`"
+        },
+        {
+          "key": "C",
+          "text": "`record` không thể kế thừa từ một `record` khác"
+        },
+        {
+          "key": "D",
+          "text": "`record` không hỗ trợ biểu thức `with`"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "`record` mặc định là reference type nhưng có value-based equality (so sánh theo giá trị các thuộc tính) và hỗ trợ non-destructive mutation qua từ khóa `with`."
+    },
+    {
+      "id": 5,
+      "question": "Khi sử dụng `async`/`await` trong C#, kiểu trả về nào nên tránh dùng cho các phương thức bất đồng bộ thông thường (ngoại trừ event handler)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Task"
+        },
+        {
+          "key": "B",
+          "text": "Task<T>"
+        },
+        {
+          "key": "C",
+          "text": "ValueTask<T>"
+        },
+        {
+          "key": "D",
+          "text": "void"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Phương thức `async void` không thể được `await` và exception ném ra bên trong không thể bắt bằng `try/catch` ở caller, dễ làm crash tiến trình."
+    }
+  ]
+}

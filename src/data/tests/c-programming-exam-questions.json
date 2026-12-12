@@ -1,0 +1,4228 @@
+{
+  "id": "c-programming-exam-questions",
+  "title": "C# Programming Exam Questions",
+  "totalQuestions": 183,
+  "questions": [
+    {
+      "id": 1,
+      "question": "CLR is the .NET equivalent of _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Java Virtual Machine"
+        },
+        {
+          "key": "B",
+          "text": "Common Language Runtime"
+        },
+        {
+          "key": "C",
+          "text": "Common Type System"
+        },
+        {
+          "key": "D",
+          "text": "Common Language Specification"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 2,
+      "question": "Boxing converts a value type on the stack to an ______ on the heap.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bool type"
+        },
+        {
+          "key": "B",
+          "text": "Instance type"
+        },
+        {
+          "key": "C",
+          "text": "Class type"
+        },
+        {
+          "key": "D",
+          "text": "Object type"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 3,
+      "question": "The character pair ?: is a________________available in C#.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unary operator"
+        },
+        {
+          "key": "B",
+          "text": "Ternary operator"
+        },
+        {
+          "key": "C",
+          "text": "Decision operator"
+        },
+        {
+          "key": "D",
+          "text": "Functional operator"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 4,
+      "question": "In C#, all binary operators are ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Center-associative"
+        },
+        {
+          "key": "B",
+          "text": "Right-associative"
+        },
+        {
+          "key": "C",
+          "text": "Left-associative"
+        },
+        {
+          "key": "D",
+          "text": "Top-associative"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "An _______ is a symbol that tells the computer to perform certain\nmathematical or logical manipulations.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Operator"
+        },
+        {
+          "key": "B",
+          "text": "Expression"
+        },
+        {
+          "key": "C",
+          "text": "Condition"
+        },
+        {
+          "key": "D",
+          "text": "Logic"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 6,
+      "question": "A _____ is any valid C# variable ending with a colon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "goto"
+        },
+        {
+          "key": "B",
+          "text": "Label"
+        },
+        {
+          "key": "C",
+          "text": "Logical"
+        },
+        {
+          "key": "D",
+          "text": "Bitwise"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 7,
+      "question": "C# has _______ operator, useful for making two way decisions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Looping"
+        },
+        {
+          "key": "B",
+          "text": "Functional"
+        },
+        {
+          "key": "C",
+          "text": "Exponential"
+        },
+        {
+          "key": "D",
+          "text": "Conditional"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 8,
+      "question": "________causes the loop to continue with the next iteration after skipping\nany statements in between.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Loop"
+        },
+        {
+          "key": "B",
+          "text": "Exit"
+        },
+        {
+          "key": "C",
+          "text": "Break"
+        },
+        {
+          "key": "D",
+          "text": "Continue"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 9,
+      "question": "An ____ is a group of contiguous or related data items that share a\ncommon name.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Operator"
+        },
+        {
+          "key": "B",
+          "text": "Integer"
+        },
+        {
+          "key": "C",
+          "text": "Exponential"
+        },
+        {
+          "key": "D",
+          "text": "Array"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 10,
+      "question": "Arrays in C# are ______ objects.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reference"
+        },
+        {
+          "key": "B",
+          "text": "Logical"
+        },
+        {
+          "key": "C",
+          "text": "Value"
+        },
+        {
+          "key": "D",
+          "text": "Arithmetic"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 11,
+      "question": "Multidimensional arrays are sometimes called _______ Arrays.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Square"
+        },
+        {
+          "key": "B",
+          "text": "Triangular"
+        },
+        {
+          "key": "C",
+          "text": "Rectangular"
+        },
+        {
+          "key": "D",
+          "text": "Cube"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 12,
+      "question": "______ parameters are used to pass results back to the calling method.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Input"
+        },
+        {
+          "key": "B",
+          "text": "Reference"
+        },
+        {
+          "key": "C",
+          "text": "Value"
+        },
+        {
+          "key": "D",
+          "text": "Output"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 13,
+      "question": "The formal-parameter-list is always enclosed in _______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Square"
+        },
+        {
+          "key": "B",
+          "text": "Semicolon"
+        },
+        {
+          "key": "C",
+          "text": "Parenthesis"
+        },
+        {
+          "key": "D",
+          "text": "Colon"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 14,
+      "question": "_______ variables are visible only in the block they are declared.",
+      "options": [
+        {
+          "key": "A",
+          "text": "System"
+        },
+        {
+          "key": "B",
+          "text": "Global"
+        },
+        {
+          "key": "C",
+          "text": "Local"
+        },
+        {
+          "key": "D",
+          "text": "Console"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 15,
+      "question": "C# does not support _____ constructors.",
+      "options": [
+        {
+          "key": "A",
+          "text": "parameterized"
+        },
+        {
+          "key": "B",
+          "text": "parameter-less"
+        },
+        {
+          "key": "C",
+          "text": "Class"
+        },
+        {
+          "key": "D",
+          "text": "Method"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 16,
+      "question": "A structure in C# provides a unique way of packing together data of ______\ntypes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Different"
+        },
+        {
+          "key": "B",
+          "text": "Same"
+        },
+        {
+          "key": "C",
+          "text": "Invoking"
+        },
+        {
+          "key": "D",
+          "text": "Calling"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 17,
+      "question": "Struct’s data members are ____________ by default.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Protected"
+        },
+        {
+          "key": "B",
+          "text": "Public"
+        },
+        {
+          "key": "C",
+          "text": "Private"
+        },
+        {
+          "key": "D",
+          "text": "Default"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 18,
+      "question": "A _______ creates an object by copying variables from another object.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Copy constructor"
+        },
+        {
+          "key": "B",
+          "text": "Default constructor"
+        },
+        {
+          "key": "C",
+          "text": "Invoking constructor"
+        },
+        {
+          "key": "D",
+          "text": "Calling constructor"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 19,
+      "question": "The methods that have the same name, but different parameter lists and\ndifferent definitions is called______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Method Overloading"
+        },
+        {
+          "key": "B",
+          "text": "Method Overriding"
+        },
+        {
+          "key": "C",
+          "text": "Method Overwriting"
+        },
+        {
+          "key": "D",
+          "text": "Method Overreading"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 20,
+      "question": "The C# provides special methods known as _____ methods to provide\naccess to data members.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Loop"
+        },
+        {
+          "key": "B",
+          "text": "Functions"
+        },
+        {
+          "key": "C",
+          "text": "Methods"
+        },
+        {
+          "key": "D",
+          "text": "Accessor"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 21,
+      "question": "When an instance method declaration includes the abstract modifier, the\nmethod is said to be an ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Abstract method"
+        },
+        {
+          "key": "B",
+          "text": "Instance method"
+        },
+        {
+          "key": "C",
+          "text": "Sealed method"
+        },
+        {
+          "key": "D",
+          "text": "Expression method"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 22,
+      "question": "The theory of _____ implies that user can control the access to a class,\nmethod, or variable.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Data hiding"
+        },
+        {
+          "key": "B",
+          "text": "Encapsulation"
+        },
+        {
+          "key": "C",
+          "text": "Information Hiding"
+        },
+        {
+          "key": "D",
+          "text": "Polymorphism"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 23,
+      "question": "Inheritance is ______ in nature.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Commutative"
+        },
+        {
+          "key": "B",
+          "text": "Associative"
+        },
+        {
+          "key": "C",
+          "text": "Transitive"
+        },
+        {
+          "key": "D",
+          "text": "Iterative"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 24,
+      "question": "The point at which an exception is thrown is called the _______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Default point"
+        },
+        {
+          "key": "B",
+          "text": "Invoking point"
+        },
+        {
+          "key": "C",
+          "text": "Calling point"
+        },
+        {
+          "key": "D",
+          "text": "Throw point"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 25,
+      "question": "In C#, having unreachable code is always an _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Method"
+        },
+        {
+          "key": "B",
+          "text": "Function"
+        },
+        {
+          "key": "C",
+          "text": "Error"
+        },
+        {
+          "key": "D",
+          "text": "Iterative"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 26,
+      "question": "C# treats the multiple catch statements like cases in a _____________\nstatement.",
+      "options": [
+        {
+          "key": "A",
+          "text": "If"
+        },
+        {
+          "key": "B",
+          "text": "Switch"
+        },
+        {
+          "key": "C",
+          "text": "For"
+        },
+        {
+          "key": "D",
+          "text": "While"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 27,
+      "question": "C# supports a technique known as________, which allows a method to\nspecify explicitly the name of the interface it is implementing.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Method Implementaion"
+        },
+        {
+          "key": "B",
+          "text": "Implicit Interface Implementation"
+        },
+        {
+          "key": "C",
+          "text": "Explicit Interface Implementation"
+        },
+        {
+          "key": "D",
+          "text": "Iterative Interface Implementation"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 28,
+      "question": "The reason that C# does not support multiple inheritances is because of\n______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Method collision"
+        },
+        {
+          "key": "B",
+          "text": "Name collision"
+        },
+        {
+          "key": "C",
+          "text": "Function collision"
+        },
+        {
+          "key": "D",
+          "text": "Interface collision"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 29,
+      "question": "_______ is a set of devices through which a user communicates with a\nsystem using interactive set of commands.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console"
+        },
+        {
+          "key": "B",
+          "text": "System"
+        },
+        {
+          "key": "C",
+          "text": "Keyboard"
+        },
+        {
+          "key": "D",
+          "text": "Monitor"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 30,
+      "question": "Exponential formatting character (‘E’ or ‘e’) converts a given value to string\nin the form of _______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "m.dddd E+xxx"
+        },
+        {
+          "key": "B",
+          "text": "m.dddd"
+        },
+        {
+          "key": "C",
+          "text": "E+xxx"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 31,
+      "question": "The ______ are the Graphical User Interface (GUI) components created for\nweb based interactions..",
+      "options": [
+        {
+          "key": "A",
+          "text": "Web forms"
+        },
+        {
+          "key": "B",
+          "text": "Window Forms"
+        },
+        {
+          "key": "C",
+          "text": "Application Forms"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 32,
+      "question": "In Microsoft Visual Studio, ______ technology and a programming\nlanguage such as C# is used to create a Web based application.",
+      "options": [
+        {
+          "key": "A",
+          "text": "JAVA"
+        },
+        {
+          "key": "B",
+          "text": "J#"
+        },
+        {
+          "key": "C",
+          "text": "VB.NET"
+        },
+        {
+          "key": "D",
+          "text": "ASP.NET"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 33,
+      "question": "The controls available in the tool box of the ______ are used to create the\nuser interface of a web based application.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Microsoft visual studio IDE"
+        },
+        {
+          "key": "B",
+          "text": "Application window"
+        },
+        {
+          "key": "C",
+          "text": "Web forms"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 34,
+      "question": "The infrastructure that supports these dynamic operations at run time is called\nthe__________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "CLR"
+        },
+        {
+          "key": "B",
+          "text": "CTS"
+        },
+        {
+          "key": "C",
+          "text": "CLS"
+        },
+        {
+          "key": "D",
+          "text": "DLR"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 35,
+      "question": "The___________keyword is new to C# 4.0, and is used to tell the compiler that\na variable's type can change or that it is not known until runtime.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Covariance"
+        },
+        {
+          "key": "B",
+          "text": "dynamic"
+        },
+        {
+          "key": "C",
+          "text": "Contravariance"
+        },
+        {
+          "key": "D",
+          "text": "Object"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 36,
+      "question": "_______ methods are not supported for dynamic types.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anonymous"
+        },
+        {
+          "key": "B",
+          "text": "Static"
+        },
+        {
+          "key": "C",
+          "text": "Abstract"
+        },
+        {
+          "key": "D",
+          "text": "Extension"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 37,
+      "question": "myMobile.Accept(55, inReject: false); Above statement is an example of which\nnew concept of C# 4.0?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Named Parameters"
+        },
+        {
+          "key": "B",
+          "text": "Optional Parameters"
+        },
+        {
+          "key": "C",
+          "text": "dynamic"
+        },
+        {
+          "key": "D",
+          "text": "Variance"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 38,
+      "question": "COM Interop is simplified in C#4.0 e.g.var doc =\nApplication.GetDocument(\"MyFile.txt\"); In above statement_______ keyword was\nessential in parameters of GetDocument() in previous versions of C#.",
+      "options": [
+        {
+          "key": "A",
+          "text": "out"
+        },
+        {
+          "key": "B",
+          "text": "named"
+        },
+        {
+          "key": "C",
+          "text": "base"
+        },
+        {
+          "key": "D",
+          "text": "ref"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 39,
+      "question": "Covariance and Contravariance are new features introduced in C#\n4.0.True/False?",
+      "options": [
+        {
+          "key": "A",
+          "text": "False"
+        },
+        {
+          "key": "B",
+          "text": "True"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 40,
+      "question": "_________parameters allows you to give a method parameter a default value\nso that you do not have to specify it every time you call the method.",
+      "options": [
+        {
+          "key": "A",
+          "text": "optional"
+        },
+        {
+          "key": "B",
+          "text": "named"
+        },
+        {
+          "key": "C",
+          "text": "out"
+        },
+        {
+          "key": "D",
+          "text": "ref"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 41,
+      "question": "Duck typing is implemented by using_________ keyword.",
+      "options": [
+        {
+          "key": "A",
+          "text": "dynamic"
+        },
+        {
+          "key": "B",
+          "text": "object"
+        },
+        {
+          "key": "C",
+          "text": "ref"
+        },
+        {
+          "key": "D",
+          "text": "base"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 42,
+      "question": "Web Forms consists of a _______ and a _________ .",
+      "options": [
+        {
+          "key": "A",
+          "text": "Template, Component"
+        },
+        {
+          "key": "B",
+          "text": "CLR, CTS"
+        },
+        {
+          "key": "C",
+          "text": "HTML Forms, Web services"
+        },
+        {
+          "key": "D",
+          "text": "Windows, desktop"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 43,
+      "question": "The ______ parentheses that follow _____ indicate that no information is\npassed to Main ().",
+      "options": [
+        {
+          "key": "A",
+          "text": "Empty, class"
+        },
+        {
+          "key": "B",
+          "text": "Empty, submain"
+        },
+        {
+          "key": "C",
+          "text": "Empty, Main"
+        },
+        {
+          "key": "D",
+          "text": "Empty, Namespace"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 44,
+      "question": "Is it possible to store multiple data types in System.Array?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes"
+        },
+        {
+          "key": "B",
+          "text": "No"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 45,
+      "question": "What is the wild card character in the SQL \"like\" statement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "* (Asterisk)"
+        },
+        {
+          "key": "B",
+          "text": "# (Pound)"
+        },
+        {
+          "key": "C",
+          "text": "% (Percent)"
+        },
+        {
+          "key": "D",
+          "text": "$ (Dollar)"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 46,
+      "question": "Which of the following is the root of the .NET type hierarchy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Object"
+        },
+        {
+          "key": "B",
+          "text": "System.Base"
+        },
+        {
+          "key": "C",
+          "text": "System.Root"
+        },
+        {
+          "key": "D",
+          "text": "System.Parent"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 47,
+      "question": "C# doesnot support:",
+      "options": [
+        {
+          "key": "A",
+          "text": "abstraction"
+        },
+        {
+          "key": "B",
+          "text": "polymorphism"
+        },
+        {
+          "key": "C",
+          "text": "multiple inheritance"
+        },
+        {
+          "key": "D",
+          "text": "inheritance"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 48,
+      "question": "Your company uses Visual Studio.NET 2005 as its application development\nplatform. You are developing an application using the .NET Framework 2.0. You\nare required to use a datatype that will store only numbers ranging from -32,768\nto 32,767. Which of the following datatypes will you use to accomplish the task?",
+      "options": [
+        {
+          "key": "A",
+          "text": "short"
+        },
+        {
+          "key": "B",
+          "text": "System.Int16"
+        },
+        {
+          "key": "C",
+          "text": "string"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 49,
+      "question": "Which of the following jobs are NOT performed by Garbage Collector?\n1.Freeing memory on the stack.\n2.Avoiding memory leaks.\n3.Freeing memory occupied by unreferenced objects.\n4.Closing unclosed database collections.\n5.Closing unclosed files.",
+      "options": [
+        {
+          "key": "A",
+          "text": "1, 2, 3"
+        },
+        {
+          "key": "B",
+          "text": "1, 4, 5"
+        },
+        {
+          "key": "C",
+          "text": "3, 5"
+        },
+        {
+          "key": "D",
+          "text": "3, 4"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 50,
+      "question": "Which of the following statements is correct about Managed Code?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Managed code is the code that runs on top of Windows."
+        },
+        {
+          "key": "B",
+          "text": "Managed code is the code that is written to target the services of the CLR."
+        },
+        {
+          "key": "C",
+          "text": "Managed code is the code where resources are Garbage Collected."
+        },
+        {
+          "key": "D",
+          "text": "Managed code is the code that is compiled by the JIT compilers."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 51,
+      "question": "How does assembly versioning in .NET prevent DLL Hell?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The runtime checks to see that only one version of an assembly is on the machine at any one time."
+        },
+        {
+          "key": "B",
+          "text": "The compiler offers compile time checking for backward compatibility."
+        },
+        {
+          "key": "C",
+          "text": ".NET allows assemblies to specify the name AND the version of any assemblies they need to run."
+        },
+        {
+          "key": "D",
+          "text": "It doesn.t."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 52,
+      "question": "Which of the following is/are not types of arrays in C#?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Single-Dimensional"
+        },
+        {
+          "key": "B",
+          "text": "Multidimensional"
+        },
+        {
+          "key": "C",
+          "text": "Jazzed arrays"
+        },
+        {
+          "key": "D",
+          "text": "Jagged arrays"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 53,
+      "question": "A variable which is declared inside a method is called a________variable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Local"
+        },
+        {
+          "key": "B",
+          "text": "Private"
+        },
+        {
+          "key": "C",
+          "text": "Static"
+        },
+        {
+          "key": "D",
+          "text": "Serial"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 54,
+      "question": "Two methods with the same name but with different parameters.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Overloading"
+        },
+        {
+          "key": "B",
+          "text": "Multiplexing"
+        },
+        {
+          "key": "C",
+          "text": "Duplexing"
+        },
+        {
+          "key": "D",
+          "text": "Loading"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 55,
+      "question": "Which file contains configuration data for each unique URl resource used in\nproject?",
+      "options": [
+        {
+          "key": "A",
+          "text": "web.config"
+        },
+        {
+          "key": "B",
+          "text": "global.asax"
+        },
+        {
+          "key": "C",
+          "text": "webapplication.vsdisco"
+        },
+        {
+          "key": "D",
+          "text": "assemblyinfo.cs"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 56,
+      "question": "Features of Read only variables",
+      "options": [
+        {
+          "key": "A",
+          "text": "Declaration and initialization is separated"
+        },
+        {
+          "key": "B",
+          "text": "It is allocated at compile time"
+        },
+        {
+          "key": "C",
+          "text": "It is allocated at runtime"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 57,
+      "question": "Different ways a method can be overloaded in C#.NET",
+      "options": [
+        {
+          "key": "A",
+          "text": "Different parameter data types"
+        },
+        {
+          "key": "B",
+          "text": "Different order of parameters"
+        },
+        {
+          "key": "C",
+          "text": "Different number of parameters"
+        },
+        {
+          "key": "D",
+          "text": "All of above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 58,
+      "question": "Is it possible to change the value of a variable while debugging a C#\napplication?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes"
+        },
+        {
+          "key": "B",
+          "text": "No"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 59,
+      "question": "Which of the following constitutes the .NET Framework?\n1. ASP.NET Applications\n2. CLR\n3. Framework Class Library\n4. WinForm Applications\n5. Windows Services",
+      "options": [
+        {
+          "key": "A",
+          "text": "2, 5"
+        },
+        {
+          "key": "B",
+          "text": "2, 1"
+        },
+        {
+          "key": "C",
+          "text": "2, 3"
+        },
+        {
+          "key": "D",
+          "text": "3, 4"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 60,
+      "question": "Which of the following statements is correct about the C#.NET program given\nbelow?",
+      "codeSnippet": "namespace PskillsConsoleApplication\n{\nclass Baseclass\n{\nint i;\n\n\npublic Baseclass(int ii)\n{\ni = ii;\nConsole.Write(\"Base \");\n}\n}\nclass Derived : Baseclass\n{\npublic Derived(int ii) : base(ii)\n{\nConsole.Write(\"Derived \");\n}\n}\nclass MyProgram\n{\nstatic void Main(string[ ] args)\n{\nDerived d = new Derived(10);\n}\n}\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "The program will report an error in the statement base(ii)."
+        },
+        {
+          "key": "B",
+          "text": "The program will work correctly if we replace base(ii) with base.Baseclass(ii)."
+        },
+        {
+          "key": "C",
+          "text": "The program will output: Base Derived"
+        },
+        {
+          "key": "D",
+          "text": "The program will work correctly only if we implement zero-argument constructors in Baseclass as well as Derived class."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 61,
+      "question": "Managed methods will be marked as ------------ in MSIL code",
+      "options": [
+        {
+          "key": "A",
+          "text": "mscorjit"
+        },
+        {
+          "key": "B",
+          "text": "cil"
+        },
+        {
+          "key": "C",
+          "text": "dgclr"
+        },
+        {
+          "key": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 62,
+      "question": "Identify which is true",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataView ia subset of row and not columns"
+        },
+        {
+          "key": "B",
+          "text": "find can be done only on sorted columns"
+        },
+        {
+          "key": "C",
+          "text": "Sorting can be done on multiple columns"
+        },
+        {
+          "key": "D",
+          "text": "None of these"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 63,
+      "question": "Which of the following .NET components can be used to remove unused\nreferences from the managed heap?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Class Loader"
+        },
+        {
+          "key": "B",
+          "text": "Garbage Collector"
+        },
+        {
+          "key": "C",
+          "text": "CTS"
+        },
+        {
+          "key": "D",
+          "text": "CLR"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 64,
+      "question": "A local variable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can be used anywhere in the program"
+        },
+        {
+          "key": "B",
+          "text": "Is declared within a method"
+        },
+        {
+          "key": "C",
+          "text": "Must accept a class"
+        },
+        {
+          "key": "D",
+          "text": "Represent a class object"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 65,
+      "question": "An instance variable",
+      "options": [
+        {
+          "key": "A",
+          "text": "is an object of a class"
+        },
+        {
+          "key": "B",
+          "text": "represents an attribute of an object"
+        },
+        {
+          "key": "C",
+          "text": "is a method of a class"
+        },
+        {
+          "key": "D",
+          "text": "a and c"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 66,
+      "question": "Private Button print = new button();",
+      "options": [
+        {
+          "key": "A",
+          "text": "creates a button control"
+        },
+        {
+          "key": "B",
+          "text": "initializes a button control"
+        },
+        {
+          "key": "C",
+          "text": "instantiates button control"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        },
+        {
+          "key": "E",
+          "text": "a and c"
+        }
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 67,
+      "question": "An instance method",
+      "options": [
+        {
+          "key": "A",
+          "text": "Represents the behavior of an object"
+        },
+        {
+          "key": "B",
+          "text": "Represents the attribute of an object"
+        },
+        {
+          "key": "C",
+          "text": "Represents another class"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 68,
+      "question": "A Constructor",
+      "options": [
+        {
+          "key": "A",
+          "text": "is used to create objects"
+        },
+        {
+          "key": "B",
+          "text": "must have the same name as the class it is declared within"
+        },
+        {
+          "key": "C",
+          "text": "is a method of a class"
+        },
+        {
+          "key": "D",
+          "text": "maybe overloaded"
+        },
+        {
+          "key": "E",
+          "text": "b and c"
+        },
+        {
+          "key": "F",
+          "text": "all of the above"
+        }
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 69,
+      "question": "class Test: Form { }",
+      "options": [
+        {
+          "key": "A",
+          "text": "Creates the class Test : Form"
+        },
+        {
+          "key": "B",
+          "text": "Creates the class Test that inherits the class Form"
+        },
+        {
+          "key": "C",
+          "text": "Creates the class form that inherits the class Test"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 70,
+      "question": "A variable declared inside a method is called a________variable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Static"
+        },
+        {
+          "key": "B",
+          "text": "Private"
+        },
+        {
+          "key": "C",
+          "text": "Local"
+        },
+        {
+          "key": "D",
+          "text": "Serial"
+        },
+        {
+          "key": "E",
+          "text": "b and d"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 71,
+      "question": "Defining two methods with the same name but with different parameters is\ncalled.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Loading"
+        },
+        {
+          "key": "B",
+          "text": "Overloading"
+        },
+        {
+          "key": "C",
+          "text": "Multiplexing"
+        },
+        {
+          "key": "D",
+          "text": "Duplexing"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 72,
+      "question": "Find any errors in the following BankAccount constructor: Public int\nBankAccount() { balance = 0; }",
+      "options": [
+        {
+          "key": "A",
+          "text": "Name"
+        },
+        {
+          "key": "B",
+          "text": "Formal parameters"
+        },
+        {
+          "key": "C",
+          "text": "Return type"
+        },
+        {
+          "key": "D",
+          "text": "No errors"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 73,
+      "question": "In the body of a method, C# uses the variable named_____to refer to the\ncurrent object whose method is being invoked",
+      "options": [
+        {
+          "key": "A",
+          "text": "call"
+        },
+        {
+          "key": "B",
+          "text": "this"
+        },
+        {
+          "key": "C",
+          "text": "do"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 74,
+      "question": "String mystring; Creates a(n)",
+      "options": [
+        {
+          "key": "A",
+          "text": "class"
+        },
+        {
+          "key": "B",
+          "text": "Constructor"
+        },
+        {
+          "key": "C",
+          "text": "Object"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 75,
+      "question": "An Event is",
+      "options": [
+        {
+          "key": "A",
+          "text": "The result of a users action"
+        },
+        {
+          "key": "B",
+          "text": "result of a party"
+        },
+        {
+          "key": "C",
+          "text": "code to force users action"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 76,
+      "question": "A delegate defines",
+      "options": [
+        {
+          "key": "A",
+          "text": "a Wahsington representative"
+        },
+        {
+          "key": "B",
+          "text": "a class that encapsulates methods"
+        },
+        {
+          "key": "C",
+          "text": "a means of passing arrays into methods"
+        },
+        {
+          "key": "D",
+          "text": "a substitue for an inherited method"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 77,
+      "question": "Is it possible to pass methods as arguments for other methods without\nmodification.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 78,
+      "question": "All interfaces must contain IDrivable",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 79,
+      "question": "What is the proper header for a class that intends to use an interface.",
+      "options": [
+        {
+          "key": "A",
+          "text": "class MyClass IFace"
+        },
+        {
+          "key": "B",
+          "text": "class MyClass ; IFace"
+        },
+        {
+          "key": "C",
+          "text": "class MyClass : IFace"
+        },
+        {
+          "key": "D",
+          "text": "class MyCalss {IFace}"
+        },
+        {
+          "key": "E",
+          "text": "class MyCalss(IFace)"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 80,
+      "question": "In order for a class to use an interface, it must",
+      "options": [
+        {
+          "key": "A",
+          "text": "inherit the properties of the interface"
+        },
+        {
+          "key": "B",
+          "text": "contain the same methods as the interface"
+        },
+        {
+          "key": "C",
+          "text": "create an interface objects"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        },
+        {
+          "key": "E",
+          "text": "all of the above"
+        }
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 81,
+      "question": "Every class directly or indirectly extends the______class.",
+      "options": [
+        {
+          "key": "A",
+          "text": "System"
+        },
+        {
+          "key": "B",
+          "text": "Object"
+        },
+        {
+          "key": "C",
+          "text": "Drawing"
+        },
+        {
+          "key": "D",
+          "text": "Console"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 82,
+      "question": "The concept of composition specifies that you can.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compose good code with C#"
+        },
+        {
+          "key": "B",
+          "text": "Compose C# projects with different objects"
+        },
+        {
+          "key": "C",
+          "text": "Reduce errors by remaining composed during programming"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 83,
+      "question": "Polymorphism occurs when the methods of the child class.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Override the parent class methods but maintain the implementation"
+        },
+        {
+          "key": "B",
+          "text": "Maintain the same return type and arguments as the parent class, but implement it differently"
+        },
+        {
+          "key": "C",
+          "text": "Have different return types and arguments than the parent class"
+        },
+        {
+          "key": "D",
+          "text": "Are Virtual"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 84,
+      "question": "To output the value of multidimensional array, Console.WriteLines(___)",
+      "options": [
+        {
+          "key": "A",
+          "text": "myArray[1][3];"
+        },
+        {
+          "key": "B",
+          "text": "myArray[1.3];"
+        },
+        {
+          "key": "C",
+          "text": "myArray{1}{3};"
+        },
+        {
+          "key": "D",
+          "text": "myArray(1),(3);"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 85,
+      "question": "All methods in an abstract base class must be declared abstract.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 86,
+      "question": "Methods that are declared abstract in the base class must show\nimplementation at the time of declaration.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 87,
+      "question": "The code public class B : A { }",
+      "options": [
+        {
+          "key": "A",
+          "text": "Defines a class that inherits all the methods of A"
+        },
+        {
+          "key": "B",
+          "text": "Defines a class that inherits the public and protected methods of A only"
+        },
+        {
+          "key": "C",
+          "text": "Errors"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 88,
+      "question": "Assuming that public class B : A { public B(int i) :base(i) { } } compiles and\nruns correctly, what can we conclude about the constructors in the class A?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One constructor takes an argument of type i"
+        },
+        {
+          "key": "B",
+          "text": "There is only a default constructor"
+        },
+        {
+          "key": "C",
+          "text": "One constructor takes an arguments of the type int"
+        },
+        {
+          "key": "D",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 89,
+      "question": "Classes declared with the sealed keyword cannot be base class.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 90,
+      "question": "A method_____an exception when that method detects that a problem has\noccured.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trys"
+        },
+        {
+          "key": "B",
+          "text": "Catches"
+        },
+        {
+          "key": "C",
+          "text": "Throws"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 91,
+      "question": "Exception objects are derived from the class.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Try"
+        },
+        {
+          "key": "B",
+          "text": "Catch"
+        },
+        {
+          "key": "C",
+          "text": "Exception"
+        },
+        {
+          "key": "D",
+          "text": "Event"
+        },
+        {
+          "key": "E",
+          "text": "System"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 92,
+      "question": "An abstract class",
+      "options": [
+        {
+          "key": "A",
+          "text": "may contain instance variables"
+        },
+        {
+          "key": "B",
+          "text": "may contain constructors"
+        },
+        {
+          "key": "C",
+          "text": "may extend another class"
+        },
+        {
+          "key": "D",
+          "text": "a and b"
+        },
+        {
+          "key": "E",
+          "text": "all of the above"
+        }
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 93,
+      "question": "A____block enclose the code that could throw an exception.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Try"
+        },
+        {
+          "key": "B",
+          "text": "Catch"
+        },
+        {
+          "key": "C",
+          "text": "Exception"
+        },
+        {
+          "key": "D",
+          "text": "Error"
+        },
+        {
+          "key": "E",
+          "text": "a and b"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 94,
+      "question": "C# MCQ (Multiple Choice Questions and Answers)\nMay 29, 2020 C#, C#.Net, C# MCQs, 72141 Views\nIn this article we’ll go through various important questions of C#.Net .This would help\nstudents to test their knowledge, in a way that to what extent they are familiar with the topic.\nThis article would even help students to brush up their knowledge.\nAre you preparing for the next job interviews in C# .NET? If yes, trust me this post will help\nyou also we'll suggest you check out a big collection for Programming Full Forms that may\nhelp you in your interview:\nList of Programming Full Forms\nThe questions are as follows along with the options given below them:\n1. CLR is the .Net equivalent of _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Java Virtual machine"
+        },
+        {
+          "key": "B",
+          "text": "Common Language Runtime"
+        },
+        {
+          "key": "C",
+          "text": "Common Type System"
+        },
+        {
+          "key": "D",
+          "text": "Common Language Specification"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 95,
+      "question": "Abstract class contains _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Abstract methods"
+        },
+        {
+          "key": "B",
+          "text": "Non Abstract methods"
+        },
+        {
+          "key": "C",
+          "text": "Both"
+        },
+        {
+          "key": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 96,
+      "question": "The default scope for the members of an interface is _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "private"
+        },
+        {
+          "key": "B",
+          "text": "public"
+        },
+        {
+          "key": "C",
+          "text": "protected"
+        },
+        {
+          "key": "D",
+          "text": "internal"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 97,
+      "question": "Which of the following statements is incorrect about delegate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Delegates are reference types."
+        },
+        {
+          "key": "B",
+          "text": "Delegates are object-oriented."
+        },
+        {
+          "key": "C",
+          "text": "Delegates are type-safe."
+        },
+        {
+          "key": "D",
+          "text": "Only one can be called using a delegate."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 98,
+      "question": "The space required for structure variables is allocated on the stack.",
+      "options": [
+        {
+          "key": "A",
+          "text": "True"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        },
+        {
+          "key": "C",
+          "text": "Maybe"
+        },
+        {
+          "key": "D",
+          "text": "Can’t say"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 99,
+      "question": "Which of the following is incorrect about constructors?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Defining of constructors can be implicit or explicit."
+        },
+        {
+          "key": "B",
+          "text": "The calling of constructors is explicit."
+        },
+        {
+          "key": "C",
+          "text": "Implicit constructors can be parameterized or parameterless."
+        },
+        {
+          "key": "D",
+          "text": "Explicit constructors can be parameterized or parameterless."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 100,
+      "question": "Reference is a ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Copy of class which leads to memory allocation."
+        },
+        {
+          "key": "B",
+          "text": "Copy of class that is not initialized."
+        },
+        {
+          "key": "C",
+          "text": "Pre-defined data type."
+        },
+        {
+          "key": "D",
+          "text": "Copy of class creating by an existing instance."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 101,
+      "question": "The data members of a class by default are?",
+      "options": [
+        {
+          "key": "A",
+          "text": "protected, public"
+        },
+        {
+          "key": "B",
+          "text": "private, public"
+        },
+        {
+          "key": "C",
+          "text": "private"
+        },
+        {
+          "key": "D",
+          "text": "public"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 102,
+      "question": "What is the value returned by function compareTo( ) if the invoking string is less\nthan the string compared?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Zero"
+        },
+        {
+          "key": "B",
+          "text": "A value of less than zero"
+        },
+        {
+          "key": "C",
+          "text": "A value greater than zero"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 103,
+      "question": "The correct way to overload +operator?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public sample operator + (sample a, sample b)"
+        },
+        {
+          "key": "B",
+          "text": "public abstract operator + (sample a, sample b)"
+        },
+        {
+          "key": "C",
+          "text": "public static operator + (sample a, sample b)"
+        },
+        {
+          "key": "D",
+          "text": "all of the mentioned above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 104,
+      "question": "Select the two types of threads mentioned in the concept of multithreading?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Foreground"
+        },
+        {
+          "key": "B",
+          "text": "Background"
+        },
+        {
+          "key": "C",
+          "text": "Only foreground"
+        },
+        {
+          "key": "D",
+          "text": "Both foreground and background"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 105,
+      "question": "Choose the wrong statement about properties used in C#.Net?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Each property consists of accessor as getting and set."
+        },
+        {
+          "key": "B",
+          "text": "A property cannot be either read or write-only."
+        },
+        {
+          "key": "C",
+          "text": "Properties can be used to store and retrieve values to and from the data members of a class."
+        },
+        {
+          "key": "D",
+          "text": "Properties are like actual methods that work like data members."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 106,
+      "question": "If a class ‘demo’ had ‘add’ property with getting and set accessors, then which of\nthe following statements will work correctly?",
+      "options": [
+        {
+          "key": "A",
+          "text": "math.add = 20;"
+        },
+        {
+          "key": "B",
+          "text": "math m = new math();\nm.add = 10;"
+        },
+        {
+          "key": "C",
+          "text": "Console.WriteLine(math.add);"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 107,
+      "question": "What will be the output of the following code snippet?",
+      "codeSnippet": "using System;\nclass sample\n{\nint i;\ndouble k;\npublic sample (int ii, double kk)\n{\ni = ii;\nk = kk;\ndouble j = (i) + (k);\nConsole.WriteLine(j);\n}\n~sample()\n{\ndouble j = i - k;\nConsole.WriteLine(j);\n}\n}\nclass Program\n{\n\n\nstatic void Main(string[] args)\n{\nsample s = new sample(9, 2.5);\n}\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "0 0"
+        },
+        {
+          "key": "B",
+          "text": "11.5 0"
+        },
+        {
+          "key": "C",
+          "text": "Compile-time error"
+        },
+        {
+          "key": "D",
+          "text": "11.5 6.5"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 108,
+      "question": "What will be the output of the following code snippet?",
+      "codeSnippet": "using System;\nclass program\n{\nstatic void Main(string[] args)\n{\nint x = 8;\nint b = 16;\nint c = 64;\nx /= c /= b;\nConsole.WriteLine(x + \" \" + b+ \" \" +c);\nConsole.ReadLine();\n}\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 16 4"
+        },
+        {
+          "key": "B",
+          "text": "4 8 16"
+        },
+        {
+          "key": "C",
+          "text": "2 4 8"
+        },
+        {
+          "key": "D",
+          "text": "8 16 64"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 109,
+      "question": "Struct’s data members are ___ by default.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Protected"
+        },
+        {
+          "key": "B",
+          "text": "Public"
+        },
+        {
+          "key": "C",
+          "text": "Private"
+        },
+        {
+          "key": "D",
+          "text": "Default"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 110,
+      "question": "The point at which an exception is thrown is called the _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Default point"
+        },
+        {
+          "key": "B",
+          "text": "Invoking point"
+        },
+        {
+          "key": "C",
+          "text": "Calling point"
+        },
+        {
+          "key": "D",
+          "text": "Throw point"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 111,
+      "question": "Which of the following statements are correct for C# language?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Every derived class does not define its own version of the virtual method."
+        },
+        {
+          "key": "B",
+          "text": "By default, the access mode for all methods in C# is virtual."
+        },
+        {
+          "key": "C",
+          "text": "If a derived class, does not define its own version of the virtual method, then the one present in the base class gets used."
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 112,
+      "question": "What will be the output of the following code snippet?",
+      "codeSnippet": "using System;\nclass sample\n{\npublic sample()\n{\nConsole.WriteLine(\"constructor 1 called\");\n}\npublic sample(int x)\n{\n\n\nint p = 2;\nint u;\nu = p + x;\nConsole.WriteLine(\"constructor 2 called\");\n}\n}\nclass Program\n{\nstatic void Main(string[] args)\n{\nsample s = new sample(4);\nsample t = new sample();\nConsole.ReadLine();\n}\n}",
+      "options": [
+        {
+          "key": "A",
+          "text": "constructor 1 called constructor 2 called"
+        },
+        {
+          "key": "B",
+          "text": "constructor 2 called constructor 1 called"
+        },
+        {
+          "key": "C",
+          "text": "constructor 2 called constructor 2 called"
+        },
+        {
+          "key": "D",
+          "text": "error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 113,
+      "question": "Which of the following keywords is used to refer base class constructor to\nsubclass constructor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "this"
+        },
+        {
+          "key": "B",
+          "text": "static"
+        },
+        {
+          "key": "C",
+          "text": "base"
+        },
+        {
+          "key": "D",
+          "text": "extend"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 114,
+      "question": "Which of the following is not a namespace in the .NET Framework Class Library?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Process"
+        },
+        {
+          "key": "B",
+          "text": "System.Security"
+        },
+        {
+          "key": "C",
+          "text": "System.Threading"
+        },
+        {
+          "key": "D",
+          "text": "System.xml"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 115,
+      "question": "Which is the correct statement about the namespaces in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nesting of namespaces is permitted, provided all the inner namespaces are declared in the same file"
+        },
+        {
+          "key": "B",
+          "text": "A namespace cannot be tested"
+        },
+        {
+          "key": "C",
+          "text": "There is no limit on the number of levels while nesting namespaces"
+        },
+        {
+          "key": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 116,
+      "question": "Which among the following does not belong to the C#.NET namespace?",
+      "options": [
+        {
+          "key": "A",
+          "text": "class"
+        },
+        {
+          "key": "B",
+          "text": "struct"
+        },
+        {
+          "key": "C",
+          "text": "enum"
+        },
+        {
+          "key": "D",
+          "text": "data"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "None. advertisement"
+    },
+    {
+      "id": 117,
+      "question": "Which among the following is a correct statement about namespace used in C#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Classes must belong to a namespace, whereas structures need not"
+        },
+        {
+          "key": "B",
+          "text": "All elements of the namespace must to belong to one file"
+        },
+        {
+          "key": "C",
+          "text": "If not mentioned, a namespace takes the name of the current project"
+        },
+        {
+          "key": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 118,
+      "question": "Which among the given is not a correct way to call the method Issue() defined in the\nfollowing C# code snippet?\n1. class Book\n2. {\n3. public void issue()\n4. {\n5. /* code */\n6. }\n7. }\n8. class Journel\n9. {\n10. public void issue()\n11. {\n12. /* code */\n13. }\n14. }",
+      "options": [
+        {
+          "key": "A",
+          "text": "College.Lib.Book b = new College.Lib.Book();"
+        },
+        {
+          "key": "B",
+          "text": "issue();"
+        },
+        {
+          "key": "B",
+          "text": "Book b = new Book();"
+        },
+        {
+          "key": "B",
+          "text": "issue();"
+        },
+        {
+          "key": "C",
+          "text": "using College.Lib;\nBook b = new Book();"
+        },
+        {
+          "key": "B",
+          "text": "issue();"
+        },
+        {
+          "key": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 119,
+      "question": "Which among the following statements are not correct about a namespace used in\nC#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nested namespaces are allowed"
+        },
+        {
+          "key": "B",
+          "text": "Importing outer namespaces imports inner namespace"
+        },
+        {
+          "key": "C",
+          "text": "Nested namespaces are allowed"
+        },
+        {
+          "key": "D",
+          "text": "Importing outer namespace does not import inner namespace"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 120,
+      "question": "Which among the following is a .NET namespace?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Web"
+        },
+        {
+          "key": "B",
+          "text": "System.Process"
+        },
+        {
+          "key": "C",
+          "text": "System.Drawing2D"
+        },
+        {
+          "key": "D",
+          "text": "System.Drawing3D"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 121,
+      "question": "If a class named csharp is present in namespace n1 as well as in namespace n2, then\nwhich of the following is the correct way to use csharp class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "class Program\n{\nstatic void Main(string[] args)\n{\nimport n1;\ncsharp x = new csharp();\nx.fun();\nimport n2;\ncsharp y = new csharp();\ny.fun();\n}\n}"
+        },
+        {
+          "key": "B",
+          "text": "import n1;\nimport n2;\nnamespace ConsoleApplication1\n{\nclass Program\n{\nstatic void Main(string[] args)\n{\nn1.csharp x = new n1.csharp();\nx.fun();\nimport n2;\nn2.csharp y = new n2.csharp();\ny.fun();\n}\n}\n}"
+        },
+        {
+          "key": "C",
+          "text": "class Program\n{\nstatic void Main(string[] args)\n{\nusing n1;\ncsharp x = new csharp();\nx.fun();\nusing n2;\ncsharp y = new csharp();\ny.fun();\n}\n}"
+        },
+        {
+          "key": "D",
+          "text": "using n1;\nusing n2;\nnamespace ConsoleApplication1\n{\nclass Program\n{\nstatic void Main(string[] args)\n{\nn1.csharp x = new n1.csharp();\nx.fun();\nimport n2;\nn2.csharp y = new n2.csharp();\ny.fun();\n}\n}\n}"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 122,
+      "question": "If ListBox is the class of System.Windows.Forms namespace. Then, the correct way to\ncreate an object of ListBox class is?",
+      "options": [
+        {
+          "key": "A",
+          "text": "using System.Windows.Forms;\nListBox I = new ListBox();"
+        },
+        {
+          "key": "B",
+          "text": "System.Windows.Forms.ListBox I = new System.Windows.Forms.ListBox();"
+        },
+        {
+          "key": "C",
+          "text": "using LBControl I = new System.Windows.Forms.ListBox;"
+        },
+        {
+          "key": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 123,
+      "question": "Which among the following is the correct statement about the using statement used in\nC#.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A C#.NET source code file consists of any number of using statement"
+        },
+        {
+          "key": "B",
+          "text": "By using ‘using’ statement it’s possible to create an alias for the namespace but not for the namespace element"
+        },
+        {
+          "key": "C",
+          "text": "It is permitted to define a member at namespace level using alias"
+        },
+        {
+          "key": "D",
+          "text": "Using statement can be placed anywhere in the C#.NET source code file"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "None. ADO.NET MCQs (Multiple choice questions and answer)"
+    },
+    {
+      "id": 124,
+      "question": "To perform asynchronous data access, what must be added to the\nconnection string?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BeginExecute=true"
+        },
+        {
+          "key": "B",
+          "text": "MultiThreaded=true"
+        },
+        {
+          "key": "C",
+          "text": "MultipleActiveResultSets=true"
+        },
+        {
+          "key": "D",
+          "text": "Asynchronous=true"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 125,
+      "question": "Can you use a DataView to filter rows in a DataTable",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, by setting the Filter property of the DataView"
+        },
+        {
+          "key": "B",
+          "text": "Yes, by setting the RowFilter property of the DataView"
+        },
+        {
+          "key": "C",
+          "text": "Yes, by using the SetFilter(. method of the DataView"
+        },
+        {
+          "key": "D",
+          "text": "No, a DataView cannot be used to filter rows in a DataTable"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 126,
+      "question": "Which is a property of the DataGrid control?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataMember"
+        },
+        {
+          "key": "B",
+          "text": "DataSource"
+        },
+        {
+          "key": "C",
+          "text": "DataQuery"
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 127,
+      "question": "In a connection string _____________ represents name of the database",
+      "options": [
+        {
+          "key": "A",
+          "text": "Data Source"
+        },
+        {
+          "key": "B",
+          "text": "Initial Catalog"
+        },
+        {
+          "key": "C",
+          "text": "Catalog Initial"
+        },
+        {
+          "key": "D",
+          "text": "Database"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 128,
+      "question": "What are the Command Object Methods?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ExecuteNonQuery"
+        },
+        {
+          "key": "B",
+          "text": "ExecuteReader"
+        },
+        {
+          "key": "C",
+          "text": "ExecuteScalar"
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 129,
+      "question": "When you create a relationship between tables in ADO.NET DataSet",
+      "options": [
+        {
+          "key": "A",
+          "text": "A UniqueConstraint is added to the parent table"
+        },
+        {
+          "key": "B",
+          "text": "A ForeignKeyConstraint is added to the child table by default"
+        },
+        {
+          "key": "C",
+          "text": "Both a and b"
+        },
+        {
+          "key": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 130,
+      "question": "The first record in a dataset has a position property of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "zero"
+        },
+        {
+          "key": "B",
+          "text": "one"
+        },
+        {
+          "key": "C",
+          "text": "any value defined by the programmer"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 131,
+      "question": "Which ado.net class provide a disconnected environment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataReader"
+        },
+        {
+          "key": "B",
+          "text": "DataSet"
+        },
+        {
+          "key": "C",
+          "text": "Command"
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 132,
+      "question": "What information is specified in the Connection tab of the DataLink\nwindow?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Database login"
+        },
+        {
+          "key": "B",
+          "text": "Database name"
+        },
+        {
+          "key": "C",
+          "text": "Database type"
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 133,
+      "question": "Which of the following is true for ADO.NET DataSet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataSet provides a disconnected view of a data source."
+        },
+        {
+          "key": "B",
+          "text": "Dataset enables to store data from multiple tables and multiple sources"
+        },
+        {
+          "key": "C",
+          "text": "We can create a relationship between the tables in a DataSet."
+        },
+        {
+          "key": "D",
+          "text": "All of the above is true"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 134,
+      "question": "Which file you should write for the connection string so that you can\naccess it in all the web pages for the same application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "In App_Data folder"
+        },
+        {
+          "key": "B",
+          "text": "In Web.config file"
+        },
+        {
+          "key": "C",
+          "text": "In MasterPage file"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 135,
+      "question": "Which of the following is not a DataReader method?",
+      "options": [
+        {
+          "key": "A",
+          "text": "NextResult"
+        },
+        {
+          "key": "B",
+          "text": "GetName"
+        },
+        {
+          "key": "C",
+          "text": "GetValue"
+        },
+        {
+          "key": "D",
+          "text": "GetDataType"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 136,
+      "question": "Which database is the ADO.NET SqlConnection object designed for?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Access"
+        },
+        {
+          "key": "B",
+          "text": "Microsoft SQL Server"
+        },
+        {
+          "key": "C",
+          "text": "MySQL"
+        },
+        {
+          "key": "D",
+          "text": "Oracle"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 137,
+      "question": "The data is stored in a Microsoft SQL Server database on a server named\nAdmin and the Database name is Diploma. You connect to Diploma by using\nWindows authentication mode. You use a SqlConnection object to connect to\nthe database. Then which is the correct connection string from below?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Data Source=Admin\\SQLEXPRESS;Initial Catalog=Diploma;Integrated Security=True"
+        },
+        {
+          "key": "B",
+          "text": "Data Source=Admin/SQLEXPRESS;Initial Catalog=Diploma;Integrated Security=True"
+        },
+        {
+          "key": "C",
+          "text": "Data Source=Admin\\SQLEXPRESS;Initial Catalog=Diploma;Integrated Security=False"
+        },
+        {
+          "key": "D",
+          "text": "All of the Above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 138,
+      "question": "Choose the correct option about the Integrated Security property of the\nconnection object.",
+      "options": [
+        {
+          "key": "A",
+          "text": "If Integrated Security=false then User ID and Password must be specified in the connection string."
+        },
+        {
+          "key": "B",
+          "text": "If Integrated Security=true, then current Windows account credentials are used for authentication."
+        },
+        {
+          "key": "C",
+          "text": "Both A and B option are correct."
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 139,
+      "question": "The first step of configuring a DataAdapter is to select:",
+      "options": [
+        {
+          "key": "A",
+          "text": "An adapter object."
+        },
+        {
+          "key": "B",
+          "text": "A connection object."
+        },
+        {
+          "key": "C",
+          "text": "A database object."
+        },
+        {
+          "key": "D",
+          "text": "A dataset object."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 140,
+      "question": "To check the status of the connection, ____ property is useful",
+      "options": [
+        {
+          "key": "A",
+          "text": "ConnectionStatus"
+        },
+        {
+          "key": "B",
+          "text": "Status"
+        },
+        {
+          "key": "C",
+          "text": "State"
+        },
+        {
+          "key": "D",
+          "text": "ConnectionState"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 141,
+      "question": "Which is not an ADO.NET DataAdapter Object?",
+      "options": [
+        {
+          "key": "A",
+          "text": "OleDbDataAdapter"
+        },
+        {
+          "key": "B",
+          "text": "SQLDataAdapter"
+        },
+        {
+          "key": "C",
+          "text": "QueryDataAdapter"
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 142,
+      "question": "Which type of object has the Generate Dataset method?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Adapter object"
+        },
+        {
+          "key": "B",
+          "text": "Connection object"
+        },
+        {
+          "key": "C",
+          "text": "Database object"
+        },
+        {
+          "key": "D",
+          "text": "Dataset object"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 143,
+      "question": "Which of the following illustrates the benefit of ADO.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Interoperability"
+        },
+        {
+          "key": "B",
+          "text": "It uses DataSet to represent data in memory that can store data from multiple tables and multiple sources."
+        },
+        {
+          "key": "C",
+          "text": "Disconnected data access"
+        },
+        {
+          "key": "D",
+          "text": "All of above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 144,
+      "question": "Which object does the data-aware control bind to?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dataset"
+        },
+        {
+          "key": "B",
+          "text": "DataAdapter"
+        },
+        {
+          "key": "C",
+          "text": "Connection"
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 145,
+      "question": "Which object contains the Position property of the current record in a\ndataset?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BindingContext"
+        },
+        {
+          "key": "B",
+          "text": "BindingData"
+        },
+        {
+          "key": "C",
+          "text": "DataBinding"
+        },
+        {
+          "key": "D",
+          "text": "DataBound"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 146,
+      "question": "Which below is specified by the DataSource Property?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Connection object"
+        },
+        {
+          "key": "B",
+          "text": "DataAdapter object"
+        },
+        {
+          "key": "C",
+          "text": "Database field"
+        },
+        {
+          "key": "D",
+          "text": "Dataset object"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 147,
+      "question": "Which of the following method of the command object is best suited when\nyou have aggregate functions in a SELECT statement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ExecuteScalar"
+        },
+        {
+          "key": "B",
+          "text": "ExecuteReader"
+        },
+        {
+          "key": "C",
+          "text": "ExecuteNonQuery"
+        },
+        {
+          "key": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 148,
+      "question": "What data type is returned when calling the ExecuteScalar method of a\ncommand object?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Int32"
+        },
+        {
+          "key": "B",
+          "text": "Object"
+        },
+        {
+          "key": "C",
+          "text": "No of affected records."
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 149,
+      "question": "Which DataAdapter Query Type can be used with the Access database?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Use SQL statements."
+        },
+        {
+          "key": "B",
+          "text": "Create a new stored procedure."
+        },
+        {
+          "key": "C",
+          "text": "Use existing stored procedure."
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 150,
+      "question": "What is the proper code to put data into the dataset called EmployDataset\nusing the EmployDataAdapter object?",
+      "options": [
+        {
+          "key": "A",
+          "text": "EmployDataset.Fill(EmployDataAdapter)"
+        },
+        {
+          "key": "B",
+          "text": "EmployDataAdapter.Fill(EmployDataset)"
+        },
+        {
+          "key": "C",
+          "text": "EmployDataset.Load(EmployDataAdapter)"
+        },
+        {
+          "key": "D",
+          "text": "EmployDataAdapter.Load(EmployDataset)"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 151,
+      "question": "Which of the following is the method provided by the DataSet object to\ngenerate XML?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ReadXML"
+        },
+        {
+          "key": "B",
+          "text": "WriteXML"
+        },
+        {
+          "key": "C",
+          "text": "3.GetXML"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 152,
+      "question": "The default timeout for SqlCommand.Command timeout property",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 Seconds"
+        },
+        {
+          "key": "B",
+          "text": "20 Seconds"
+        },
+        {
+          "key": "C",
+          "text": "30 Seconds"
+        },
+        {
+          "key": "D",
+          "text": "40 Seconds"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 153,
+      "question": "Which properties gets or sets the name of the current data set?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DefaultSetName"
+        },
+        {
+          "key": "B",
+          "text": "DefaultViewManager"
+        },
+        {
+          "key": "C",
+          "text": "DataSetName"
+        },
+        {
+          "key": "D",
+          "text": "SetName"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "DataSetName : Gets or sets the name of the current data set"
+    },
+    {
+      "id": 154,
+      "question": "ADO.NET provides a bridge between the front end controls and the\nback end database.",
+      "options": [
+        {
+          "key": "A",
+          "text": "TRUE"
+        },
+        {
+          "key": "B",
+          "text": "FALSE"
+        },
+        {
+          "key": "C",
+          "text": "Can be true or false"
+        },
+        {
+          "key": "D",
+          "text": "Can not say"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "True, ADO.NET provides a bridge between the front end controls and the back end database."
+    },
+    {
+      "id": 155,
+      "question": "Which method copies the structure of the DataSet, including all\nDataTable schemas, relations, and constraints?",
+      "options": [
+        {
+          "key": "A",
+          "text": "EndInit"
+        },
+        {
+          "key": "B",
+          "text": "Clone"
+        },
+        {
+          "key": "C",
+          "text": "Copy"
+        },
+        {
+          "key": "D",
+          "text": "BeginInit"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Clone : Copies the structure of the DataSet, including all DataTable schemas, relations, and constraints. Does not copy any data."
+    },
+    {
+      "id": 156,
+      "question": "Which properties Returns the parent DataSet?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ParentColumns"
+        },
+        {
+          "key": "B",
+          "text": "ParentRelations"
+        },
+        {
+          "key": "C",
+          "text": "ParentDataSet"
+        },
+        {
+          "key": "D",
+          "text": "DataSet"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "DataSet : Returns the parent DataSet."
+    },
+    {
+      "id": 157,
+      "question": "The DataReader object is an alternative to the?",
+      "options": [
+        {
+          "key": "A",
+          "text": "DataSet"
+        },
+        {
+          "key": "B",
+          "text": "DataAdapter"
+        },
+        {
+          "key": "C",
+          "text": "Both A and B"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": ""
+    },
+    {
+      "id": 158,
+      "question": "The main features of dotConnect for SQL Server includes ___________",
+      "options": [
+        {
+          "key": "A",
+          "text": "Extra data binding capabilities"
+        },
+        {
+          "key": "B",
+          "text": "Ability of monitoring query execution"
+        },
+        {
+          "key": "C",
+          "text": "Supports the latest versions of SQL Server"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "dotConnect for SQL Server includes base-class-based provider model, provider factories, connection string builder, metadata schemas, asynchronous commands, pooling enhancements, batch update support, provider-specific types, server enumeration, database change notification support and so on."
+    },
+    {
+      "id": 159,
+      "question": "Syntax for closing and opening the connection in ADO.net is\n_______________",
+      "options": [
+        {
+          "key": "A",
+          "text": "sqlConn.Open() and sqlConn.close()"
+        },
+        {
+          "key": "B",
+          "text": "sqlConn.open() and sqlConn.Close()"
+        },
+        {
+          "key": "C",
+          "text": "sqlConn.Open() and sqlConn.Close()"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The Close method rolls back any pending transactions and releases the Connection from the SQL Server Database."
+    },
+    {
+      "id": 160,
+      "question": "Which of the following is enumeration for ADO.net with SQL Server?",
+      "options": [
+        {
+          "key": "A",
+          "text": "SqlInfo"
+        },
+        {
+          "key": "B",
+          "text": "SqlBulkCopyOptions"
+        },
+        {
+          "key": "C",
+          "text": "SqlNotification"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bitwise flag that specifies one or more options to use with an instance of SqlBulkCopy."
+    },
+    {
+      "id": 161,
+      "question": "The goal of dotConnect for SQL Server is to enable developers to\nmaintain database applications",
+      "options": [
+        {
+          "key": "A",
+          "text": "TRUE"
+        },
+        {
+          "key": "B",
+          "text": "FALSE"
+        },
+        {
+          "key": "C",
+          "text": "Can be true or false"
+        },
+        {
+          "key": "D",
+          "text": "Can not say"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The goal of dotConnect for SQL Server is to enable developers to write efficient and flexible database applications. The dotConnect for SQL Server assemblies are implemented using optimized code and advanced data access algorithms."
+    },
+    {
+      "id": 162,
+      "question": "ASP stands for?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Active Server Pages"
+        },
+        {
+          "key": "B",
+          "text": "Access Server Pages"
+        },
+        {
+          "key": "C",
+          "text": "Active Server Platform"
+        },
+        {
+          "key": "D",
+          "text": "Active Server Programming"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "ASP stands for Active Server Pages"
+    },
+    {
+      "id": 163,
+      "question": "ASP (aka Classic ASP) was introduced in?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1997"
+        },
+        {
+          "key": "B",
+          "text": "1998"
+        },
+        {
+          "key": "C",
+          "text": "1999"
+        },
+        {
+          "key": "D",
+          "text": "2000"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "ASP (aka Classic ASP) was introduced in 1998 as Microsoft's first server side scripting language."
+    },
+    {
+      "id": 164,
+      "question": "Classic ASP pages have the file extension?",
+      "options": [
+        {
+          "key": "A",
+          "text": ".aspx"
+        },
+        {
+          "key": "B",
+          "text": ".net"
+        },
+        {
+          "key": "C",
+          "text": ".asp"
+        },
+        {
+          "key": "D",
+          "text": ".cs"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Classic ASP pages have the file extension .asp and are normally written in VBScript."
+    },
+    {
+      "id": 165,
+      "question": "Which of the following is true?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ASP.NET Web Forms is not a part of the new ASP.NET Core."
+        },
+        {
+          "key": "B",
+          "text": "ASP.NET Web Forms is an event driven application model."
+        },
+        {
+          "key": "C",
+          "text": "ASP.NET MVC is an MVC application model (Model-View-Controller)."
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "All of the above statement are true."
+    },
+    {
+      "id": 166,
+      "question": "ASP.NET is?",
+      "options": [
+        {
+          "key": "A",
+          "text": "client side technologies"
+        },
+        {
+          "key": "B",
+          "text": "server side technologies"
+        },
+        {
+          "key": "C",
+          "text": "Both A and B"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "ASP and ASP.NET are server side technologies."
+    },
+    {
+      "id": 167,
+      "question": "Web.config file is used",
+      "options": [
+        {
+          "key": "A",
+          "text": "Configures the time that the server-side codebehind module is called"
+        },
+        {
+          "key": "B",
+          "text": "To store the global information and variable definitions for the application"
+        },
+        {
+          "key": "C",
+          "text": "To configure the web server"
+        },
+        {
+          "key": "D",
+          "text": "To configure the web browser"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Web.config file is used to store the global information and variable definitions for the application"
+    },
+    {
+      "id": 168,
+      "question": "Difference between Response.Write() andResponse.Output.Write().",
+      "options": [
+        {
+          "key": "A",
+          "text": "Response.Output.Write() allows you to buffer output"
+        },
+        {
+          "key": "B",
+          "text": "Response.Output.Write() allows you to write formatted output"
+        },
+        {
+          "key": "C",
+          "text": "Response.Output.Write() allows you to flush output"
+        },
+        {
+          "key": "D",
+          "text": "Response.Output.Write() allows you to stream output"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Response.Output.Write() allows you to write formatted output"
+    },
+    {
+      "id": 169,
+      "question": "What class does the ASP.NET Web Form class inherit from by default?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Web.UI.Page"
+        },
+        {
+          "key": "B",
+          "text": "System.Web.UI.Form"
+        },
+        {
+          "key": "C",
+          "text": "System.Web.GUI.Page"
+        },
+        {
+          "key": "D",
+          "text": "System.Web.Form"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "System.Web.UI.Form class the ASP.NET Web Form class inherit from by default."
+    },
+    {
+      "id": 170,
+      "question": "Attribute must be set on a validator control for the validation to work",
+      "options": [
+        {
+          "key": "A",
+          "text": "ControlToValidate"
+        },
+        {
+          "key": "B",
+          "text": "ControlToBind"
+        },
+        {
+          "key": "C",
+          "text": "ValidateControl"
+        },
+        {
+          "key": "D",
+          "text": "Validate"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Attribute must be set on a validator control for the validation to work ControlToValidate."
+    },
+    {
+      "id": 171,
+      "question": "Default Session data is stored in ASP.Net.",
+      "options": [
+        {
+          "key": "A",
+          "text": "StateServer"
+        },
+        {
+          "key": "B",
+          "text": "Session Object"
+        },
+        {
+          "key": "C",
+          "text": "InProcess"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "InProcess is default Session data is stored in ASP.Net."
+    },
+    {
+      "id": 172,
+      "question": "Which protocol is used for requesting a web page in ASP.NET from the\nWeb Server?",
+      "options": [
+        {
+          "key": "A",
+          "text": "HTTP"
+        },
+        {
+          "key": "B",
+          "text": "TCP"
+        },
+        {
+          "key": "C",
+          "text": "SMTP"
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 173,
+      "question": "What are the types of cookies?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Session cookies"
+        },
+        {
+          "key": "B",
+          "text": "Persistent cookies"
+        },
+        {
+          "key": "C",
+          "text": "Dummy cookies"
+        },
+        {
+          "key": "D",
+          "text": "Options A and B are correct"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 174,
+      "question": "What is the fully qualified name of the base class of all server controls?",
+      "options": [
+        {
+          "key": "A",
+          "text": "System.Web.UI.Control"
+        },
+        {
+          "key": "B",
+          "text": "System.Web.UI"
+        },
+        {
+          "key": "C",
+          "text": "System.Control"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 175,
+      "question": "Which file you should write for the connection string so that you can access\nit in all the web pages for the same application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "In App_Data folder"
+        },
+        {
+          "key": "B",
+          "text": "In Web.config file"
+        },
+        {
+          "key": "C",
+          "text": "In MasterPage file"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 176,
+      "question": "What are the advantages of AJAX?",
+      "options": [
+        {
+          "key": "A",
+          "text": "AJAX is a platform-independent technology"
+        },
+        {
+          "key": "B",
+          "text": "It provides partial-page updates"
+        },
+        {
+          "key": "C",
+          "text": "Improved performance"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 177,
+      "question": "You need to allow users to choose their own themes. In which page event\nwill you write the user-selected theme?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Page_Load"
+        },
+        {
+          "key": "B",
+          "text": "Page_Render"
+        },
+        {
+          "key": "C",
+          "text": "Page_PreInit"
+        },
+        {
+          "key": "D",
+          "text": "Page_PreRender"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 178,
+      "question": "Which is the first event of the ASP.NET page, when the user requests a\nweb page?",
+      "options": [
+        {
+          "key": "A",
+          "text": "PreLoad"
+        },
+        {
+          "key": "B",
+          "text": "Load"
+        },
+        {
+          "key": "C",
+          "text": "PreInit"
+        },
+        {
+          "key": "D",
+          "text": "Init"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 179,
+      "question": "What is the name of the Page object’s property that determines if a Web\npage is being requested without data being submitted to the server?",
+      "options": [
+        {
+          "key": "A",
+          "text": "IsCallback"
+        },
+        {
+          "key": "B",
+          "text": "IsReusable"
+        },
+        {
+          "key": "C",
+          "text": "IsValid"
+        },
+        {
+          "key": "D",
+          "text": "IsPostBack"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 180,
+      "question": "How will you specify the Cache Location?",
+      "options": [
+        {
+          "key": "A",
+          "text": "You can use browser settings to specify where a page is cached."
+        },
+        {
+          "key": "B",
+          "text": "You can use the Location attribute of the <%@ OutputCache %> directive to specify where a page is cached."
+        },
+        {
+          "key": "C",
+          "text": "You can use the Location attribute in QueryString to specify where a page is cached."
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 181,
+      "question": "How many types of authentication ASP.NET supports?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Windows Authentication."
+        },
+        {
+          "key": "B",
+          "text": ".NET Passport Authentication."
+        },
+        {
+          "key": "C",
+          "text": "Forms Authentication."
+        },
+        {
+          "key": "D",
+          "text": "All of the above."
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 182,
+      "question": "Match the following List 1 to List 2",
+      "options": [
+        {
+          "key": "A",
+          "text": "Web Form -------------------------- i. .ascx"
+        },
+        {
+          "key": "B",
+          "text": "Web User Control ---------------- ii. .asmx"
+        },
+        {
+          "key": "C",
+          "text": "Web Service ---------------------- iii. .aspx"
+        },
+        {
+          "key": "A",
+          "text": "a-iii, b-i, c-ii"
+        },
+        {
+          "key": "B",
+          "text": "a-ii , b-i, c-iii"
+        },
+        {
+          "key": "C",
+          "text": "a-i, b-ii, c-iii"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 183,
+      "question": "To create your application on a remote server which option you will choose in\nASP.NET?",
+      "options": [
+        {
+          "key": "A",
+          "text": "File System"
+        },
+        {
+          "key": "B",
+          "text": "FTP"
+        },
+        {
+          "key": "C",
+          "text": "HTTPS"
+        },
+        {
+          "key": "D",
+          "text": "None of the above."
+        }
+      ],
+      "correctAnswer": "B"
+    }
+  ]
+}
