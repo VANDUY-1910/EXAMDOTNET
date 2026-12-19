@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Check, Copy, Terminal } from 'lucide-react';
 import { PrismLight as SyntaxHighlighter } from 'react-syntax-highlighter';
 import csharp from 'react-syntax-highlighter/dist/esm/languages/prism/csharp';
+import java from 'react-syntax-highlighter/dist/esm/languages/prism/java';
 import json from 'react-syntax-highlighter/dist/esm/languages/prism/json';
 import sql from 'react-syntax-highlighter/dist/esm/languages/prism/sql';
 import bash from 'react-syntax-highlighter/dist/esm/languages/prism/bash';
@@ -10,11 +11,23 @@ import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 
 SyntaxHighlighter.registerLanguage('csharp', csharp);
 SyntaxHighlighter.registerLanguage('cs', csharp);
+SyntaxHighlighter.registerLanguage('java', java);
 SyntaxHighlighter.registerLanguage('json', json);
 SyntaxHighlighter.registerLanguage('sql', sql);
 SyntaxHighlighter.registerLanguage('bash', bash);
 SyntaxHighlighter.registerLanguage('xml', markup);
 SyntaxHighlighter.registerLanguage('html', markup);
+
+const LANGUAGE_LABELS = {
+  csharp: 'C# / .NET',
+  cs: 'C# / .NET',
+  java: 'Java',
+  json: 'JSON',
+  sql: 'SQL',
+  bash: 'Bash',
+  xml: 'XML',
+  html: 'HTML',
+};
 
 export default function CodeBlock({ code, language = 'csharp' }) {
   const [copied, setCopied] = useState(false);
@@ -36,7 +49,7 @@ export default function CodeBlock({ code, language = 'csharp' }) {
       <div className="flex items-center justify-between border-b border-slate-800 bg-slate-900/90 px-3 py-2 text-xs text-slate-300 sm:px-4">
         <span className="inline-flex items-center gap-1.5 font-mono uppercase tracking-wider text-indigo-300">
           <Terminal className="h-3.5 w-3.5" />
-          {language === 'csharp' ? 'C# / .NET' : language}
+          {LANGUAGE_LABELS[language] || language}
         </span>
         <button
           type="button"

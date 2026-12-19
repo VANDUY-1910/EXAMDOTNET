@@ -1,0 +1,2895 @@
+{
+  "id": "java-all",
+  "title": "Java - All",
+  "category": "Java",
+  "language": "java",
+  "totalQuestions": 122,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Cho khai báo mảng 2 chiều như sau:\nPhần nào sau đây dùng để xác định số cột của mảng hai chiều?",
+      "codeSnippet": "int m[ ][ ]=new int[3][4];",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "m.length();"
+        },
+        {
+          "key": "B",
+          "text": "m[0].length;"
+        },
+        {
+          "key": "C",
+          "text": "m.length(3);"
+        },
+        {
+          "key": "D",
+          "text": "m[].length;"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 2,
+      "question": "Những phương thức nào sau đây thuộc lớp InputStreamReader?",
+      "options": [
+        {
+          "key": "A",
+          "text": "read()"
+        },
+        {
+          "key": "B",
+          "text": "write()"
+        },
+        {
+          "key": "C",
+          "text": "getBuffer()"
+        },
+        {
+          "key": "D",
+          "text": "getString()"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 3,
+      "question": "Chọn các hàm constructor của textfield",
+      "options": [
+        {
+          "key": "A",
+          "text": "TextField( )"
+        },
+        {
+          "key": "B",
+          "text": "TextField(int rows, int columns, String anchor)"
+        },
+        {
+          "key": "C",
+          "text": "TextField(int columns)"
+        },
+        {
+          "key": "D",
+          "text": "TextField(int rows, int columns)"
+        },
+        {
+          "key": "E",
+          "text": "TextField(String s)"
+        },
+        {
+          "key": "F",
+          "text": "TextField(String s, int columns)"
+        }
+      ],
+      "correctAnswer": "A, C, E, F"
+    },
+    {
+      "id": 4,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p3-img_p2_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "parent method"
+        },
+        {
+          "key": "B",
+          "text": "TestExceptionChild"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        },
+        {
+          "key": "D",
+          "text": "Runtime Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 5,
+      "question": "Chọn tất cả các phương thức add() đúng của lớp Container",
+      "options": [
+        {
+          "key": "A",
+          "text": "Component add(Component comp)"
+        },
+        {
+          "key": "B",
+          "text": "Component add(Component comp, int index)"
+        },
+        {
+          "key": "C",
+          "text": "Component add(Component comp, int rows, int cols)"
+        },
+        {
+          "key": "D",
+          "text": "Component add(Component comp, Object constraints)"
+        },
+        {
+          "key": "E",
+          "text": "Component add(Component comp, Object constraints, int count)"
+        },
+        {
+          "key": "F",
+          "text": "Component add(Component comp, Object constraints, int index)"
+        },
+        {
+          "key": "G",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswer": "A, B, D, F"
+    },
+    {
+      "id": 6,
+      "question": "Những phương thức nào sau đây thuộc lớp CharArrayWriter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "reset( )"
+        },
+        {
+          "key": "B",
+          "text": "size( )"
+        },
+        {
+          "key": "C",
+          "text": "toCharArray( )"
+        },
+        {
+          "key": "D",
+          "text": "toString( )"
+        },
+        {
+          "key": "E",
+          "text": "writeTo( )"
+        }
+      ],
+      "correctAnswer": "A, B, C, D, E"
+    },
+    {
+      "id": 7,
+      "question": "When a subclass method have the same name, parameter list, and return\ntype as a method in the parent class, this method is said to be what?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Extended"
+        },
+        {
+          "key": "B",
+          "text": "Overloaded"
+        },
+        {
+          "key": "C",
+          "text": "Overextended"
+        },
+        {
+          "key": "D",
+          "text": "Overridden"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Chương trình dịch Java thực hiện theo các bước nào? (slide 29)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Java codes -> interpreter -> bytecode -> run"
+        },
+        {
+          "key": "B",
+          "text": "Java codes -> compile -> run"
+        },
+        {
+          "key": "C",
+          "text": "Java codes -> compiler -> bytecode -> interpreter"
+        },
+        {
+          "key": "D",
+          "text": "Java codes -> run directly"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 9,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p6-img_p5_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "static block is invoked"
+        },
+        {
+          "key": "B",
+          "text": "Runtime error"
+        },
+        {
+          "key": "C",
+          "text": "Compile error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 10,
+      "question": "Layout mặc định của panel là gì ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Border Layout"
+        },
+        {
+          "key": "B",
+          "text": "Card Layout"
+        },
+        {
+          "key": "C",
+          "text": "FlowLayout"
+        },
+        {
+          "key": "D",
+          "text": "Grid Layout"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Interface sẽ dùng visibility mode nào ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public"
+        },
+        {
+          "key": "B",
+          "text": "protected"
+        },
+        {
+          "key": "C",
+          "text": "private"
+        },
+        {
+          "key": "D",
+          "text": "It does not matter"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 12,
+      "question": "Khi một mục trong List/Choice được chọn hoặc bị loại bỏ sự kiện nào diễn\nra",
+      "options": [
+        {
+          "key": "A",
+          "text": "ItemEvent"
+        },
+        {
+          "key": "B",
+          "text": "TextEvent"
+        },
+        {
+          "key": "C",
+          "text": "ActionEvent"
+        },
+        {
+          "key": "D",
+          "text": "AdjustmentEvent"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 13,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p8-img_p7_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "99 99 101"
+        },
+        {
+          "key": "B",
+          "text": "99 100 101"
+        },
+        {
+          "key": "C",
+          "text": "98 99 101"
+        },
+        {
+          "key": "D",
+          "text": "99 100 102"
+        },
+        {
+          "key": "E",
+          "text": "99 100 100"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 14,
+      "question": "Giả sử việc xử lý ngoại lệ đã được cài đặt. Câu nào sau đây sẽ tạo một đối\ntượng của lớp RandomAccessFile?",
+      "options": [
+        {
+          "key": "A",
+          "text": "RandomAccessFile ra=new RandomAccessFile(\"a.txt\",\"rw\");"
+        },
+        {
+          "key": "B",
+          "text": "RandomAccessFile ra=new RandomAccessFile(new DataInputStream());"
+        },
+        {
+          "key": "C",
+          "text": "RandomAccessFile ra=new RandomAccessFile(\"a.txt\");"
+        },
+        {
+          "key": "D",
+          "text": "RandomAccessFile ra=new RandomAccessFile(new File(\"a.txt\");"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 15,
+      "question": "Chọn constructors phù hợp cho lớp BufferInputStream",
+      "options": [
+        {
+          "key": "A",
+          "text": "BufferInputStream(FileInputStream in, int size)"
+        },
+        {
+          "key": "B",
+          "text": "BufferInputStream(FileInputStream fin)"
+        },
+        {
+          "key": "C",
+          "text": "BufferInputStream(FileOutputStream fout)"
+        },
+        {
+          "key": "D",
+          "text": "BufferInputStream(RandomAccessFile raf)"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 16,
+      "question": "Unhandled checked exceptions:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Terminate the application"
+        },
+        {
+          "key": "B",
+          "text": "Are ignored at runtime"
+        },
+        {
+          "key": "C",
+          "text": "Cause the program to not compile"
+        },
+        {
+          "key": "D",
+          "text": "Are handled automatically by the JVM"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 17,
+      "question": "Các lớp sự kiện ngữ nghĩa (slide 191)",
+      "options": [
+        {
+          "key": "A",
+          "text": "ActionEvent, ItemListener, MouseListener, KeyEvent"
+        },
+        {
+          "key": "B",
+          "text": "ActionEvent, AdjustmentEvent, ItemEvent, TextEvent"
+        },
+        {
+          "key": "C",
+          "text": "ComponentEvent, KeyEvent, MouseEvent, ActionEvent"
+        },
+        {
+          "key": "D",
+          "text": "WindowEvent, ActionEvent, ItemEvent, TextEvent"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 18,
+      "question": "Chọn câu lệnh đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "int i, j; for (j=100; i < j; j--) { i += 2;}"
+        },
+        {
+          "key": "B",
+          "text": "for (int i=10; i=0; i--) {}"
+        },
+        {
+          "key": "C",
+          "text": "int j=10; for ( int i=0, j+=90; i < j; i++) { j--; }"
+        },
+        {
+          "key": "D",
+          "text": "for (int i=0, j=100; i < j; i++, --j) { }"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 19,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p11-img_p10_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "70"
+        },
+        {
+          "key": "B",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 20,
+      "question": "BorderLayout có các vùng nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "NORTH, EAST, SOUTH, WEST, CENTER"
+        },
+        {
+          "key": "B",
+          "text": "NORTH, EAST, SOUTH, WEST, MIDDLE"
+        },
+        {
+          "key": "C",
+          "text": "UPPER, BOTTOM, MIDDLE, LEFT, RIGHT"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 21,
+      "question": "What will be the output of the following program?",
+      "codeSnippet": "public class TestPro{\npublic int x=4;\npublic static void main(String s[]){\nnew TestPro().Show();\n}\npublic void Show() {\nint x=2; x=x+5;\nthis.x=this.x - 2;\nx = x - this.x;\nSystem.out.print(x + \" \");\nSystem.out.print(this.x)\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 5"
+        },
+        {
+          "key": "B",
+          "text": "5 2"
+        },
+        {
+          "key": "C",
+          "text": "2 7"
+        },
+        {
+          "key": "D",
+          "text": "7 2"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Câu nào là phương thức khởi tạo hợp lệ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "File(String path);"
+        },
+        {
+          "key": "B",
+          "text": "File(String path, String name);"
+        },
+        {
+          "key": "C",
+          "text": "RandomAccessFile(File)"
+        },
+        {
+          "key": "D",
+          "text": "File(RandomAccessFile name)"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 23,
+      "question": "Cho biết kết quả khi chạy đoạn chương trình sau:",
+      "codeSnippet": "int i = 1;\nfor( i = 0; i = -1; i = 1){\nSystem.out.print(i);\nif(i!=1) break;\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "Kết quả khác"
+        },
+        {
+          "key": "C",
+          "text": "Lỗi biên dịch"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 24,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p14-img_p13_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "common task completed rest of the code..."
+        },
+        {
+          "key": "B",
+          "text": "task1 is completed rest of the code"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 25,
+      "question": "Khi cần loại ra khỏi phần tử chứa một thành phần giao diện thì sử dụng các\nhàm",
+      "options": [
+        {
+          "key": "A",
+          "text": "void remove(int index)"
+        },
+        {
+          "key": "B",
+          "text": "void remove(Container cont, int index)"
+        },
+        {
+          "key": "C",
+          "text": "void remove(Component comp)"
+        },
+        {
+          "key": "D",
+          "text": "void removeAll()"
+        },
+        {
+          "key": "E",
+          "text": "void remove(Container cont, Component comp)"
+        },
+        {
+          "key": "F",
+          "text": "void remove(Container cont, Component comp, int index)"
+        }
+      ],
+      "correctAnswer": "A, C, D"
+    },
+    {
+      "id": 26,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p16-img_p15_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "eating barking meowing"
+        },
+        {
+          "key": "B",
+          "text": "eating barking"
+        },
+        {
+          "key": "C",
+          "text": "meowing eating barking"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 27,
+      "question": "What will be the output of the following program?",
+      "image": "/images/java-all/p17-img_p16_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "257"
+        },
+        {
+          "key": "B",
+          "text": "100257"
+        },
+        {
+          "key": "C",
+          "text": "The code will not compile"
+        },
+        {
+          "key": "D",
+          "text": "Another value"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 28,
+      "question": "What will be the output (s) of the following code?",
+      "codeSnippet": "int i = 42;\nString s =((i<40) ? \"life\" : (i>50) ? \"universal\" : \"everything\");",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "everything"
+        },
+        {
+          "key": "B",
+          "text": "universal"
+        },
+        {
+          "key": "C",
+          "text": "life"
+        },
+        {
+          "key": "D",
+          "text": "null"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 29,
+      "question": "Khi phương thức được gọi thì các lệnh trong phương thức được thực hiện\ncho đến khi nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cho đến khi gặp lệnh \"return\" hoặc \"}\" ở cuối phương thức"
+        },
+        {
+          "key": "B",
+          "text": "Cho đến hết phương thức"
+        },
+        {
+          "key": "C",
+          "text": "Cho đến khi gặp lệnh \"exit\""
+        },
+        {
+          "key": "D",
+          "text": "Cho đến khi gặp lệnh \"break\""
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 30,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p19-img_p18_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 ankit 45000"
+        },
+        {
+          "key": "B",
+          "text": "1 ankit 0"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 31,
+      "question": "What will be the output of the following program?",
+      "image": "/images/java-all/p20-img_p19_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "22"
+        },
+        {
+          "key": "B",
+          "text": "21"
+        },
+        {
+          "key": "C",
+          "text": "23"
+        },
+        {
+          "key": "D",
+          "text": "33"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 32,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p21-img_p20_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "text": "12"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 33,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p22-img_p21_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "40 60"
+        },
+        {
+          "key": "B",
+          "text": "Compile Time Error ( wrong type parameter)"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error ( wrong return type)"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error (no visibility mode)"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 34,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p23-img_p22_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 1 2 2 3 3 4 4"
+        },
+        {
+          "key": "B",
+          "text": "1 2 3 4 1 2 3 4"
+        },
+        {
+          "key": "C",
+          "text": "1 2 3 4 5 1 2 3 4 5"
+        },
+        {
+          "key": "D",
+          "text": "1 1 2 2 3 3 4 4 5 5"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 35,
+      "question": "Các nguồn gây ra sự kiện của ActionEvent là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Button"
+        },
+        {
+          "key": "B",
+          "text": "List"
+        },
+        {
+          "key": "C",
+          "text": "TextField"
+        },
+        {
+          "key": "D",
+          "text": "Choice"
+        },
+        {
+          "key": "E",
+          "text": "CheckBox"
+        },
+        {
+          "key": "F",
+          "text": "MenuItem"
+        }
+      ],
+      "correctAnswer": "A, B, C, F"
+    },
+    {
+      "id": 36,
+      "question": "Unhandled unchecked exceptions:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Terminate the application"
+        },
+        {
+          "key": "B",
+          "text": "Are ignored at runtime"
+        },
+        {
+          "key": "C",
+          "text": "Cause the program to not compile"
+        },
+        {
+          "key": "D",
+          "text": "Are handled automatically by the JVM"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 37,
+      "question": "Đâu là kiểu khai báo mảng có 3 phần tử đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "int size[] = new int(3);"
+        },
+        {
+          "key": "B",
+          "text": "int size[] = new int[3];"
+        },
+        {
+          "key": "C",
+          "text": "int[] size = new int(3);"
+        },
+        {
+          "key": "D",
+          "text": "int size[] = new int[3]{3, 4, 5};"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 38,
+      "question": "Chọn các hàm constructor của textArea",
+      "options": [
+        {
+          "key": "A",
+          "text": "TextArea( )"
+        },
+        {
+          "key": "B",
+          "text": "TextArea(int rows, int cols )"
+        },
+        {
+          "key": "C",
+          "text": "TextArea(int rows, int cols, String text)"
+        },
+        {
+          "key": "D",
+          "text": "TextArea(String text)"
+        },
+        {
+          "key": "E",
+          "text": "TextArea(String text, int rows, int cols)"
+        },
+        {
+          "key": "F",
+          "text": "TextArea(int cols)"
+        }
+      ],
+      "correctAnswer": "A, B, D, E"
+    },
+    {
+      "id": 39,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p26-img_p25_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "true"
+        },
+        {
+          "key": "B",
+          "text": "false"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 40,
+      "question": "Đoạn chương trình trên sẽ in ra gì nếu chúng ta thực thi với thông số dòng\nlệnh như sau:\nC:\\> java B hello you",
+      "image": "/images/java-all/p26-img_p25_2.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "B"
+        },
+        {
+          "key": "B",
+          "text": "hello"
+        },
+        {
+          "key": "C",
+          "text": "you"
+        },
+        {
+          "key": "D",
+          "text": "Exception raised : \"java.lang.ArrayIndexOutOfBoundsException : 2\""
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 41,
+      "question": "Nếu một luồng bị chặn lại bởi lời gọi hàm suspend(), muốn thực hiện thì\ntrước đó phải gọi hàm",
+      "options": [
+        {
+          "key": "A",
+          "text": "notify()"
+        },
+        {
+          "key": "B",
+          "text": "notifyAll()"
+        },
+        {
+          "key": "C",
+          "text": "resume()"
+        },
+        {
+          "key": "D",
+          "text": "wake()"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 42,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p27-img_p26_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "running..."
+        },
+        {
+          "key": "B",
+          "text": "running... running..."
+        },
+        {
+          "key": "C",
+          "text": "Exception in thread \"main\" java.lang.IllegalThreadStateException"
+        },
+        {
+          "key": "D",
+          "text": "infinite running..."
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 43,
+      "question": "Lớp nào là lớp luồng I/O?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớp System.out."
+        },
+        {
+          "key": "B",
+          "text": "Lớp System.console"
+        },
+        {
+          "key": "C",
+          "text": "Lớp System.in."
+        },
+        {
+          "key": "D",
+          "text": "Lớp System.err."
+        },
+        {
+          "key": "E",
+          "text": "Lớp System.stream"
+        }
+      ],
+      "correctAnswer": "A, C, D"
+    },
+    {
+      "id": 44,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p28-img_p27_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "a method invoked"
+        },
+        {
+          "key": "B",
+          "text": "b method invoked"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 45,
+      "question": "Đâu là bộ từ khoá của java (slide 44)",
+      "options": [
+        {
+          "key": "A",
+          "text": "static, short , sleep, join"
+        },
+        {
+          "key": "B",
+          "text": "abstract, boolean, transient, volatile"
+        },
+        {
+          "key": "C",
+          "text": "thrown, finally, document, new"
+        },
+        {
+          "key": "D",
+          "text": "string, integer, char, catch"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 46,
+      "question": "Mức ưu tiên của các luồng có thể nhận giá trị tối đa là bao nhiêu",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "Bao nhiêu cũng được"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 47,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p30-img_p29_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "long"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 48,
+      "question": "Phương thức nào sau đây thuộc về lớp RandomAccessFile?",
+      "options": [
+        {
+          "key": "A",
+          "text": "peek()"
+        },
+        {
+          "key": "B",
+          "text": "seek()"
+        },
+        {
+          "key": "C",
+          "text": "getFilePointer( )"
+        },
+        {
+          "key": "D",
+          "text": "find()"
+        },
+        {
+          "key": "E",
+          "text": "length()"
+        }
+      ],
+      "correctAnswer": "B, C, E"
+    },
+    {
+      "id": 49,
+      "question": "BorderLayout có tất cả bao nhiêu vùng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "5"
+        },
+        {
+          "key": "C",
+          "text": "6"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 50,
+      "question": "Chọn các hàm constructor của label",
+      "options": [
+        {
+          "key": "A",
+          "text": "Label()"
+        },
+        {
+          "key": "B",
+          "text": "Label(String labeltext)"
+        },
+        {
+          "key": "C",
+          "text": "Label(int column)"
+        },
+        {
+          "key": "D",
+          "text": "Label(int vgap, int hgap)"
+        },
+        {
+          "key": "E",
+          "text": "Label(String labeltext, int alignment)"
+        }
+      ],
+      "correctAnswer": "A, B, E"
+    },
+    {
+      "id": 51,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p32-img_p31_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "a method invoked"
+        },
+        {
+          "key": "B",
+          "text": "b method invoked"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 52,
+      "question": "Biểu thức nào sau đây không gây ra lỗi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "boolean a = (boolean) 1;"
+        },
+        {
+          "key": "B",
+          "text": "boolean b = (false && true);"
+        },
+        {
+          "key": "C",
+          "text": "float y =22.3;"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 53,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p33-img_p32_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "a method invoked"
+        },
+        {
+          "key": "B",
+          "text": "b method invoked"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 54,
+      "question": "Các constructor thường được sử dụng của lớp Thread",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thread()"
+        },
+        {
+          "key": "B",
+          "text": "Thread(String name)"
+        },
+        {
+          "key": "C",
+          "text": "Thread(Runnable r)"
+        },
+        {
+          "key": "D",
+          "text": "Thread(Runnable r,String name)"
+        },
+        {
+          "key": "E",
+          "text": "Thread(String name, Runnable r)"
+        }
+      ],
+      "correctAnswer": "A, B, C, D"
+    },
+    {
+      "id": 55,
+      "question": "Để chuyển một chuỗi chứa giá trị nguyên (String) sang một số nguyên (int)\nthì sẽ dùng phương thức nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "tolnteger() thuộc lớp Integer"
+        },
+        {
+          "key": "B",
+          "text": "Parseln() thuộc lớp String"
+        },
+        {
+          "key": "C",
+          "text": "parselnt() thuộc lớp Integer"
+        },
+        {
+          "key": "D",
+          "text": "tolnteger() thuộc lớp string"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 56,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p35-img_p34_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "ok downcasting performed"
+        },
+        {
+          "key": "B",
+          "text": "Compile Time Error"
+        },
+        {
+          "key": "C",
+          "text": "ClassCastException is thrown at runtime"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 57,
+      "question": "Phương thức của lớp ByteArrayOutputStream?",
+      "options": [
+        {
+          "key": "A",
+          "text": "reset( )"
+        },
+        {
+          "key": "B",
+          "text": "writeByte()"
+        },
+        {
+          "key": "C",
+          "text": "size( )"
+        },
+        {
+          "key": "D",
+          "text": "writeTo( )"
+        },
+        {
+          "key": "E",
+          "text": "getBytes()"
+        }
+      ],
+      "correctAnswer": "A, C, D"
+    },
+    {
+      "id": 58,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p37-img_p36_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "Compile Time Error"
+        },
+        {
+          "key": "B",
+          "text": "nice fruits"
+        },
+        {
+          "key": "C",
+          "text": "Runtime Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 59,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p38-img_p37_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "111 ankit java 0.0 112 sumit java 6000.0"
+        },
+        {
+          "key": "B",
+          "text": "111 ankit java 6000.0 112 sumit java 0.0"
+        },
+        {
+          "key": "C",
+          "text": "111 ankit java 6000.0 112 sumit java 6000.0"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 60,
+      "question": "Các constructor của FlowLayout",
+      "options": [
+        {
+          "key": "A",
+          "text": "FlowLayout exLayout = new FlowLayout(FlowLayout.RIGHT);"
+        },
+        {
+          "key": "B",
+          "text": "FlowLayout mylayout = new Layout(new FlowLayout());"
+        },
+        {
+          "key": "C",
+          "text": "FlowLayout mylayout = new FlowLayout();"
+        },
+        {
+          "key": "D",
+          "text": "FlowLayout mylayout = new FlowLayout(new FlowLayout.RIGHT());"
+        }
+      ],
+      "correctAnswer": "A, C"
+    },
+    {
+      "id": 61,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p39-img_p38_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 1 2 2 3 3 4 4"
+        },
+        {
+          "key": "B",
+          "text": "1 2 3 4 1 2 3 4"
+        },
+        {
+          "key": "C",
+          "text": "1 2 3 4 5 1 2 3 4 5"
+        },
+        {
+          "key": "D",
+          "text": "1 1 2 2 3 3 4 4 5 5"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 62,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p40-img_p39_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hello main"
+        },
+        {
+          "key": "B",
+          "text": "static block is invoked"
+        },
+        {
+          "key": "C",
+          "text": "static block is invoked Hello main"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 63,
+      "question": "Những phương thức nào sau đây khai báo hợp lệ?",
+      "codeSnippet": "public short M(){\nbyte m=120;\nreturn m;\n}\npublic int N(){\nlong n=500;\nreturn n;\n}\npublic Boolean P(){\nboolean p=true;\nreturn p;\n}\npublic long Q(){\nfloat q=300F;\nreturn q;\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "M()"
+        },
+        {
+          "key": "B",
+          "text": "N()"
+        },
+        {
+          "key": "C",
+          "text": "P()"
+        },
+        {
+          "key": "D",
+          "text": "Q()"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 64,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p42-img_p41_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 1 1"
+        },
+        {
+          "key": "B",
+          "text": "3 3 3"
+        },
+        {
+          "key": "C",
+          "text": "0 0 0"
+        },
+        {
+          "key": "D",
+          "text": "1 2 3"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 65,
+      "question": "Lệnh System.out.println(\"CNTT\"); được thực hiện mấy lần",
+      "image": "/images/java-all/p43-img_p42_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 66,
+      "question": "Khẳng định nào đúng với đoạn mã sau?",
+      "codeSnippet": "public class A{\npublic static void main(String s[]) {\nint i;\nSystem.out.print(\"i=\"+i); i=25;\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chương trình sẽ biên dịch nhưng sẽ xuất hiện lỗi trong khi thực thi"
+        },
+        {
+          "key": "B",
+          "text": "Chương trình sẽ biên dịch và xuất giá trị 0 ra màn hình"
+        },
+        {
+          "key": "C",
+          "text": "Chương trình không biên dịch và xuất ra lỗi"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 67,
+      "question": "Có bao nhiêu loại JDBC Driver",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        },
+        {
+          "key": "E",
+          "text": "5"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 68,
+      "question": "Tên biến nào sau đây hợp lệ ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "case"
+        },
+        {
+          "key": "B",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "key": "C",
+          "text": "1MyNumber"
+        },
+        {
+          "key": "D",
+          "text": "Int"
+        },
+        {
+          "key": "E",
+          "text": "char"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 69,
+      "question": "Chọn constructors phù hợp cho lớp FileInputStream ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FileInputStream(File f)"
+        },
+        {
+          "key": "B",
+          "text": "FileInputStream(String s)"
+        },
+        {
+          "key": "C",
+          "text": "FileInputStream(FileDescriptor fd)"
+        },
+        {
+          "key": "D",
+          "text": "FileInputStream(RandomAccessFile raf)"
+        }
+      ],
+      "correctAnswer": "A, B, C"
+    },
+    {
+      "id": 70,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p45-img_p44_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "constructor block constructor block"
+        },
+        {
+          "key": "B",
+          "text": "block constructor block constructor"
+        },
+        {
+          "key": "C",
+          "text": "constructor constructor block block"
+        },
+        {
+          "key": "D",
+          "text": "block block constructor constructor"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 71,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p46-img_p45_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "block parent child"
+        },
+        {
+          "key": "B",
+          "text": "parent child block"
+        },
+        {
+          "key": "C",
+          "text": "parent block child"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 72,
+      "question": "_____ là vùng nhớ chia sẻ giữa các Thread, hàm ______ được gọi mỗi lần\ntrước khi đối tượng được thu gom rác.",
+      "options": [
+        {
+          "key": "A",
+          "text": "stack, finalize()"
+        },
+        {
+          "key": "B",
+          "text": "heap, finalize()"
+        },
+        {
+          "key": "C",
+          "text": "heap, dispose()"
+        },
+        {
+          "key": "D",
+          "text": "stack, close()"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 73,
+      "question": "Các hàm constructor của GridLayout",
+      "options": [
+        {
+          "key": "A",
+          "text": "GridLayout()"
+        },
+        {
+          "key": "B",
+          "text": "GridLayout(int rows, int columns)"
+        },
+        {
+          "key": "C",
+          "text": "GridLayout(int rows, int columns, int index)"
+        },
+        {
+          "key": "D",
+          "text": "GridLayout(int rows, int columns, int hoiongap, int verticalgap)"
+        }
+      ],
+      "correctAnswer": "A, B, D"
+    },
+    {
+      "id": 74,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p48-img_p47_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "animal is eating"
+        },
+        {
+          "key": "B",
+          "text": "dog is eating"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 75,
+      "question": "What will be the output of the following program?",
+      "image": "/images/java-all/p49-img_p48_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "a=3,a=3"
+        },
+        {
+          "key": "B",
+          "text": "a=3,a=6"
+        },
+        {
+          "key": "C",
+          "text": "a=3,a=7"
+        },
+        {
+          "key": "D",
+          "text": "Another value"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 76,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p50-img_p49_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "hello a 10"
+        },
+        {
+          "key": "B",
+          "text": "hello a 0"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "Compile error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 77,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p51-img_p50_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "111 ankit 5000.0 112 sumit 6000.0"
+        },
+        {
+          "key": "B",
+          "text": "111 ankit 5000 112 sumit 6000"
+        },
+        {
+          "key": "C",
+          "text": "0 null 0.0 0 null 0.0"
+        },
+        {
+          "key": "D",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 78,
+      "question": "Các nguồn gây ra sự kiện của ItemEvent là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Button"
+        },
+        {
+          "key": "B",
+          "text": "List"
+        },
+        {
+          "key": "C",
+          "text": "TextField"
+        },
+        {
+          "key": "D",
+          "text": "Choice"
+        },
+        {
+          "key": "E",
+          "text": "CheckBox"
+        },
+        {
+          "key": "F",
+          "text": "CheckboxMenuItem"
+        }
+      ],
+      "correctAnswer": "B, D, E, F"
+    },
+    {
+      "id": 79,
+      "question": "What will be the output of the following program?",
+      "image": "/images/java-all/p52-img_p51_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "true false true false"
+        },
+        {
+          "key": "B",
+          "text": "true true false true"
+        },
+        {
+          "key": "C",
+          "text": "false true false true"
+        },
+        {
+          "key": "D",
+          "text": "false false true true"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 80,
+      "question": "Câu lệnh nào sau đây hợp lệ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.round(8.88)"
+        },
+        {
+          "key": "B",
+          "text": "Math.max(s)"
+        },
+        {
+          "key": "C",
+          "text": "Math.mod(4, 10)"
+        },
+        {
+          "key": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 81,
+      "question": "Câu lệnh nào sau đây khai báo đúng một mảng 6 số nguyên?",
+      "options": [
+        {
+          "key": "A",
+          "text": "int a[]={1,2,3,4,5,6}"
+        },
+        {
+          "key": "B",
+          "text": "int a[];"
+        },
+        {
+          "key": "C",
+          "text": "int a[] = new int[6];"
+        },
+        {
+          "key": "D",
+          "text": "int a[] = new int(6);"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 82,
+      "question": "Mức ưu tiên càng cao thì các đối tượng như thế nào",
+      "options": [
+        {
+          "key": "A",
+          "text": "To hơn"
+        },
+        {
+          "key": "B",
+          "text": "Nhanh hơn"
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ hơn"
+        },
+        {
+          "key": "D",
+          "text": "Chậm hơn"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 83,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p54-img_p53_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kết quả khác"
+        },
+        {
+          "key": "B",
+          "text": "1 1 4"
+        },
+        {
+          "key": "C",
+          "text": "1 1 5"
+        },
+        {
+          "key": "D",
+          "text": "1 3 5"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 84,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p55-img_p54_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 1 1"
+        },
+        {
+          "key": "B",
+          "text": "3 3 3"
+        },
+        {
+          "key": "C",
+          "text": "1 2 3"
+        },
+        {
+          "key": "D",
+          "text": "Another answer"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 85,
+      "question": "Phát biểu nào sau đây sai về từ khoá static?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A.Một phương thức static có thể sử dụng tất cả các biến trong lớp"
+        },
+        {
+          "key": "B",
+          "text": "B.Một phương thức static có thể được gọi mà không cần khởi tạo đối tượng."
+        },
+        {
+          "key": "C",
+          "text": "C.Từ khoá static không dùng trong khai báo lớp"
+        },
+        {
+          "key": "D",
+          "text": "D.Một thuộc tính static được dùng chung bởi tất cả các đối tượng thuộc lớp đó."
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 86,
+      "question": "Given this interface definition:\nabstract?",
+      "codeSnippet": "interface A{\nint pt1(int m);\nint pt2(int n);\n}\nLớp nào sau đây sau khi implements interface mà không phải là 1 lớp",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "class B implement A{ int pt1(){} int pt2(){} }"
+        },
+        {
+          "key": "B",
+          "text": "class B implements A{ int pt2(int n){} int pt1(int m){} }"
+        },
+        {
+          "key": "C",
+          "text": "class B implements A{ int pt1(int m){} int pt2(int n){} }"
+        },
+        {
+          "key": "D",
+          "text": "class B extends A{ int pt1(int m){} int pt2(int n){}"
+        }
+      ],
+      "correctAnswer": "B, C"
+    },
+    {
+      "id": 87,
+      "question": "What will be the output of the following program? (u,v=?)",
+      "image": "/images/java-all/p57-img_p56_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "u=11,v=14"
+        },
+        {
+          "key": "B",
+          "text": "u=14,v=11"
+        },
+        {
+          "key": "C",
+          "text": "u=12,v=14"
+        },
+        {
+          "key": "D",
+          "text": "u=14,v=12"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 88,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p58-img_p57_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "true true true 0"
+        },
+        {
+          "key": "B",
+          "text": "true false true 0"
+        },
+        {
+          "key": "C",
+          "text": "false false true 0"
+        },
+        {
+          "key": "D",
+          "text": "true false false 0"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 89,
+      "question": "Câu nào định nghĩa interface đúng cách?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public interface A{ int a(); }"
+        },
+        {
+          "key": "B",
+          "text": "interface C{ int a; }"
+        },
+        {
+          "key": "C",
+          "text": "private interface D{}"
+        },
+        {
+          "key": "D",
+          "text": "abstract interface E{}"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 90,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p59-img_p58_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "22"
+        },
+        {
+          "key": "B",
+          "text": "22.0"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 91,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p60-img_p59_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "22 33"
+        },
+        {
+          "key": "B",
+          "text": "33 22"
+        },
+        {
+          "key": "C",
+          "text": "0 0"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 92,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p61-img_p60_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "parent method"
+        },
+        {
+          "key": "B",
+          "text": "child method"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        },
+        {
+          "key": "D",
+          "text": "Runtime Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 93,
+      "question": "Kết quả của đoạn code sau là gì?",
+      "codeSnippet": "class Myprogram{\npublic static void main(String args[]){\ntry{ System.out.println(\"Hello\");}\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chương trình sẽ biên dịch chính xác"
+        },
+        {
+          "key": "B",
+          "text": "Chương trình sẽ không biên dịch được vì không có catch"
+        },
+        {
+          "key": "C",
+          "text": "Chương trình sẽ không biên dịch được vì không có catch hoặc finally"
+        },
+        {
+          "key": "D",
+          "text": "Chương trình sẽ không biên dịch được vì không có finally"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 94,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p62-img_p61_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "150"
+        },
+        {
+          "key": "B",
+          "text": "90"
+        },
+        {
+          "key": "C",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 95,
+      "question": "Phương thức main() nào được biên dịch?",
+      "options": [
+        {
+          "key": "A",
+          "text": "static public void main(String args[]) {}"
+        },
+        {
+          "key": "B",
+          "text": "public static void main(String []a) {}"
+        },
+        {
+          "key": "C",
+          "text": "static public void main(String arg[]) {}"
+        },
+        {
+          "key": "D",
+          "text": "All correct"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 96,
+      "question": "What will be the output of the following program?",
+      "codeSnippet": "class M{ static int user=1;\npublic static void main(String s[]){\nSystem.out.print(++user);\nSystem.out.print(user++);\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "A.2 2"
+        },
+        {
+          "key": "B",
+          "text": "B.2 3"
+        },
+        {
+          "key": "C",
+          "text": "C.2 1"
+        },
+        {
+          "key": "D",
+          "text": "D.1 1"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 97,
+      "question": "Finally clause:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Are executed only after a try block executes with no exceptions"
+        },
+        {
+          "key": "B",
+          "text": "Are always executed after try and catch blocks"
+        },
+        {
+          "key": "C",
+          "text": "Are only executed if an exception is thrown but no matching catch clause is found"
+        },
+        {
+          "key": "D",
+          "text": "Are only executed if a catch clause is executed"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 98,
+      "question": "Cho đoạn mã sau:\nVòng lặp sẽ lặp bao nhiêu lần?",
+      "codeSnippet": "int x=11;\ndo{ x += 20;\n} while(x<10);",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "11"
+        },
+        {
+          "key": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 99,
+      "question": "Bạn nhập mã Java vào file nguồn. Bây giờ muốn lưu và biên dịch nó. Hãy\nchọn đáp án đúng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Save it in a file called Yourclass.java and compile it with javac Yourclass.java"
+        },
+        {
+          "key": "B",
+          "text": "Save it in a file called Myclass.java and compile it with javac Myclass.java"
+        },
+        {
+          "key": "C",
+          "text": "Save it in a file called Myclass.jav and compile it with javac Myclass.java"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        },
+        {
+          "key": "E",
+          "text": "Save it in a file called Myclass.jav and compile it with javac Myclass"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 100,
+      "question": "You want to find out the value of the last element of an array. You write the\nfollowing code. What will happen when you compile and run it?",
+      "codeSnippet": "public class MyAr{\npublic static void main(String argv[]){\nint[] i = new int[5];\nSystem.out.println(i[5]);\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "An error at compile time"
+        },
+        {
+          "key": "B",
+          "text": "An error at run time"
+        },
+        {
+          "key": "C",
+          "text": "The value 0 will be output"
+        },
+        {
+          "key": "D",
+          "text": "The string \"null\" will be output"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 101,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p66-img_p65_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "main with String[]"
+        },
+        {
+          "key": "B",
+          "text": "main with String"
+        },
+        {
+          "key": "C",
+          "text": "main without args"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 102,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p67-img_p66_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "running"
+        },
+        {
+          "key": "B",
+          "text": "Compile Time Error (final cant be inherited)"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 103,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p68-img_p67_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "Print nothing"
+        },
+        {
+          "key": "B",
+          "text": "method is invoked"
+        },
+        {
+          "key": "C",
+          "text": "Compile error"
+        },
+        {
+          "key": "D",
+          "text": "Runtime error"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 104,
+      "question": "Chọn đáp án đúng ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "public static void main (String args) {}"
+        },
+        {
+          "key": "B",
+          "text": "public static void main (String args[]) {}"
+        },
+        {
+          "key": "C",
+          "text": "public static void main (String[] args){}"
+        },
+        {
+          "key": "D",
+          "text": "public static void main (String[] b){}"
+        }
+      ],
+      "correctAnswer": "B, C, D"
+    },
+    {
+      "id": 105,
+      "question": "What will be the output of the following program?",
+      "codeSnippet": "int a=10;\ndo{\nSystem.out.print(a%2); a/=2;\n}while(a!=0);",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "0101"
+        },
+        {
+          "key": "B",
+          "text": "1011"
+        },
+        {
+          "key": "C",
+          "text": "1010"
+        },
+        {
+          "key": "D",
+          "text": "Another answer"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 106,
+      "question": "Những phương thức nào sau đây thuộc lớp StringWriter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "read()"
+        },
+        {
+          "key": "B",
+          "text": "write()"
+        },
+        {
+          "key": "C",
+          "text": "getBuffer()"
+        },
+        {
+          "key": "D",
+          "text": "getString()"
+        }
+      ],
+      "correctAnswer": "B, C"
+    },
+    {
+      "id": 107,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p70-img_p69_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hello Welcome"
+        },
+        {
+          "key": "B",
+          "text": "Hello"
+        },
+        {
+          "key": "C",
+          "text": "Welcome"
+        },
+        {
+          "key": "D",
+          "text": "Compile Time Error"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 108,
+      "question": "Lớp nào là lớp cơ sở cho mọi đối tượng lỗi",
+      "options": [
+        {
+          "key": "A",
+          "text": "A.String"
+        },
+        {
+          "key": "B",
+          "text": "B.Error"
+        },
+        {
+          "key": "C",
+          "text": "C.Throwable"
+        },
+        {
+          "key": "D",
+          "text": "D.Exception"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 109,
+      "question": "Hãy chọn đáp án đúng nếu muốn chạy file mã nguồn Simple",
+      "options": [
+        {
+          "key": "A",
+          "text": "To Compile: javac Simple.java To Run: java Simple"
+        },
+        {
+          "key": "B",
+          "text": "To Compile: javac Simple To Run: java Simple.java"
+        },
+        {
+          "key": "C",
+          "text": "To Compile: java Simple.java To Run: javac Simple"
+        },
+        {
+          "key": "D",
+          "text": "To Compile: java Simple To Run: javac Simple.java"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 110,
+      "question": "When two or more methods in the same class have the same name, they\nare said to be what?",
+      "options": [
+        {
+          "key": "A",
+          "text": "an implementation detail"
+        },
+        {
+          "key": "B",
+          "text": "overriden"
+        },
+        {
+          "key": "C",
+          "text": "an interface"
+        },
+        {
+          "key": "D",
+          "text": "overloaded"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 111,
+      "question": "Chọn đáp án sai ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "static void main (String args[]){}"
+        },
+        {
+          "key": "B",
+          "text": "public static void main(String args[]) {}"
+        },
+        {
+          "key": "C",
+          "text": "public void main (String args[]){}"
+        },
+        {
+          "key": "D",
+          "text": "public static void main(String a[]) {}"
+        }
+      ],
+      "correctAnswer": "A, C"
+    },
+    {
+      "id": 112,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p72-img_p71_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "true"
+        },
+        {
+          "key": "B",
+          "text": "False"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 113,
+      "question": "Nếu một luồng bị chặn lại bởi lời gọi hàm wait(), muốn tiếp tục thì phải\ngọi hàm",
+      "options": [
+        {
+          "key": "A",
+          "text": "notify()"
+        },
+        {
+          "key": "B",
+          "text": "notifyAll()"
+        },
+        {
+          "key": "C",
+          "text": "resume()"
+        },
+        {
+          "key": "D",
+          "text": "wake()"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 114,
+      "question": "Khi một mục trong List được double click, hoặc phím Enter trong trường\nvăn bản được gõ, sự kiện nào diễn ra",
+      "options": [
+        {
+          "key": "A",
+          "text": "ItemEvent"
+        },
+        {
+          "key": "B",
+          "text": "TextEvent"
+        },
+        {
+          "key": "C",
+          "text": "ActionEvent"
+        },
+        {
+          "key": "D",
+          "text": "AdjustmentEvent"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 115,
+      "question": "Các hàm constructor của BorderLayout",
+      "options": [
+        {
+          "key": "A",
+          "text": "BorderLayout()"
+        },
+        {
+          "key": "B",
+          "text": "BorderLayout(int horizongap, int verticalgap)"
+        },
+        {
+          "key": "C",
+          "text": "BorderLayout(int aligment, int horizongap, int verticalgap)"
+        },
+        {
+          "key": "D",
+          "text": "BorderLayout(int coordination)"
+        }
+      ],
+      "correctAnswer": "A, B"
+    },
+    {
+      "id": 116,
+      "question": "Các hàm tạo lập để sắp hàng các thành phần giao diện của lớp FlowLayout",
+      "options": [
+        {
+          "key": "A",
+          "text": "FlowLayout()"
+        },
+        {
+          "key": "B",
+          "text": "FlowLayout(int aligment, int position, int index)"
+        },
+        {
+          "key": "C",
+          "text": "FlowLayout(int aligment)"
+        },
+        {
+          "key": "D",
+          "text": "FlowLayout(int aligment, int horizongap, int verticalgap)"
+        }
+      ],
+      "correctAnswer": "A, C, D"
+    },
+    {
+      "id": 117,
+      "question": "Kết quả của đoạn code sau là gì?",
+      "codeSnippet": "class A{\nint a=40;\npublic static void main(String args[]){ System.out.println(a); }\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "40"
+        },
+        {
+          "key": "B",
+          "text": "0"
+        },
+        {
+          "key": "C",
+          "text": "Compile Error"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 118,
+      "question": "What will be the output of the following program?",
+      "codeSnippet": "class N{\npublic static void main(String s[])\n{\nint x= 11 & 9;\nSystem.out.print(x);\n}\n}",
+      "language": "java",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "9"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 119,
+      "question": "Các phương thức của lớp PrinterWriter",
+      "options": [
+        {
+          "key": "A",
+          "text": "checkError()"
+        },
+        {
+          "key": "B",
+          "text": "writeString()"
+        },
+        {
+          "key": "C",
+          "text": "setError()"
+        },
+        {
+          "key": "D",
+          "text": "getString()"
+        }
+      ],
+      "correctAnswer": "A, C"
+    },
+    {
+      "id": 120,
+      "question": "Hãy chọn Các component của GUI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Containers"
+        },
+        {
+          "key": "B",
+          "text": "textfields"
+        },
+        {
+          "key": "C",
+          "text": "dropdownList"
+        },
+        {
+          "key": "D",
+          "text": "labels"
+        },
+        {
+          "key": "E",
+          "text": "textareas"
+        },
+        {
+          "key": "F",
+          "text": "dialog"
+        }
+      ],
+      "correctAnswer": "A, B, D, E, F"
+    },
+    {
+      "id": 121,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p76-img_p75_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "m = 6"
+        },
+        {
+          "key": "B",
+          "text": "m = 12"
+        },
+        {
+          "key": "C",
+          "text": "Kết quả khác"
+        },
+        {
+          "key": "D",
+          "text": "m = 3"
+        }
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 122,
+      "question": "Quan sát đoạn code trong ảnh và chọn đáp án đúng:",
+      "image": "/images/java-all/p77-img_p76_1.png",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 100 200 10 300 15 400 20 25 500"
+        },
+        {
+          "key": "B",
+          "text": "5 10 15 20 25 100 200 300 400 500 100 200 300 400 500 5 10 15 20 25"
+        },
+        {
+          "key": "C",
+          "text": "100 5 200 10 300 15 400 20 500 25"
+        }
+      ],
+      "correctAnswer": "B"
+    }
+  ]
+}

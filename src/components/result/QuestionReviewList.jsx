@@ -136,6 +136,17 @@ export default function QuestionReviewList({ questions, answers }) {
                     <InlineText text={question.question} />
                   </h3>
 
+                  {question.image && (
+                    <div className="my-4 overflow-hidden rounded-xl border border-slate-200 bg-white p-2 shadow-xs dark:border-slate-700 dark:bg-slate-950">
+                      <img
+                        src={question.image}
+                        alt={`Minh họa câu ${index + 1}`}
+                        className="mx-auto max-h-96 w-auto rounded-lg object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
+
                   {code && <CodeBlock code={code} language={question.language || 'csharp'} />}
 
                   <div className="mt-4 space-y-2">

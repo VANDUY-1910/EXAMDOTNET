@@ -60,6 +60,17 @@ export default function QuestionCard({
         <InlineText text={question.question} />
       </h2>
 
+      {question.image && (
+        <div className="my-4 overflow-hidden rounded-xl border border-slate-200 bg-white p-2 shadow-xs dark:border-slate-700 dark:bg-slate-950">
+          <img
+            src={question.image}
+            alt={`Minh họa câu ${questionIndex + 1}`}
+            className="mx-auto max-h-96 w-auto rounded-lg object-contain"
+            loading="lazy"
+          />
+        </div>
+      )}
+
       {code && <CodeBlock code={code} language={question.language || 'csharp'} />}
 
       <div className="mt-5 space-y-3">

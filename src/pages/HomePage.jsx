@@ -49,6 +49,20 @@ export default function HomePage({
     [exams, bestResults]
   );
 
+  const subjectSummary = useMemo(() => {
+    const categories = Array.from(new Set(exams.map((e) => e.category).filter(Boolean)));
+    if (categories.length === 1 && categories[0] === 'Java') {
+      return { badge: 'Java Quiz Studio', heading: 'Ôn thi trắc nghiệm môn Java' };
+    }
+    if (categories.length === 1 && categories[0].includes('.NET')) {
+      return { badge: 'C# & .NET Quiz Studio', heading: 'Ôn thi trắc nghiệm môn .NET' };
+    }
+    return {
+      badge: 'IT Quiz Studio',
+      heading: `Ôn thi trắc nghiệm ${categories.join(' & ') || '.NET & Java'}`,
+    };
+  }, [exams]);
+
   return (
     <div className="min-h-screen bg-slate-50 transition-colors dark:bg-slate-950">
       <header className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
@@ -58,12 +72,12 @@ export default function HomePage({
               <div className="flex items-center justify-between gap-2">
                 <div className="inline-flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300">
                   <Code2 className="h-4 w-4" />
-                  C# &amp; .NET Quiz Studio
+                  {subjectSummary.badge}
                 </div>
                 <ThemeToggle theme={theme} onToggle={onToggleTheme} className="md:hidden" />
               </div>
               <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
-                Ôn thi trắc nghiệm môn .NET
+                {subjectSummary.heading}
               </h1>
               <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base dark:text-slate-300">
                 Chọn đề thi, chế độ Ôn tập hoặc Thi thử, và tùy chỉnh trộn câu hỏi/đáp án trước khi

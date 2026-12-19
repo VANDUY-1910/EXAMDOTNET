@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const JSZip = require('jszip');
@@ -12,7 +12,12 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const RAW_DIR = path.join(ROOT_DIR, 'raw-questions');
 const TESTS_DIR = path.join(ROOT_DIR, 'src', 'data', 'tests');
+const IMAGES_DIR = path.join(ROOT_DIR, 'public', 'images');
 const INDEX_FILE = path.join(ROOT_DIR, 'src', 'data', 'tests-index.json');
+
+const pdfjsPath = pathToFileURL(
+  path.join(ROOT_DIR, 'node_modules', 'pdfjs-dist', 'legacy', 'build', 'pdf.mjs')
+).href;
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 const VSCODE_COLORS = new Set([
@@ -43,6 +48,13 @@ function getTitleFromFileName(fileName) {
   return fileName.replace(/\.[^.]+$/, '').trim();
 }
 
+function detectSubjectMeta(title) {
+  if (/\bjava\b/i.test(title)) {
+    return { category: 'Java', language: 'java' };
+  }
+  return { category: '.NET / C#', language: 'csharp' };
+}
+
 function decodeXmlEntities(str) {
   return str
     .replace(/&lt;/g, '<')
@@ -55,6 +67,26 @@ function decodeXmlEntities(str) {
 
 function normalizeText(str) {
   return str.replace(/\u00A0/g, ' ').replace(/\r/g, '');
+}
+
+/**
+ * Join PDF text items on the same visual line using horizontal gap so kerning/ligature
+ * splits (like "T ổ ng" or "text fi eld") collapse without spurious spaces.
+ */
+function joinPdfLineItems(parts) {
+  let out = '';
+  let prevEnd = null;
+  for (const part of parts) {
+    if (prevEnd !== null) {
+      const gap = part.x - prevEnd;
+      if (gap > 1.8 && !out.endsWith(' ') && !part.str.startsWith(' ')) {
+        out += ' ';
+      }
+    }
+    out += part.str;
+    prevEnd = part.x + (part.width || 0);
+  }
+  return out.replace(/\s+/g, ' ').trim();
 }
 
 /**
@@ -155,10 +187,6 @@ function summarizeRuns(runs) {
   };
 }
 
-/**
- * Split a virtual line that packs multiple options onto one line
- * (e.g. "A. 01B. 10C. 11D. 00E. Another Answer" or "A. 12   B. Another Answer").
- */
 function splitPackedOptionLine(line) {
   const trimmed = line.text.trim();
   if (!/^[A-E]\.\s*/.test(trimmed)) return [line];
@@ -220,7 +248,7 @@ function looksLikeCodeLine(text) {
   const t = text.trim();
   if (!t) return false;
   return (
-    /^(using\s+System|namespace\s+|public\s+|private\s+|protected\s+|internal\s+|static\s+|class\s+|struct\s+|interface\s+|enum\s+|void\s+|int\s+|string\s+|bool\s+|double\s+|float\s+|var\s+|for\s*\(|foreach\s*\(|while\s*\(|if\s*\(|else\b|switch\s*\(|case\s+|return\b|try\b|catch\b|Console\.|System\.|[{};]$)/.test(
+    /^(using\s+System|import\s+java|package\s+|namespace\s+|public\s+|private\s+|protected\s+|internal\s+|static\s+|class\s+|struct\s+|interface\s+|enum\s+|void\s+|int\s+|long\s+|float\s+|double\s+|boolean\s+|bool\s+|char\s+|String\s+|string\s+|var\s+|for\s*\(|foreach\s*\(|while\s*\(|if\s*\(|else\b|switch\s*\(|case\s+|return\b|try\b|catch\b|finally\b|throw\b|Console\.|System\.|[{};]$)/.test(
       t
     ) || /[{};]\s*(\/\/.*)?$/.test(t)
   );
@@ -230,8 +258,6 @@ function matchExplicitOption(text, allowNumeric = false) {
   const t = text.trim();
   const m = t.match(/^\(([A-Ha-h])\)\s*(.*)$/) || t.match(/^([A-Ha-h])[.)]\s*(.*)$/);
   if (m) {
-    // Avoid mistaking "C. ..." sentences? Single capital/lower letter followed by "." or ")" is safe for options,
-    // except filter out obvious non-option numbers or long prefixes handled elsewhere.
     return {
       key: m[1].toUpperCase(),
       text: m[2].trim(),
@@ -256,7 +282,6 @@ function matchExplicitAnswer(text) {
   if (!m) return null;
 
   const val = m[1].trim();
-  // Letter answer(s): "A", "b", "A, B"
   const letterOnly = val.match(/^([A-Ha-h](?:\s*[,;&]\s*[A-Ha-h])*)\.?$/);
   if (letterOnly) {
     return {
@@ -269,7 +294,6 @@ function matchExplicitAnswer(text) {
     };
   }
 
-  // Digit answer(s): "1" .. "8" (used with 1. 2. 3. 4. options)
   const digitOnly = val.match(/^([1-8])$/);
   if (digitOnly) {
     const idx = Number.parseInt(digitOnly[1], 10) - 1;
@@ -279,7 +303,6 @@ function matchExplicitAnswer(text) {
     };
   }
 
-  // Text answer (e.g. "ANSWER: FTP" or "ANSWER: a-iii, b-i, c-ii")
   return {
     type: 'text',
     value: val,
@@ -331,7 +354,15 @@ function resolveAnswerByText(answerText, options) {
   return found ? found.key : '';
 }
 
-function buildQuestionObject(index, stemLines, codeLines, rawOptions, explicitAnswer, explanation) {
+function buildQuestionObject(
+  index,
+  stemLines,
+  codeLines,
+  rawOptions,
+  explicitAnswer,
+  explanation,
+  extra = {}
+) {
   const questionText = cleanQuestionStem(stemLines.join('\n'));
   const codeSnippet = codeLines.join('\n').replace(/\s+$/, '');
   const options = rawOptions
@@ -347,7 +378,7 @@ function buildQuestionObject(index, stemLines, codeLines, rawOptions, explicitAn
     }))
     .filter((opt) => opt.text.length > 0);
 
-  if (!questionText || options.length < 2) return null;
+  if ((!questionText && !codeSnippet && !extra.image) || options.length < 2) return null;
 
   let correctAnswer = '';
   if (explicitAnswer) {
@@ -364,12 +395,23 @@ function buildQuestionObject(index, stemLines, codeLines, rawOptions, explicitAn
 
   const obj = {
     id: index,
-    question: questionText,
+    question:
+      questionText ||
+      (codeSnippet
+        ? 'Kết quả của đoạn code sau là gì?'
+        : 'Quan sát đoạn code trong ảnh và chọn đáp án đúng:'),
   };
-  if (codeSnippet) obj.codeSnippet = codeSnippet;
+  if (codeSnippet) {
+    obj.codeSnippet = codeSnippet;
+    if (extra.language) obj.language = extra.language;
+  }
+  if (extra.image) obj.image = extra.image;
   obj.options = options;
   obj.correctAnswer = correctAnswer;
-  if (explanation && !/^(?:none\.?|no explanation is available for this question!?)$/i.test(explanation.trim())) {
+  if (
+    explanation &&
+    !/^(?:none\.?|no explanation is available for this question!?)$/i.test(explanation.trim())
+  ) {
     obj.explanation = explanation.trim();
   }
   return obj;
@@ -378,7 +420,7 @@ function buildQuestionObject(index, stemLines, codeLines, rawOptions, explicitAn
 /**
  * Parse a DOCX block that starts with "Câu N".
  */
-function parseStructuredDocxBlock(blockLines, qIndex) {
+function parseStructuredDocxBlock(blockLines, qIndex, language) {
   const expanded = blockLines.flatMap(splitPackedOptionLine);
   const stemLines = [];
   const codeLines = [];
@@ -463,13 +505,15 @@ function parseStructuredDocxBlock(blockLines, qIndex) {
     codeLines.pop();
   }
 
-  return buildQuestionObject(qIndex, stemLines, codeLines, rawOptions, explicitAnswer, explanation);
+  return buildQuestionObject(qIndex, stemLines, codeLines, rawOptions, explicitAnswer, explanation, {
+    language,
+  });
 }
 
 /**
  * Parse unnumbered DOCX format (e.g. DotNET_MidTerms .docx).
  */
-function parseUnnumberedDocx(lines) {
+function parseUnnumberedDocx(lines, language) {
   const blocks = [];
   let current = [];
   let seenOptionsInCurrent = false;
@@ -480,7 +524,6 @@ function parseUnnumberedDocx(lines) {
     const trimmed = line.text.trim();
 
     if (!trimmed) {
-      // If we are inside lettered options (e.g. A. ... <blank> B. ...), peek ahead to see if next non-empty line is B./C./D./E.
       if (explicitOptionCount > 0) {
         let j = i + 1;
         while (j < lines.length && !lines[j].text.trim()) j++;
@@ -533,7 +576,9 @@ function parseUnnumberedDocx(lines) {
   const questions = [];
   for (const block of blocks) {
     const expanded = block.flatMap(splitPackedOptionLine);
-    const hasExplicitLetterOptions = expanded.some((l) => Boolean(matchExplicitOption(l.text.trim())));
+    const hasExplicitLetterOptions = expanded.some((l) =>
+      Boolean(matchExplicitOption(l.text.trim()))
+    );
     const hasOnlyNumericSummary =
       !hasExplicitLetterOptions &&
       expanded.some((l) => /^(?:Only\s+\d|\d,\s*\d)/i.test(l.text.trim()));
@@ -563,8 +608,6 @@ function parseUnnumberedDocx(lines) {
         continue;
       }
 
-      // If this block uses explicit A-D options or "Only 1 and 2" summary options,
-      // treat "1) ..." or Word list items BEFORE options as part of the question stem.
       if (
         !inOptions &&
         (hasExplicitLetterOptions || hasOnlyNumericSummary) &&
@@ -620,7 +663,15 @@ function parseUnnumberedDocx(lines) {
       });
     }
 
-    const q = buildQuestionObject(questions.length + 1, stemLines, codeLines, rawOptions, null, '');
+    const q = buildQuestionObject(
+      questions.length + 1,
+      stemLines,
+      codeLines,
+      rawOptions,
+      null,
+      '',
+      { language }
+    );
     if (q) questions.push(q);
   }
 
@@ -628,6 +679,7 @@ function parseUnnumberedDocx(lines) {
 }
 
 async function parseDocxExam(buffer, title, id) {
+  const { category, language } = detectSubjectMeta(title);
   const lines = await extractDocxVirtualLines(buffer);
   const nonEmpty = lines.filter((l) => l.text.trim() !== '');
 
@@ -643,11 +695,11 @@ async function parseDocxExam(buffer, title, id) {
     for (let k = 0; k < cauHeaderIndices.length; k++) {
       const start = cauHeaderIndices[k];
       const end = k + 1 < cauHeaderIndices.length ? cauHeaderIndices[k + 1] : lines.length;
-      const q = parseStructuredDocxBlock(lines.slice(start, end), questions.length + 1);
+      const q = parseStructuredDocxBlock(lines.slice(start, end), questions.length + 1, language);
       if (q) questions.push(q);
     }
   } else if (nonEmpty.length >= 5) {
-    questions = parseUnnumberedDocx(lines);
+    questions = parseUnnumberedDocx(lines, language);
   }
 
   if (questions.length === 0) return null;
@@ -655,14 +707,313 @@ async function parseDocxExam(buffer, title, id) {
   return {
     id,
     title,
+    category,
+    language,
     totalQuestions: questions.length,
     questions,
   };
 }
 
 /**
- * Extract trailing "Here are the correct answers: Question N: ..." answer key if present.
+ * Split Google Forms stem lines into natural prose and optional inline code snippet.
  */
+function splitStemAndInlineCode(stemLines) {
+  const prose = [];
+  const code = [];
+  let inCode = false;
+
+  for (const raw of stemLines) {
+    const t = raw.trim();
+    if (!t) continue;
+    if (looksLikeCodeLine(t) || (inCode && !/[?:]$/.test(t) && !/^(Phần nào|Khẳng định|Chọn|Câu|Hãy|Lệnh|What|Which)/i.test(t))) {
+      inCode = true;
+      code.push(raw);
+    } else {
+      inCode = false;
+      prose.push(t);
+    }
+  }
+
+  // Only treat as codeSnippet when it's clearly multi-line code or standalone statement with ; or {
+  if (code.length === 1 && !/[;{}]/.test(code[0])) {
+    return { stemLines, codeLines: [] };
+  }
+  return { stemLines: prose, codeLines: code };
+}
+
+/**
+ * Parse Google Forms Print-to-PDF score export ("viewscore") using visual (x, y) coordinates,
+ * #1e8e3e green checkmarks, "Câu trả lời đúng" blocks, and embedded PNG image extraction.
+ */
+async function parseGoogleFormsPdfExam(buffer, title, id) {
+  const { category, language } = detectSubjectMeta(title);
+  const pdfjs = await import(pdfjsPath);
+  const OPS = pdfjs.OPS;
+
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(buffer), verbosity: 0 }).promise;
+  const pdfParser = new PDFParse({ data: buffer });
+  const imgRes = await pdfParser.getImage();
+  const imageDataMap = new Map();
+  for (const pg of imgRes.pages) {
+    for (const im of pg.images) {
+      if (im.data) {
+        imageDataMap.set(`${pg.pageNumber}:${im.name}`, im.data);
+      }
+    }
+  }
+
+  const stream = [];
+
+  for (let pageNum = 1; pageNum <= doc.numPages; pageNum++) {
+    const page = await doc.getPage(pageNum);
+    const vp = page.getViewport({ scale: 1 });
+    const tc = await page.getTextContent();
+
+    const rawItems = tc.items
+      .filter((it) => it.str.trim() !== '')
+      .map((it) => ({
+        str: it.str,
+        x: it.transform[4],
+        y: vp.height - it.transform[5],
+        width: it.width || 0,
+      }))
+      .filter((it) => it.y > 35 && it.y < vp.height - 32)
+      .sort((a, b) => (Math.abs(a.y - b.y) > 3.5 ? a.y - b.y : a.x - b.x));
+
+    const scoreItems = rawItems.filter((it) => it.x >= 485 && /^[01]\/1$/.test(it.str.trim()));
+    const textItems = rawItems.filter((it) => !(it.x >= 485 && /^[01]\/1$/.test(it.str.trim())));
+
+    const lines = [];
+    for (const it of textItems) {
+      const last = lines[lines.length - 1];
+      if (last && Math.abs(last.y - it.y) <= 3.5) {
+        last.parts.push(it);
+      } else {
+        lines.push({ page: pageNum, y: it.y, x: it.x, parts: [it] });
+      }
+    }
+
+    const ops = await page.getOperatorList();
+    let ctm = [1, 0, 0, 1, 0, 0];
+    const stack = [];
+    let curFill = null;
+    const optionMarkers = [];
+    const greenChecks = [];
+    const pageImages = [];
+
+    for (let i = 0; i < ops.fnArray.length; i++) {
+      const fn = ops.fnArray[i];
+      const args = ops.argsArray[i];
+      if (fn === OPS.save) stack.push([...ctm]);
+      else if (fn === OPS.restore) ctm = stack.pop() || [1, 0, 0, 1, 0, 0];
+      else if (fn === OPS.transform) {
+        const [a, b, c, d, e, f] = args;
+        const [ca, cb, cc, cd, ce, cf] = ctm;
+        ctm = [
+          ca * a + cc * b,
+          cb * a + cd * b,
+          ca * c + cc * d,
+          cb * c + cd * d,
+          ca * e + cc * f + ce,
+          cb * e + cd * f + cf,
+        ];
+      } else if (fn === OPS.setFillRGBColor) {
+        curFill = args[0];
+      } else if (fn === OPS.paintImageXObject) {
+        const bottomY = vp.height - ctm[5];
+        const h = Math.abs(ctm[3]);
+        pageImages.push({ page: pageNum, y: bottomY - h, name: args[0] });
+      } else if (fn === OPS.constructPath) {
+        const minMax = args[2];
+        if (minMax && minMax.length === 4) {
+          const x1 = ctm[0] * minMax[0] + ctm[4];
+          const yTop = vp.height - (ctm[3] * minMax[3] + ctm[5]);
+          const yBot = vp.height - (ctm[3] * minMax[1] + ctm[5]);
+          const yMid = (yTop + yBot) / 2;
+          const w = Math.abs(ctm[0] * (minMax[2] - minMax[0]));
+          const h = Math.abs(yBot - yTop);
+
+          if (x1 >= 88 && x1 <= 98 && w >= 12 && w <= 17 && h >= 12 && h <= 17) {
+            optionMarkers.push({ y: yMid });
+          }
+          if (curFill === '#1e8e3e' && x1 > 480 && w < 25) {
+            greenChecks.push({ y: yMid });
+          }
+        }
+      }
+    }
+
+    const dedupMarkers = [];
+    for (const m of optionMarkers.sort((a, b) => a.y - b.y)) {
+      if (!dedupMarkers.length || Math.abs(dedupMarkers[dedupMarkers.length - 1].y - m.y) > 5) {
+        dedupMarkers.push(m);
+      }
+    }
+
+    const base = (pageNum - 1) * 1000;
+    for (const sc of scoreItems) {
+      stream.push({
+        type: 'score',
+        globalY: base + sc.y - 0.5,
+        score: sc.str.trim(),
+      });
+    }
+    for (const l of lines) {
+      const text = joinPdfLineItems(l.parts);
+      if (!text) continue;
+      if (pageNum === 1 && l.y < 105) continue;
+      if (
+        /^(?:Nội dung này không phải do Google|Does this form look suspicious|Biểu mẫu$)/i.test(
+          text
+        )
+      ) {
+        continue;
+      }
+
+      stream.push({
+        type: 'line',
+        globalY: base + l.y,
+        text,
+        hasOptionMarker: dedupMarkers.some((m) => Math.abs(m.y - l.y) <= 10),
+        hasGreenCheck: greenChecks.some((g) => Math.abs(g.y - l.y) <= 10),
+      });
+    }
+
+    for (const im of pageImages) {
+      stream.push({
+        type: 'image',
+        globalY: base + im.y,
+        imageKey: `${im.page}:${im.name}`,
+        fileName: `p${im.page}-${im.name}.png`,
+      });
+    }
+  }
+
+  stream.sort((a, b) => a.globalY - b.globalY);
+
+  const examImageDir = path.join(IMAGES_DIR, id);
+  const questions = [];
+  let cur = null;
+
+  async function flushCurrent() {
+    if (!cur) return;
+
+    const rawOptions = cur.options.map((opt, idx) => {
+      const cleaned = opt.text.replace(/^[A-Ha-h][.)]\s+/, '').replace(/^[a-h][.)]\s+/, '').trim();
+      return {
+        key: OPTION_LETTERS[idx] || String(idx + 1),
+        text: cleaned,
+        hasGreenCheck: opt.hasGreenCheck,
+      };
+    });
+
+    let correctKeys = [];
+    if (cur.score === '1/1') {
+      correctKeys = rawOptions.filter((o) => o.hasGreenCheck).map((o) => o.key);
+    } else if (cur.correctTexts.length > 0) {
+      for (const ct of cur.correctTexts) {
+        const normCt = ct
+          .replace(/^[A-Ha-h][.)]\s+/, '')
+          .replace(/^[a-h][.)]\s+/, '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .toLowerCase();
+        const found = rawOptions.find(
+          (o) => o.text.replace(/\s+/g, ' ').trim().toLowerCase() === normCt
+        );
+        if (found && !correctKeys.includes(found.key)) {
+          correctKeys.push(found.key);
+        }
+      }
+    }
+
+    let imageUrl = null;
+    if (cur.image && imageDataMap.has(cur.image.imageKey)) {
+      await fs.mkdir(examImageDir, { recursive: true });
+      await fs.writeFile(
+        path.join(examImageDir, cur.image.fileName),
+        imageDataMap.get(cur.image.imageKey)
+      );
+      imageUrl = `/images/${id}/${cur.image.fileName}`;
+    }
+
+    const { stemLines, codeLines } = splitStemAndInlineCode(cur.stemLines);
+    const q = buildQuestionObject(
+      questions.length + 1,
+      stemLines,
+      codeLines,
+      rawOptions,
+      correctKeys.sort().join(', '),
+      '',
+      { image: imageUrl, language }
+    );
+    if (q) questions.push(q);
+  }
+
+  for (const item of stream) {
+    if (item.type === 'score') {
+      await flushCurrent();
+      cur = {
+        score: item.score,
+        stemLines: [],
+        image: null,
+        options: [],
+        inCorrectSection: false,
+        correctTexts: [],
+      };
+      continue;
+    }
+
+    if (item.type === 'image') {
+      if (cur) cur.image = item;
+      continue;
+    }
+
+    if (!cur) continue;
+
+    if (/^Câu trả lời đúng$/i.test(item.text)) {
+      cur.inCorrectSection = true;
+      continue;
+    }
+
+    if (cur.inCorrectSection) {
+      if (item.hasOptionMarker) {
+        cur.correctTexts.push(item.text);
+      } else if (cur.correctTexts.length > 0) {
+        cur.correctTexts[cur.correctTexts.length - 1] += ` ${item.text}`;
+      }
+      continue;
+    }
+
+    if (item.hasOptionMarker) {
+      cur.options.push({
+        text: item.text,
+        hasGreenCheck: item.hasGreenCheck,
+      });
+      continue;
+    }
+
+    if (cur.options.length > 0) {
+      cur.options[cur.options.length - 1].text += ` ${item.text}`;
+    } else {
+      cur.stemLines.push(item.text);
+    }
+  }
+
+  await flushCurrent();
+
+  if (questions.length === 0) return null;
+
+  return {
+    id,
+    title,
+    category,
+    language,
+    totalQuestions: questions.length,
+    questions,
+  };
+}
+
 function extractTrailingPdfAnswerKey(lines) {
   const idx = lines.findIndex((l) => /^\s*Here are the correct answers\s*:/i.test(l));
   if (idx === -1) return { cleanedLines: lines, trailingKey: {} };
@@ -682,7 +1033,6 @@ function extractTrailingPdfAnswerKey(lines) {
       continue;
     }
 
-    // Stop if a new question section starts (e.g. "10) Match the following...")
     if (/^\d+\)\s+/.test(t)) {
       endIdx = i;
       break;
@@ -698,13 +1048,23 @@ function extractTrailingPdfAnswerKey(lines) {
 }
 
 /**
- * Parse text-based PDFs (handles "Ans: X", Sanfoundry "Answer: x / Explanation: ...",
- * "Question N:" trailing answer keys, and "ANSWER: <text>").
+ * Parse text-based PDFs (Google Forms score-view exports as well as standard Q&A PDFs).
  */
 async function parsePdfExam(buffer, title, id) {
+  const { category, language } = detectSubjectMeta(title);
   const parser = new PDFParse({ data: buffer });
   const res = await parser.getText();
   const rawText = normalizeText(res.text || '');
+
+  // Detect Google Forms Print-to-PDF export
+  if (
+    /\b[01]\/1\b/.test(rawText) &&
+    (/docs\.google\.com\/forms/i.test(rawText) ||
+      /Tổng điểm/i.test(rawText) ||
+      /Câu trả lời đúng/i.test(rawText))
+  ) {
+    return parseGoogleFormsPdfExam(buffer, title, id);
+  }
 
   const rawLines = rawText
     .split('\n')
@@ -736,8 +1096,6 @@ async function parsePdfExam(buffer, title, id) {
     const firstCurrentTrim = (current[0] || '').trim();
     const isNumericQuestionMode = /^\d+\)\s+/.test(firstCurrentTrim);
 
-    // If a new numbered question starts after we already collected options / saw "View Answer"
-    // (handles PDF questions where Ans: was omitted), flush current block first.
     if (
       (seenViewAnswerOrOptions || optionCountInCurrent >= 2) &&
       (/^\d+\)\s+/.test(trimmed) ||
@@ -794,7 +1152,8 @@ async function parsePdfExam(buffer, title, id) {
   const questions = [];
   for (const block of blocks) {
     const firstNonEmpty = (block.find((l) => l.trim()) || '').trim();
-    const numericOptionSection = /^\d+\)\s+/.test(firstNonEmpty) && block.some((l) => /^[1-4]\.\s+/.test(l.trim()));
+    const numericOptionSection =
+      /^\d+\)\s+/.test(firstNonEmpty) && block.some((l) => /^[1-4]\.\s+/.test(l.trim()));
     const qNumMatch = firstNonEmpty.match(/^(\d+)\)\s+/);
     const trailingNum = qNumMatch ? Number.parseInt(qNumMatch[1], 10) : null;
 
@@ -847,7 +1206,7 @@ async function parsePdfExam(buffer, title, id) {
       if (
         stemLines.length > 0 &&
         (inCode ||
-          /^(?:namespace\s+|using\s+System|class\s+|struct\s+|static\s+void|public\s+|private\s+|{)/.test(
+          /^(?:namespace\s+|using\s+System|import\s+java|class\s+|struct\s+|static\s+void|public\s+|private\s+|{)/.test(
             trimmed
           ))
       ) {
@@ -872,7 +1231,8 @@ async function parsePdfExam(buffer, title, id) {
       codeLines,
       rawOptions,
       explicitAnswer,
-      explanation
+      explanation,
+      { language }
     );
     if (q) questions.push(q);
   }
@@ -882,6 +1242,8 @@ async function parsePdfExam(buffer, title, id) {
   return {
     id,
     title,
+    category,
+    language,
     totalQuestions: questions.length,
     questions,
   };
@@ -891,6 +1253,7 @@ async function parsePdfExam(buffer, title, id) {
  * Parse Markdown or plain-text question files.
  */
 function parseTextExam(content, title, id) {
+  const { category, language } = detectSubjectMeta(title);
   const normalized = normalizeText(content.replace(/^\uFEFF/, '')).trim();
   const sections = normalized.split(/\n-{3,}\n/);
 
@@ -966,7 +1329,8 @@ function parseTextExam(content, title, id) {
       codeLines,
       rawOptions,
       explicitAnswer,
-      explanation
+      explanation,
+      { language }
     );
     if (q) questions.push(q);
   }
@@ -976,6 +1340,8 @@ function parseTextExam(content, title, id) {
   return {
     id,
     title,
+    category,
+    language,
     totalQuestions: questions.length,
     questions,
   };
@@ -985,13 +1351,14 @@ async function main() {
   await fs.mkdir(RAW_DIR, { recursive: true });
   await fs.mkdir(TESTS_DIR, { recursive: true });
 
-  // Clean previously generated test JSON files so deleted raw files don't leave stale JSON
+  // Clean previously generated test JSON files and extracted PDF images
   const oldTests = await fs.readdir(TESTS_DIR);
   for (const oldFile of oldTests) {
     if (oldFile.endsWith('.json')) {
       await fs.unlink(path.join(TESTS_DIR, oldFile));
     }
   }
+  await fs.rm(IMAGES_DIR, { recursive: true, force: true });
 
   const entries = await fs.readdir(RAW_DIR, { withFileTypes: true });
   const sourceFiles = entries
@@ -1034,9 +1401,12 @@ async function main() {
         const parsed = JSON.parse(await fs.readFile(srcPath, 'utf8'));
         const questions = Array.isArray(parsed.questions) ? parsed.questions : [];
         if (questions.length > 0) {
+          const subjectMeta = detectSubjectMeta(parsed.title || title);
           examData = {
             id,
             title: parsed.title || title,
+            category: parsed.category || subjectMeta.category,
+            language: parsed.language || subjectMeta.language,
             totalQuestions: questions.length,
             questions,
           };
@@ -1067,7 +1437,8 @@ async function main() {
     });
 
     const missingAns = examData.questions.filter((q) => !q.correctAnswer).length;
-    const warnSuffix = missingAns > 0 ? ` (lưu ý: ${missingAns} câu chưa có đáp án trong file gốc)` : '';
+    const warnSuffix =
+      missingAns > 0 ? ` (lưu ý: ${missingAns} câu chưa có đáp án trong file gốc)` : '';
     console.log(
       `✔ ${fileName} -> src/data/tests/${examData.id}.json (${examData.totalQuestions} câu)${warnSuffix}`
     );
